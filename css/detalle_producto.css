@@ -1,0 +1,353 @@
+.titulo {
+    align-self: stretch;
+    height: 37px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.titulo h1 {
+    flex: 1;
+    color: black;
+    font-size: 24px;
+    
+    font-weight: 700;
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+
+
+/* Barra de navegación atrás */
+.barra-retroceso {
+    align-self: stretch;
+    height: 43px;
+    padding: 10px 0;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+}
+
+.boton-retroceso {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: black;
+    font-size: 15px;
+    
+    font-weight: 300;
+}
+
+.icono-retroceso {
+    color: black;
+    font-size: 36px;
+    
+    font-weight: 700;
+}
+
+/* BODY */
+.contenedor-detalle{
+    width: 1440px;
+    padding: 10px 48px 30px 48px;
+    background: white;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+/* tarjetas */
+.tarjeta-imagenes, .detalles, .descripcion, .productos-relacionados, .comentarios, .comentario{
+    background: white;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+    border: 0.5px solid rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
+    padding: 20px;
+
+}
+
+.tarjeta-producto-principal{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 2fr 0.75fr;
+    gap: 20px;
+}
+
+.tarjeta-imagenes{
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: 20px;
+}
+
+.imagen-principal{
+    width: 100%;
+}
+
+.img-alternativas{
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+    gap: 5px;
+}
+.imagen-alternativa{
+    width: 100%;
+}
+
+/* ----------------------------------------- */
+/* DETALLE */
+.datos-detalles{
+    display: grid;
+    gap: 20px;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.p-datos-producto{
+    display: grid;
+    gap: 20px;
+}
+.div-marca, .div-precio, .div-cantidad{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+/* CANTIDADES */
+
+.p-cantidad{
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1fr;
+    text-align: center;
+    align-items: center;
+}
+.p-cantidad button{
+    width: 100%;
+    background: #000000;
+    border: none;
+    border-radius: 4px;
+    color: rgb(255, 255, 255);
+    font-weight: 600;
+    cursor: pointer;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+}
+
+/* BOTON AGREGAR */
+
+.boton-agregar-carrito {
+    width: 100%;
+    background: #F5A623;
+    border: none;
+    border-radius: 4px;
+    color: black;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+    margin: 20px 0;
+}
+
+.boton-agregar-carrito:hover {
+    background: #e69412;
+}
+
+/* Estilos detalles */
+.p-nombre-producto{
+    font-size: 24px;
+    font-weight: 700;
+    color: black;
+    margin: 0;
+}
+.p-calificacion-producto{
+    font-size: 1.2em;
+    color: #FFA500;
+    margin: 5px 0;
+}
+
+/* PRODUCTOS RELACIONADOS */
+
+.productos-relacionados {
+    width: 100%;
+    padding: 20px;
+
+}
+
+.productos-mas{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;    
+}
+
+/* Tarjetas de productos */
+.tarjeta-producto {
+    flex: 1;
+    height: 383px;
+    padding: 20px;
+    background: white;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+    border: 0.5px solid rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.imagen-producto {
+    align-self: stretch;
+    height: 174px;
+    background: white;
+    border: 0.2px solid #AAAAAA;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.imagen-producto img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.marca-producto {
+    align-self: stretch;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    color: black;
+    font-size: 15px;
+    
+    font-weight: 300;
+    text-align: center;
+}
+
+.nombre-producto {
+    align-self: stretch;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    color: black;
+    font-size: 20px;
+    
+    font-weight: 400;
+    text-align: center;
+}
+
+.precio-producto {
+    align-self: stretch;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    color: black;
+    font-size: 20px;
+    
+    font-weight: 400;
+    text-align: center;
+}
+
+.espacio-producto {
+    align-self: stretch;
+    flex: 1;
+    padding: 0 30px;
+}
+
+
+
+
+
+
+
+/* ------------------------- */
+/* COMENTARIOS */
+
+/* Contenedor general */
+.comentarios {
+    width: 100%;
+  margin: 0 auto;
+  padding: 1rem;
+}
+.comentarios h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+/* Cada tarjeta de comentario */
+.comentario {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+
+  display: grid;
+    grid-template-columns: 1fr 1.5fr 12fr;
+}
+
+/* Avatar circular */
+.imagen-comentario {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #ccc;
+  margin-right: 1rem;
+}
+
+/* Si no tienes img y usas .contenedor-comentario, ponla encima del img:
+/*.contenedor-comentario {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #bdbdbd;
+  margin-right: 1rem;
+}*/
+ 
+/* Datos (nombre + estrellas + fecha) */
+.datos-comentario {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    text-align: center;
+}
+
+.nombre-comentario {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.calificacion-comentario {
+  /* Si usas caracteres ★/☆ */
+  color: #ffb400;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+/* Si prefieres iconos SVG o Font-Awesome pon:
+.calificacion-comentario i {
+  color: #ffb400;
+  margin-right: 2px;
+  font-size: 1rem;
+}
+*/
+
+.fecha-comentario {
+  font-size: 0.875rem;
+  color: #757575;
+}
+
+/* Texto del comentario */
+.contenido-comentario {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #424242;
+  margin: 0;  /* ya hay separación en .comentario */
+  flex-basis: 100%;
+}
+
+
