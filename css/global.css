@@ -1,3 +1,6 @@
+/* Importar Open Sans para toda la web */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap');
+
 /* =================================
    RESET Y CONFIGURACIÓN GLOBAL
    ================================= */
@@ -7,12 +10,11 @@
     box-sizing: border-box;
     font-family: 'Arial', sans-serif;
 }
-main{
-    height: 1000px;
-}
+
 body {
     width: 100%;
     height: 100%;
+    font-family: 'Open Sans', sans-serif;
 }
 
 /* =================================
@@ -283,7 +285,7 @@ body {
 .texto-contacto-footer {
     position: relative;
     width: fit-content;
-    font-family: "Arial", Helvetica;
+    font-family: "Arial", sans-serif;
     font-weight: 400;
     color: #FFFFFF;
     font-size: 15px;
@@ -314,7 +316,7 @@ body {
     flex-grow: 1;
     color: #FFFFFF;
     text-decoration: none;
-    font-family: "Arial", Helvetica;
+    font-family: "Arial", sans-serif;
     font-weight: 400;
     font-size: 15px;
     margin-top: -1px;
@@ -364,7 +366,7 @@ body {
 
 .texto-red-footer {
     position: relative;
-    font-family: "Arial", Helvetica;
+    font-family: "Arial", sans-serif;
     font-weight: 400;
     color: #FFFFFF;
     font-size: 15px;
@@ -482,7 +484,7 @@ body {
     position: relative;
     flex: 1;
     margin-top: -1px;
-    font-family: "Arial", Helvetica;
+    font-family: "Arial", sans-serif;
     font-weight: 700;
     color: #ffffff;
     font-size: 15px;
@@ -566,7 +568,7 @@ body {
     position: relative;
     width: fit-content;
     margin-top: -1px;
-    font-family: "Arial", Helvetica;
+    font-family: "Arial", sans-serif;
     font-weight: 600;
     color: #ffffff;
     font-size: 15px;
@@ -578,7 +580,7 @@ body {
 .descripcion-suscripcion-footer {
     position: relative;
     align-self: stretch;
-    font-family: "Arial", Helvetica;
+    font-family: "Arial", sans-serif;
     font-weight: 400;
     color: #ffffff;
     font-size: 15px;
@@ -614,7 +616,7 @@ body {
     position: relative;
     flex: 1;
     margin-top: -1px;
-    font-family: "Arial", Helvetica;
+    font-family: "Arial", sans-serif;
     font-weight: 400;
     color: #1d221b66;
     font-size: 15px;
@@ -646,7 +648,7 @@ body {
     position: relative;
     width: fit-content;
     margin-top: -2px;
-    font-family: "Arial", Helvetica;
+    font-family: "Arial", sans-serif;
     font-weight: 600;
     color: #ffffff;
     font-size: 15px;
@@ -672,7 +674,7 @@ body {
 
 .texto-derechos-footer {
     margin-top: -1px;
-    font-family: "Arial", Helvetica;
+    font-family: "Arial", sans-serif;
     font-weight: 700;
     font-size: 18px;
     position: relative;
@@ -684,7 +686,7 @@ body {
 }
 
 .texto-empresa-footer {
-    font-family: "Arial", Helvetica;
+    font-family: "Arial", sans-serif;
     font-weight: 400;
     font-size: 16px;
     position: relative;
@@ -777,4 +779,44 @@ body {
     color: #4b5b6f;
     font-weight: bold;
     text-align: center;
+}
+
+/* Botón de ayuda flotante */
+.boton-ayuda-flotante {
+    position: fixed;
+    top: 163px;
+    right: 0;
+    width: 45px;
+    height: 45px;
+    background: #F5A623;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    z-index: 1000;
+    padding: 5px;
+}
+
+/* Menú hamburguesa */
+.menu-hamburguesa {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.icono-hamburguesa {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 6px;
+}
+
+.linea-hamburguesa {
+    width: 21px;
+    height: 2px;
+    background: white;
+    border-radius: 4px;
 }
