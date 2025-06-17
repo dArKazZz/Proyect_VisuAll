@@ -1,0 +1,187 @@
+/* Barra de navegación atrás */
+.barra-retroceso {
+    align-self: stretch;
+    height: 43px;
+    padding: 10px 0;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+}
+
+.boton-retroceso {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: black;
+    font-size: 15px;
+    
+    font-weight: 300;
+}
+
+.icono-retroceso {
+    color: black;
+    font-size: 36px;
+    
+    font-weight: 700;
+}
+
+.titulo {
+    align-self: stretch;
+    height: 37px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.titulo h1 {
+    flex: 1;
+    color: black;
+    font-size: 24px;
+    
+    font-weight: 700;
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+
+.contenedor{
+    width: 1440px;
+    padding: 10px 48px 30px 48px;
+    background: white;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+
+/***/
+
+
+
+/* 1. Contenedor interno del simulador */
+.simulador {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+/* 1.1 Botón subir imagen */
+.boton-subir {
+  justify-self: start;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+/* 2. Vista de imágenes */
+.simulador-imagenes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.imagen-box {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.imagen-box img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* 3. Panel de controles */
+.simulador-controles {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+/* 3.1 Fieldsets */
+.simulador-controles fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.simulador-controles legend {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+/* 3.2 Controles de rango + etiqueta */
+.control-grid {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.control-grid label {
+  white-space: nowrap;
+  font-size: 0.9rem;
+}
+
+.control-grid input[type="range"] {
+  width: 100%;
+}
+
+.valor-range {
+  width: 2rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* 3.3 Grupo de daltonismo */
+.daltonismo {
+  display: flex;
+  gap: 1rem;
+}
+
+.daltonismo label {
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+
+/*  */
+
+/* Oculta las sub-opciones de Daltonismo por defecto */
+.sub-daltonismo {
+  display: none;
+  padding-left: 1.5rem;
+  margin-top: 0.5rem;
+  gap: 1rem;
+  /* si ya usabas flex para las opciones de daltonismo: */
+  display: flex;
+}
+
+/* Estilo interno de cada opción */
+.sub-daltonismo label {
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
