@@ -1,0 +1,136 @@
+/* =================================
+   PÁGINA SERVICIOS
+   ================================= */
+
+/* Contenedor principal*/
+main {
+    padding: 10px 48px 30px 48px;
+    background: white;
+}
+
+/* Barra de navegación atrás */
+.barra-retroceso {
+    align-self: stretch;
+    height: 43px;
+    padding: 10px 0;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+}
+
+.boton-retroceso {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: black;
+    font-size: 15px;
+    font-weight: 300;
+}
+
+.icono-retroceso {
+    color: black;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+/* Título de la página */
+.contenedor-servicios-titulo h1 {
+    flex: 1;
+    color: black;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+
+
+/*Contenedor servicios*/
+.contenedor-servicios {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/*Contenedor Servicio Individual*/
+.servicio {
+    border: .5px solid #aaa;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .25);
+    display: flex;
+    overflow: hidden;
+}
+
+.servicio-info {
+    width: 50%;
+    padding: 20px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 20px;
+}
+
+.servicio-info-titulo{
+    text-align: center;
+    font-size: 36px;
+    font-weight: 600;
+}
+
+.servicio-info-descripcion li{
+    list-style: initial;
+    margin-left: 40px;
+}
+
+strong{
+    font-weight: 600;
+}
+
+/*Imágenes de cada servicio*/
+#servicio-impresion .servicio-imagen {
+    background: url(../img/servicio-impresion-braille.jpg);
+}
+
+#servicio-tarjeta .servicio-imagen {
+    background: url(../img/servicio-tarjeta-braille.jpg);
+}
+
+#servicio-senales .servicio-imagen {
+    background: url(../img/servicio-senales-braille.jpg);
+}
+
+#servicio-impresion .servicio-imagen,
+#servicio-tarjeta .servicio-imagen,
+#servicio-senales .servicio-imagen {
+    width: 50%;
+    background-position: center;
+    background-size: cover;
+}
+
+/*Botón Cotizar Servicio*/
+.servicio-btn a{
+    text-decoration: none;
+    color: inherit;
+}
+
+.btn-cotizar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 0px;
+    background-color: #F5A623;
+    border-radius: 4px;
+    width: 224px;
+    height: 48px;
+    padding: 10px 20px;
+    font-size: inherit;
+    font-weight: bold;
+}
+
+.servicio:nth-of-type(2n) .servicio-btn{
+    display: flex;
+    justify-content: end;
+}
