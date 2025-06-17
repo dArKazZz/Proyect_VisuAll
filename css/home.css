@@ -1,0 +1,211 @@
+/* =================================
+   PÁGINA HOME
+   ================================= */
+
+/* Importando tipo de letra 
+   ============================================================
+*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* Espaciado entre el borde de la página
+   ============================================================
+*/
+main {
+    padding: 10px 48px 30px 48px;
+    background: white;
+}
+
+/* Barra de navegación hacia atrás 
+   ============================================================ 
+*/
+/* Barra de retroceso */
+.barra-retroceso {
+    align-self: stretch;
+    height: 43px;
+    padding: 10px 0;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Características del botón */
+.boton-retroceso {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: black;
+    font-size: 15px;
+    font-weight: 300;
+}
+
+/* Ícono (Flechita) */
+.icono-retroceso {
+    color: black;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+/* Carrusel del Home 
+   ============================================================
+   El carrusel se adapta a las imágenes pero es recomendable que tengan una altura de 600px en donde aparezcal lo primoldial de la imágen
+*/
+/* Contenedor rectángulo bordeado*/
+.carrusel {
+    /* Ocupar todo el espacio disponible (limitado por las características del main) */
+    align-self: stretch;
+    /* Sombra y borde redondo */
+    /* Le quito de momento porque con el swiper se ve raro*/
+    /*box-shadow: 0 0 10px rgba(0, 0, 0, .25);*/
+    border-radius: 9px;
+    border: 0.5px solid #AAAAAA;
+    /* Altura del carrusel */
+    height: 600px;
+    /*Importante para que la imágen no se salga*/
+    overflow: hidden;
+    /* Esto permite que los elementos hijos con 'position: absolute' se posicionen en relación a este contenedor. */
+    position: relative;
+}
+
+.image_carrusel {
+    /* La imagen ocupará el 100% del ancho de su contenedor (.carrusel) */
+    width: 100%;
+    /* La imagen ocupará el 100% de la altura de su contenedor (.carrusel) */
+    height: 100%;
+    /* Ajusta la imagen para que cubra todo el espacio, recortando si es necesario */
+    object-fit: cover;
+    /* Redondeado al igual que el contenedor (.carrusel) */
+    border-radius: 8px;
+
+}
+
+/*Darle trasnparencia oscura a la imagen */
+.carrusel::before {
+    content: '';
+    /* Obligatorio para que ::before se muestre */
+    position: absolute;
+    /* Para que se superponga sobre la imagen */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Color negro con 40% de opacidad. Ajusta 0.4 para más o menos oscuridad. */
+    border-radius: 8px;
+    /* Para que el overlay también tenga las esquinas redondeadas */
+    z-index: 10;
+}
+
+.carrusel .image_texto {
+    /* Para que el texto se coloque encima de la imagen */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 100%;
+    z-index: 100;
+}
+
+.image_texto,
+span.texto_carrusel {
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+}
+
+.image_texto h2 {
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-size: 40px;
+
+}
+
+/* Esto es muy importante. Asegura que el contenedor principal de Swiper tenga la altura deseada */
+.mySwiper {
+    height: 600px;
+    /* O la altura que desees para todo el carrusel */
+    width: 100%;
+    /* O el ancho que desees */
+    /* Otros estilos de Swiper, como el overflow hidden para el contenido */
+}
+
+.swiper-slide {
+    height: 100%;
+    /* Muy importante: asegura que la diapositiva ocupe el 100% de la altura del .swiper-wrapper */
+    /* Si tienes más estilos para swiper-slide, ponlos aquí */
+}
+
+/* swiper button css */
+/* Para el botón de "Siguiente" */
+.swiper-button-next {
+    right: 35px; /* Separar 20px del borde derecho. Ajusta este valor. */
+}
+
+/* Para el botón de "Anterior" */
+.swiper-button-prev {
+    left: 35px; /* Separar 20px del borde izquierdo. Ajusta este valor. */
+}
+
+.nav-btn::before,
+.nav-btn::after {
+  font-size: 30px;
+  color: #fff;
+}
+
+.swiper-pagination-bullet {
+  opacity: 1;
+  height: 12px;
+  width: 12px;
+  background-color: #fff;
+}
+
+.swiper-pagination-bullet-active {
+  border: 2px solid #fff;
+  background-color: #2B2C2E;
+}
+
+.contenido_home {
+    margin-top: 20px; /* Ajusta este valor (ej. 20px, 30px, 1em, etc.) */
+    /* ... otros estilos que ya tengas para .contenido_home ... */
+}
+
+/* Categoría de Productos destacados
+   ============================================================
+*/
+.subtitulo_home h1{
+    margin-top: 70px;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+/* Contenedor rectángulo bordeado*/
+.contenido_categorias_main {
+    /* Ocupar todo el espacio disponible (limitado por las características del main) */
+    align-self: stretch;
+    /* Sombra y borde redondo */
+    /* Le quito de momento porque con el swiper se ve raro*/
+    /*box-shadow: 0 0 10px rgba(0, 0, 0, .25);*/
+    border-radius: 9px;
+    border: 0.5px solid #AAAAAA;
+    /* Altura del carrusel */
+    height: 600px;
+    /*Importante para que la imágen no se salga*/
+    overflow: hidden;
+    /* Esto permite que los elementos hijos con 'position: absolute' se posicionen en relación a este contenedor. */
+    position: relative;
+    padding: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
