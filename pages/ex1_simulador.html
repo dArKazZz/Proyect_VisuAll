@@ -10,6 +10,29 @@
     <title>Carrito | VisuAll</title>
 </head>
 
+<!-- filtros para daltonismo -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <filter id="protan">
+        <feColorMatrix type="matrix" values="0.567 0.433 0 0 0
+              0.558 0.442 0 0 0
+              0    0.242 0.758 0 0
+              0    0     0     1 0" />
+    </filter>
+    <filter id="deutan">
+        <feColorMatrix type="matrix" values="0.625 0.375 0     0 0
+              0.7   0.3   0     0 0
+              0     0.3   0.7   0 0
+              0     0     0     1 0" />
+    </filter>
+    <filter id="tritan">
+        <feColorMatrix type="matrix" values="0.95  0.05  0    0 0
+              0     0.433 0.567 0 0
+              0     0.475 0.525 0 0
+              0     0     0     1 0" />
+    </filter>
+</svg>
+
+
 <body>
 
     <header id="encabezado-sitio">
@@ -85,7 +108,11 @@
             <!-- Contenido del simulador -->
             <section class="simulador">
                 <!-- 1. Botón de subir imagen -->
-                <button type="button" class="boton-subir">Subir imagen</button>
+                <!-- Agrupa los dos botones -->
+                <div class="simulador-acciones">
+                    <button type="button" class="boton-subir">Subir imagen</button>
+                    <button type="button" class="boton-reset">Volver a imagen de prueba</button>
+                </div>
 
                 <!-- 2. Previsualización de imágenes -->
                 <div class="simulador-imagenes">
