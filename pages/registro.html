@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/registro.css">
+    <link rel="icon" href="../img/Icono_VisuAll.png" type="image/png">
+    <title>Registrarse | VisuAll</title>
+</head>
+
+<body>
+    <header id="encabezado-sitio">
+        <div class="encabezado-principal">
+            <div class="contenedor-logo">
+                <img id="logo-imagen" src="../img/logo.png" alt="Logo de VisuAll">
+            </div>
+            <div class="barra-busqueda">
+                <div class="contenedor-busqueda">
+                    <input id="campo-busqueda" type="text" placeholder="Buscar productos...">
+                    <button type="submit" class="boton-principal" id="boton-buscar">
+                        <img class="icono" id="icono-busqueda" src="../img/ico-lupa.png" alt="Buscar">
+                    </button>
+                </div>
+            </div>
+            <div class="acciones-encabezado">
+                <button class="boton-accion" id="boton-idioma">
+                    <img class="icono" src="../img/ico-idioma.png" alt="Cambiar idioma">
+                    <span class="texto-boton">Idioma</span>
+                </button>
+                <button class="boton-accion" id="boton-carrito">
+                    <img class="icono" src="../img/ico-carrito.png" alt="Carrito de compras">
+                    <span class="texto-boton">Carrito</span>
+                </button>
+                <a href="inicio_sesion.html" class="boton-inicio-sesion boton-accion" id="boton-cuenta">Iniciar
+                    Sesión</a>
+            </div>
+        </div>
+        <nav class="navegacion-principal">
+            <ul class="lista-navegacion">
+                <li class="elemento-navegacion">
+                    <a href="#" class="enlace-navegacion">Todas las categorías</a>
+                </li>
+                <li class="elemento-navegacion">
+                    <a href="#" class="enlace-navegacion">Inicio</a>
+                </li>
+                <li class="elemento-navegacion">
+                    <a href="#" class="enlace-navegacion">Nosotros</a>
+                </li>
+                <li class="elemento-navegacion">
+                    <a href="servicios.html" class="enlace-navegacion">Servicios</a>
+                </li>
+                <li class="elemento-navegacion">
+                    <a href="productos.html" class="enlace-navegacion">Productos</a>
+                </li>
+                <li class="elemento-navegacion">
+                    <a href="contactanos.html" class="enlace-navegacion">Contáctanos</a>
+                </li>
+                <li class="elemento-navegacion">
+                    <a href="#" class="enlace-navegacion">Preguntas frecuentes</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="imagen-registrarse">
+            <img src="../img/imagen-registro.jpg" alt="Registrarse">
+        </div>
+        <div class="contenedor-formulario">
+            <div class="titulos">
+                <h2>¡Regístrate en VisuAll!</h2>
+            </div>
+            <div id="formulario">
+                <form>
+                    <div class="grupo-doble">
+                        <div>
+                            <label for="nombres">Nombres</label>
+                            <input class="inicio-input" type="text" id="nombres" name="nombres"
+                                placeholder="Ingresar nombres*" required>
+                        </div>
+                        <div>
+                            <label for="apellidos">Apellidos</label>
+                            <input class="inicio-input" type="text" id="apellidos" name="apellidos"
+                                placeholder="Ingresar apellidos*" required>
+                        </div>
+                    </div>
+                    <label for="correo">Correo electrónico</label>
+                    <input class="inicio-input" type="email" id="correo" name="correo" placeholder="ejemplo@correo.com"
+                        required>
+                    <label for="telefono">Teléfono</label>
+                    <input class="inicio-input" type="tel" id="telefono" name="telefono" placeholder="+51" required>
+                    <label for="clave">Contraseña</label>
+                    <input class="inicio-input" type="password" id="clave" name="clave"
+                        placeholder="Ingresar contraseña*" required>
+
+                    <button type="submit" class="botones">Crear cuenta</button>
+                </form>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="pie-pagina" id="pie-pagina">
+        <div class="barra-navegacion-footer">
+            <div class="enlaces-pagina-footer">
+                <div class="enlace-pagina-footer">
+                    <a href="#" class="texto-enlace-footer">Inicio</a>
+                </div>
+                <div class="enlace-pagina-footer">
+                    <a href="#" class="texto-enlace-footer">Nosotros</a>
+                </div>
+                <div class="enlace-pagina-footer">
+                    <a href="#" class="texto-enlace-footer">Servicios</a>
+                </div>
+                <div class="enlace-pagina-footer">
+                    <a href="#" class="texto-enlace-footer">Productos</a>
+                </div>
+                <div class="enlace-pagina-footer">
+                    <a href="#" class="texto-enlace-footer">Contáctanos</a>
+                </div>
+                <div class="enlace-pagina-footer">
+                    <a href="#" class="texto-enlace-footer">Preguntas frecuentes</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="contenido-footer">
+            <!-- Logo del footer -->
+            <div class="marco-logo-footer">
+                <div class="logo-footer logo-footer-placeholder">
+                    LOGO<br>VisuAll<br>200x200px
+                </div>
+            </div>
+
+            <!-- Información de contacto -->
+            <div class="seccion-contacto-footer">
+                <div class="contenedor-contacto">
+                    <div class="titulo-contacto-footer">Contáctanos</div>
+                    <div class="texto-contacto-footer">+51 954584523</div>
+                    <div class="texto-contacto-footer">+51 954584302</div>
+                    <div class="texto-contacto-footer">at.clienteCix@visuall.com</div>
+                    <div class="texto-contacto-footer">at.clienteJLO@visuall.com</div>
+                </div>
+                <div class="input-standard-wrapper">
+                    <a href="#" class="enlace-politicas-footer">Políticas de privacidad</a>
+                </div>
+            </div>
+
+            <!-- Redes sociales -->
+            <div class="seccion-redes-footer">
+                <div class="contenedor-redes">
+                    <div class="red-social-footer">
+                        <div class="icono-red-footer icono-facebook">FB</div>
+                        <div class="texto-red-footer texto-facebook">Facebook</div>
+                    </div>
+                    <div class="red-social-footer">
+                        <div class="icono-red-footer icono-instagram">IG</div>
+                        <div class="texto-red-footer texto-instagram">Instagram</div>
+                    </div>
+                    <div class="red-social-youtube">
+                        <div class="icono-red-footer icono-youtube">YT</div>
+                        <div class="texto-red-footer texto-youtube">Youtube</div>
+                    </div>
+                    <div class="red-social-footer">
+                        <div class="icono-red-footer icono-twitter">TW</div>
+                        <div class="texto-red-footer texto-twitter">Twitter</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certificaciones -->
+            <div class="seccion-certificaciones-footer">
+                <div class="titulo-certificaciones-footer">
+                    <div class="texto-certificaciones">Certificaciones y normativas</div>
+                </div>
+                <div class="marco-certificaciones">
+                    <div class="contenedor-certificaciones-footer">
+                        <div class="imagen-certificacion imagen-certificacion-placeholder">UNCP<br>Logo</div>
+                        <div class="imagen-certificacion imagen-certificacion-placeholder">CIDESI<br>Logo</div>
+                    </div>
+                    <div class="contenedor-certificaciones-footer">
+                        <div class="imagen-certificacion imagen-certificacion-placeholder">INACAL<br>Logo</div>
+                        <div class="imagen-certificacion imagen-certificacion-placeholder">AIS<br>Logo</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Suscripción -->
+            <div class="seccion-suscripcion-footer">
+                <div class="marco-suscripcion">
+                    <div class="contenedor-titulo-suscripcion">
+                        <div class="titulo-suscripcion-footer">Suscríbete a las notificaciones</div>
+                        <p class="descripcion-suscripcion-footer">Mantente actualizado con nuestras nuevas ofertas</p>
+                    </div>
+                    <div class="contenedor-formulario-suscripcion">
+                        <div class="campo-email-footer">
+                            <input type="email" class="placeholder-email" placeholder="Correo electrónico">
+                        </div>
+                        <button class="boton-suscribirse-footer">
+                            <div class="texto-suscribirse">Suscribirse</div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Derechos reservados -->
+        <div class="contenedor-derechos-footer">
+            <p class="texto-derechos-footer">® Todos los derechos reservados</p>
+            <p class="texto-empresa-footer">VisuAll S.A.C. - USAT, Chiclayo, Perú</p>
+        </div>
+    </footer>
+</body>
+
+</html>

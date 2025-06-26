@@ -1,0 +1,206 @@
+/*=========================================
+=            PALETA DE COLORES            =
+=========================================*/
+:root {
+  --color-header-top:    #3C6D79; /* 4º color */
+  --color-header-nav:    #5D918F; /* 1º color */
+  --color-form-bg:       #E0F0EF; /* 2º color */
+  --color-accent:        #F5A623; /* 3º color */
+  --color-footer-main:   #4B5B6F; /* 5º color */
+  --color-footer-bottom: #2C2D2F; /* 6º color */
+}
+
+/*==================================
+=            HEADER TOP            =
+==================================*/
+nav.header-top {
+  background-color: var(--color-header-top);
+}
+nav.header-top .form-control {
+  background-color: var(--color-form-bg);
+  border: none;
+}
+nav.header-top .form-control:focus {
+  box-shadow: none;
+}
+nav.header-top .btn-accent {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+  color: #fff;
+}
+nav.header-top .btn-accent:hover {
+  filter: brightness(0.9);
+}
+
+
+/*====================================
+=         HEADER NAV SECOND         =
+====================================*/
+nav.header-nav {
+  background-color: var(--color-header-nav);
+}
+nav.header-nav .nav-link {
+  color: #fff;
+}
+nav.header-nav .nav-link:hover {
+  text-decoration: underline;
+}
+
+/*========================================
+=          CATEGORÍAS FLOTANTE           =
+========================================*/
+.categories-wrapper {
+  position: relative;
+}
+
+#menu-categorias {
+  background-color: var(--color-form-bg);
+  border: 1px solid #ccc;
+  border-radius: .25rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Por defecto, collapse ocupa todo ancho en móvil */
+#menu-categorias.collapse {
+  display: none;
+}
+#menu-categorias.collapse.show {
+  display: block;
+}
+
+/* A partir de 1000px, hacerla flotante y sólo hacia abajo */
+@media (min-width: 1000px) {
+  /* .categories-wrapper {
+    /* ya está relative */
+  /*} */
+  #menu-categorias {
+    position: absolute;
+    top: 100%;      /* justo debajo del botón */
+    left: 0;
+    width: 240px;   /* ajusta si necesitas */
+    margin-top: .25rem;
+    z-index: 1050;
+  }
+}
+
+/* Ajustes de lista */
+#menu-categorias .list-group {
+  margin: 0;
+  border-radius: 0;
+}
+#menu-categorias .list-group-item-action {
+  background-color: var(--color-form-bg);
+  border: none;
+  border-bottom: 1px solid #ddd;
+}
+#menu-categorias .list-group-item-action:last-child {
+  border-bottom: none;
+}
+
+/*==================================
+=            FOOTER NAV            =
+==================================*/
+nav.footer-nav {
+  background-color: var(--color-header-nav);
+}
+nav.footer-nav .nav-link {
+  color: #fff;
+}
+nav.footer-nav .nav-link:hover {
+  text-decoration: underline;
+}
+
+/*====================================
+=            FOOTER MAIN             =
+====================================*/
+footer #logo-footer{
+    width: 150px;
+}
+
+footer .row.justify-content-around {
+  background-color: var(--color-footer-main);
+}
+footer .row.justify-content-around h5 {
+  color: #fff;
+}
+footer .row.justify-content-around p,
+footer .row.justify-content-around a {
+  color: #eee;
+}
+footer .row.justify-content-around .form-control {
+  background-color: var(--color-form-bg);
+  border: none;
+}
+footer .row.justify-content-around .form-control:focus {
+  box-shadow: none;
+}
+footer .row.justify-content-around .btn-accent {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+  color: #fff;
+}
+footer .row.justify-content-around .btn-accent:hover {
+  filter: brightness(0.9);
+}
+
+/*========================================
+=          FOOTER BOTTOM BAR           =
+========================================*/
+.footer-bottom {
+  background-color: var(--color-footer-bottom);
+  color: #fff;
+}
+
+/*========================================
+=       AJUSTES GENERALES / ICONOS      =
+========================================*/
+.bi {
+  vertical-align: middle;
+}
+img.img-fluid {
+  max-height: 60px;
+}
+
+
+
+
+/* ============================
+   Floating accessibility button
+   ============================ */
+
+/* PARTE DE ESTO DEBERÍA SER EN JS */
+.accessibility-wrapper {
+  position: fixed;
+  top: 25%;
+  right: 0rem;
+  transform: translateY(-50%);
+  z-index: 1100;
+}
+
+.btn-accessibility {
+  background-color: var(--color-accent);
+  color: #fff;
+  border: none;
+  border-radius: 0.25rem 0 0 0.25rem;
+  padding: 0.5rem 0.75rem;
+}
+
+.accessibility-menu {
+  position: absolute;
+  top: 0;
+  right: 100%;
+  margin-right: 0.5rem;
+  width: 200px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border: 1px solid #ccc;
+}
+
+.accessibility-menu .card-header {
+  background-color: var(--color-accent);
+  color: #fff;
+  font-weight: 500;
+}
+
+.accessibility-menu .list-group-item {
+  cursor: pointer;
+}

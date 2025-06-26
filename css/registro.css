@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #E0F0EF;
+    min-height: 100vh;
+}
+
+.contenedor-formulario {
+    flex: 1 1 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 100px 30px 100px;
+    justify-content: center;
+}
+
+.titulos h2 {
+    white-space: nowrap;
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#formulario {
+    width: 100%;
+    max-width: 500px;
+    background-color: #FFFFFF;
+    border: 1px solid #AAAAAA;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.grupo-doble {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+
+.grupo-doble > div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+label {
+    font-weight: bold;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 5px;
+    font-size: 20px;
+}
+
+.inicio-input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    font-size: 15px;
+    border: 1px solid #AAAAAA;
+    border-radius: 4px;
+}
+
+.botones {
+    background-color: #F5A623;
+    color: black;
+    font-size: 20px;
+    font-weight: 600;
+    border: none;
+    padding: 10px 20px;
+    margin: 10px 0;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 80%;
+    max-width: 300px;
+    transition: background-color 0.3s;
+    text-align: center;
+    text-decoration: none;
+}
+
+.botones:hover {
+    background-color: #e29310;
+}
+
+.boton-inicio-sesion {
+    background-color: #F5A623;
+    border-radius: 8px;
+    color: #000000;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 16px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+}
+
+.imagen-registrarse {
+    flex: 1 1 400px;
+    display: flex;
+    align-items: stretch;
+}
+
+.imagen-registrarse img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
