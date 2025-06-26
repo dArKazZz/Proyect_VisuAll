@@ -12,64 +12,10 @@
 
 <body>
 
-    <header id="encabezado-sitio">
-        <div class="encabezado-principal">
-            <div class="contenedor-logo">
-                <img id="logo-imagen" src="../img/logo.png" alt="Logo de VisuAll">
-            </div>
-            <div class="barra-busqueda">
-                <div class="contenedor-busqueda">
-                    <input id="campo-busqueda" type="text" placeholder="Buscar productos...">
-                    <button type="submit" class="boton-principal" id="boton-buscar">
-                        <img class="icono" id="icono-busqueda" src="../img/ico-lupa.png" alt="Buscar">
-                    </button>
-                </div>
-            </div>
-            <div class="acciones-encabezado">
-                <button class="boton-accion" id="boton-idioma">
-                    <img class="icono" src="../img/ico-idioma.png" alt="Cambiar idioma">
-                    <span class="texto-boton">Idioma</span>
-                </button>
-                <button class="boton-accion activo" id="boton-carrito">
-                    <img class="icono" src="../img/ico-carrito.png" alt="Carrito de compras">
-                    <span class="texto-boton">Carrito</span>
-                </button>
-                <button class="boton-accion" id="boton-cuenta">
-                    <img class="icono" src="../img/ico-perfil.png" alt="Cuenta de usuario">
-                    <span class="texto-boton">Cuenta</span>
-                </button>
-            </div>
-        </div>
-        <nav class="navegacion-principal">
-            <ul class="lista-navegacion">
-                <li class="elemento-navegacion">
-                    <a href="#" class="enlace-navegacion">Todas las categorías</a>
-                </li>
-                <li class="elemento-navegacion">
-                    <a href="#" class="enlace-navegacion">Inicio</a>
-                </li>
-                <li class="elemento-navegacion">
-                    <a href="#" class="enlace-navegacion">Nosotros</a>
-                </li>
-                <li class="elemento-navegacion">
-                    <a href="#" class="enlace-navegacion">Servicios</a>
-                </li>
-                <li class="elemento-navegacion">
-                    <a href="#" class="enlace-navegacion">Productos</a>
-                </li>
-                <li class="elemento-navegacion">
-                    <a href="#" class="enlace-navegacion">Contáctanos</a>
-                </li>
-                <li class="elemento-navegacion">
-                    <a href="#" class="enlace-navegacion">Preguntas frecuentes</a>
-                </li>
-            </ul>
-        </nav>
-    </header>
 
-    <main class="contenido-principal">
-        <div class="contenedor-detalle">
-            <!-- Barra de navegación atrás -->
+    <main>
+        <!-- Barra de navegación atrás -->
+        <div class="supraCont">
             <div class="barra-retroceso">
                 <button class="boton-retroceso" onclick="">
                     <span class="icono-retroceso">←</span>
@@ -77,254 +23,173 @@
                 </button>
             </div>
 
-            <!-- Título de la página -->
-            <div class="titulo">
-                <h1>Detalle Producto</h1>
-            </div>
+            <div class="contenedor-detalle">
 
-            <!-- Contenido del detalle del producto -->
-            <div class="tarjeta-producto-principal">
-                <div class="tarjeta-imagenes">
-                    <div class="img-alternativas">
-                        <img src="https://placehold.co/280x174" alt="img-alt1" class="imagen-alternativa">
-                        <img src="https://placehold.co/280x174" alt="img-alt1" class="imagen-alternativa">
-                        <img src="https://placehold.co/280x174" alt="img-alt1" class="imagen-alternativa">
-                    </div>
-                    <div class="contenedor-imagen-principal">
-                        <img src="https://placehold.co/280x174" alt="img" class="imagen-principal">
-                    </div>
+                <!-- Título de la página -->
+                <div class="titulo">
+                    <h1>Detalle Producto</h1>
                 </div>
-                <div class="detalles">
-                    <div class="datos-detalles">
-                        <div class="p-nombre-producto">Tabla para escritura</div>
-                        <div class="p-calificacion-producto">★★★★☆</div>
-                        <div class="p-datos-producto">
-                            <div class="div-marca">
-                                <div class="sp">Marca:</div>
-                                <div class="p-marca">Titex</div>
-                            </div>
-                            <div class="div-precio">
-                                <div class="sp">Precio:</div>
-                                <div class="p-precio">S/. 150.00</div>
-                            </div>
-                            <div class="div-cantidad">
-                                <div class="sp">Cantidad:</div>
-                                <div class="p-cantidad">
-                                    <button class="btn-disminuir">+</button>
-                                    <span class="cantidad-actual">1</span>
-                                    <button class="btn-aumentar">-</button>
+
+                <!-- Contenido del detalle del producto -->
+                <div class="tarjeta-producto-principal">
+                    <!-- Imagenes -->
+                    <div class="tarjeta-imagenes">
+                        <!-- Imagenes alternativas -->
+                        <div class="img-alternativas">
+                            <img src="https://placehold.co/280x174" alt="img-alt1" class="imagen-alternativa">
+                            <img src="https://placehold.co/280x174" alt="img-alt1" class="imagen-alternativa">
+                            <img src="https://placehold.co/280x174" alt="img-alt1" class="imagen-alternativa">
+                        </div>
+                        <!-- Imagen principal -->
+                        <div class="contenedor-imagen-principal">
+                            <img src="https://placehold.co/280x174" alt="img" class="imagen-principal">
+                        </div>
+                    </div>
+                    <!-- Detalle -->
+                    <div class="detalles">
+                        <div class="datos-detalles">
+                            <div class="p-nombre-producto">Tabla para escritura</div>
+                            <div class="p-calificacion-producto">★★★★☆</div>
+                            <!-- Contenedor de datos -->
+                            <div class="p-datos-producto">
+                                <div class="div-marca">
+                                    <div class="sp">Marca:</div>
+                                    <div class="p-marca">Titex</div>
+                                </div>
+                                <div class="div-precio">
+                                    <div class="sp">Precio:</div>
+                                    <div class="p-precio">S/. 150.00</div>
+                                </div>
+                                <div class="div-cantidad">
+                                    <div class="sp">Cantidad:</div>
+                                    <div class="p-cantidad">
+                                        <button class="btn-disminuir">-</button>
+                                        <span class="cantidad-actual">1</span>
+                                        <button class="btn-aumentar">+</button>
+                                    </div>
                                 </div>
                             </div>
                         </div>
+                        <button class="boton-agregar-carrito">Agregar al carrito</button>
                     </div>
-                    <button class="boton-agregar-carrito">Agregar al carrito</button>
                 </div>
-            </div>
-            <div class="descripcion">
-                <h2>Descripción</h2>
-                <p>
-                    Diseñada para la enseñanza del Braille, esta tabla facilita la construcción de palabras de hasta 5
-                    letras. Ideal para estudiantes ciegos o con baja visión, permite practicar la escritura de manera
-                    precisa y accesible, promoviendo el aprendizaje autónomo y la fluidez en el uso del sistema Braille.
-                </p>
-            </div>
 
-            <!-- PRODUCTOS RELACIONADOS -->
-
-            <div class="productos-relacionados">
-                <h3>Productos Relacionados</h3>
-
-                <div class="productos-mas">
-                    <div class="tarjeta-producto">
-                        <div class="imagen-producto">
-                            <img src="https://placehold.co/280x174" alt="Producto">
-                        </div>
-                        <div class="div-marca">
-                            <div class="sp">Marca:</div>
-                            <div class="marca-producto">Titex</div>
-                        </div>
-                        <div class="nombre-producto">Rango - Bastón inteligente</div>
-                        <div class="precio-producto">S/. 120.00</div>
-                        <div class="espacio-producto"></div>
-                        <button class="boton-agregar-carrito">Agregar al carrito</button>
-                    </div>
-
-                    <div class="tarjeta-producto">
-                        <div class="imagen-producto">
-                            <img src="https://placehold.co/280x174" alt="Producto">
-                        </div>
-                        <div class="div-marca">
-                            <div class="sp">Marca:</div>
-                            <div class="marca-producto">Titex</div>
-                        </div>
-                        <div class="nombre-producto">Rango - Bastón inteligente</div>
-                        <div class="precio-producto">S/. 120.00</div>
-                        <div class="espacio-producto"></div>
-                        <button class="boton-agregar-carrito">Agregar al carrito</button>
-                    </div>
-
-                    <div class="tarjeta-producto">
-                        <div class="imagen-producto">
-                            <img src="https://placehold.co/280x174" alt="Producto">
-                        </div>
-                        <div class="div-marca">
-                            <div class="sp">Marca:</div>
-                            <div class="marca-producto">Titex</div>
-                        </div>
-                        <div class="nombre-producto">Rango - Bastón inteligente</div>
-                        <div class="precio-producto">S/. 120.00</div>
-                        <div class="espacio-producto"></div>
-                        <button class="boton-agregar-carrito">Agregar al carrito</button>
-                    </div>
-
+                <!-- Descripción -->
+                <div class="descripcion">
+                    <h2>Descripción</h2>
+                    <p>
+                        Diseñada para la enseñanza del Braille, esta tabla facilita la construcción de palabras de hasta
+                        5
+                        letras. Ideal para estudiantes ciegos o con baja visión, permite practicar la escritura de
+                        manera
+                        precisa y accesible, promoviendo el aprendizaje autónomo y la fluidez en el uso del sistema
+                        Braille.
+                    </p>
                 </div>
-            </div>
 
-            <!-- COMENTARIOS -->
-            <div class="comentarios">
-                <h3>Comentarios</h3>
-                <div class="contenedor-comentario">
+                <!-- PRODUCTOS RELACIONADOS -->
+                <div class="productos-relacionados">
+                    <h3>Productos que te pueden interesar</h3>
 
-                    <div class="comentario">
-                        <img src="https://placehold.co/280x174" alt="" class="imagen-comentario">
-                        <div class="datos-comentario">
-                            <div class="nombre-comentario">Eme</div>
-                            <div class="calificacion-comentario">★★★★☆</div>
-                            <div class="fecha-comentario">12/10/2023</div>
+                    <div class="productos-mas">
+                        <div class="tarjeta-producto">
+                            <div class="imagen-producto">
+                                <img src="https://placehold.co/280x174" alt="Producto">
+                            </div>
+                            <div class="div-marca">
+                                <div class="sp">Marca:</div>
+                                <div class="marca-producto">Titex</div>
+                            </div>
+                            <div class="nombre-producto">Rango - Bastón inteligente</div>
+                            <div class="precio-producto">S/. 120.00</div>
+                            <div class="espacio-producto"></div>
+                            <button class="boton-agregar-carrito">Agregar al carrito</button>
                         </div>
-                        <p class="contenido-comentario">
-                            "Excelente producto, me ha ayudado mucho en mi día a día. Muy recomendable."
-                        </p>
+
+                        <div class="tarjeta-producto">
+                            <div class="imagen-producto">
+                                <img src="https://placehold.co/280x174" alt="Producto">
+                            </div>
+                            <div class="div-marca">
+                                <div class="sp">Marca:</div>
+                                <div class="marca-producto">Titex</div>
+                            </div>
+                            <div class="nombre-producto">Rango - Bastón inteligente</div>
+                            <div class="precio-producto">S/. 120.00</div>
+                            <div class="espacio-producto"></div>
+                            <button class="boton-agregar-carrito">Agregar al carrito</button>
+                        </div>
+
+                        <div class="tarjeta-producto">
+                            <div class="imagen-producto">
+                                <img src="https://placehold.co/280x174" alt="Producto">
+                            </div>
+                            <div class="div-marca">
+                                <div class="sp">Marca:</div>
+                                <div class="marca-producto">Titex</div>
+                            </div>
+                            <div class="nombre-producto">Rango - Bastón inteligente</div>
+                            <div class="precio-producto">S/. 120.00</div>
+                            <div class="espacio-producto"></div>
+                            <button class="boton-agregar-carrito">Agregar al carrito</button>
+                        </div>
+
+                        <div class="tarjeta-producto">
+                            <div class="imagen-producto">
+                                <img src="https://placehold.co/280x174" alt="Producto">
+                            </div>
+                            <div class="div-marca">
+                                <div class="sp">Marca:</div>
+                                <div class="marca-producto">Titex</div>
+                            </div>
+                            <div class="nombre-producto">Rango - Bastón inteligente</div>
+                            <div class="precio-producto">S/. 120.00</div>
+                            <div class="espacio-producto"></div>
+                            <button class="boton-agregar-carrito">Agregar al carrito</button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- COMENTARIOS -->
+                <div class="comentarios">
+                    <h3>Comentarios</h3>
+                    <div class="contenedor-comentario">
+
+                        <div class="comentario">
+                            <img src="https://placehold.co/280x174" alt="" class="imagen-comentario">
+                            <div class="datos-comentario">
+                                <div class="nombre-comentario">Eme</div>
+                                <div class="calificacion-comentario">★★★★☆</div>
+                                <div class="fecha-comentario">12/10/2023</div>
+                            </div>
+                            <p class="contenido-comentario">
+                                "Excelente producto, me ha ayudado mucho en mi día a día. Muy recomendable."
+                            </p>
+                        </div>
+
+                        <div class="comentario">
+                            <img src="https://placehold.co/280x174" alt="" class="imagen-comentario">
+                            <div class="datos-comentario">
+                                <div class="nombre-comentario">Javier Prieto</div>
+                                <div class="calificacion-comentario">★★★★☆</div>
+                                <div class="fecha-comentario">28/02/2025</div>
+                            </div>
+                            <p class="contenido-comentario">
+                                Como padre de un niño con baja visión, agradezco muchísimo este producto. Le ha ayudado
+                                a
+                                reforzar su motricidad fina y a practicar el Braille en casa. El manual que lo acompaña
+                                es
+                                breve pero muy claro. ¡Un 10 para este tablero! </p>
+                        </div>
                     </div>
 
-                    <div class="comentario">
-                        <img src="https://placehold.co/280x174" alt="" class="imagen-comentario">
-                        <div class="datos-comentario">
-                            <div class="nombre-comentario">Javier Prieto</div>
-                            <div class="calificacion-comentario">★★★★☆</div>
-                            <div class="fecha-comentario">28/02/2025</div>
-                        </div>
-                        <p class="contenido-comentario">
-                            Como padre de un niño con baja visión, agradezco muchísimo este producto. Le ha ayudado a
-                            reforzar su motricidad fina y a practicar el Braille en casa. El manual que lo acompaña es
-                            breve pero muy claro. ¡Un 10 para este tablero! </p>
-                    </div>
                 </div>
             </div>
 
         </div>
     </main>
 
-    <footer class="pie-pagina" id="pie-pagina">
-        <div class="barra-navegacion-footer">
-            <div class="enlaces-pagina-footer">
-                <div class="enlace-pagina-footer">
-                    <a href="#" class="texto-enlace-footer">Inicio</a>
-                </div>
-                <div class="enlace-pagina-footer">
-                    <a href="#" class="texto-enlace-footer">Nosotros</a>
-                </div>
-                <div class="enlace-pagina-footer">
-                    <a href="#" class="texto-enlace-footer">Servicios</a>
-                </div>
-                <div class="enlace-pagina-footer">
-                    <a href="#" class="texto-enlace-footer">Productos</a>
-                </div>
-                <div class="enlace-pagina-footer">
-                    <a href="#" class="texto-enlace-footer">Contáctanos</a>
-                </div>
-                <div class="enlace-pagina-footer">
-                    <a href="#" class="texto-enlace-footer">Preguntas frecuentes</a>
-                </div>
-            </div>
-        </div>
-
-        <div class="contenido-footer">
-            <!-- Logo del footer -->
-            <div class="marco-logo-footer">
-                <div class="logo-footer logo-footer-placeholder">
-                    LOGO<br>VisuAll<br>200x200px
-                </div>
-            </div>
-
-            <!-- Información de contacto -->
-            <div class="seccion-contacto-footer">
-                <div class="contenedor-contacto">
-                    <div class="titulo-contacto-footer">Contáctanos</div>
-                    <div class="texto-contacto-footer">+51 954584523</div>
-                    <div class="texto-contacto-footer">+51 954584302</div>
-                    <div class="texto-contacto-footer">at.clienteCix@visuall.com</div>
-                    <div class="texto-contacto-footer">at.clienteJLO@visuall.com</div>
-                </div>
-                <div class="input-standard-wrapper">
-                    <a href="#" class="enlace-politicas-footer">Políticas de privacidad</a>
-                </div>
-            </div>
-
-            <!-- Redes sociales -->
-            <div class="seccion-redes-footer">
-                <div class="contenedor-redes">
-                    <div class="red-social-footer">
-                        <div class="icono-red-footer icono-facebook">FB</div>
-                        <div class="texto-red-footer texto-facebook">Facebook</div>
-                    </div>
-                    <div class="red-social-footer">
-                        <div class="icono-red-footer icono-instagram">IG</div>
-                        <div class="texto-red-footer texto-instagram">Instagram</div>
-                    </div>
-                    <div class="red-social-youtube">
-                        <div class="icono-red-footer icono-youtube">YT</div>
-                        <div class="texto-red-footer texto-youtube">Youtube</div>
-                    </div>
-                    <div class="red-social-footer">
-                        <div class="icono-red-footer icono-twitter">TW</div>
-                        <div class="texto-red-footer texto-twitter">Twitter</div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Certificaciones -->
-            <div class="seccion-certificaciones-footer">
-                <div class="titulo-certificaciones-footer">
-                    <div class="texto-certificaciones">Certificaciones y normativas</div>
-                </div>
-                <div class="marco-certificaciones">
-                    <div class="contenedor-certificaciones-footer">
-                        <div class="imagen-certificacion imagen-certificacion-placeholder">UNCP<br>Logo</div>
-                        <div class="imagen-certificacion imagen-certificacion-placeholder">CIDESI<br>Logo</div>
-                    </div>
-                    <div class="contenedor-certificaciones-footer">
-                        <div class="imagen-certificacion imagen-certificacion-placeholder">INACAL<br>Logo</div>
-                        <div class="imagen-certificacion imagen-certificacion-placeholder">AIS<br>Logo</div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Suscripción -->
-            <div class="seccion-suscripcion-footer">
-                <div class="marco-suscripcion">
-                    <div class="contenedor-titulo-suscripcion">
-                        <div class="titulo-suscripcion-footer">Suscríbete a las notificaciones</div>
-                        <p class="descripcion-suscripcion-footer">Mantente actualizado con nuestras nuevas ofertas</p>
-                    </div>
-                    <div class="contenedor-formulario-suscripcion">
-                        <div class="campo-email-footer">
-                            <input type="email" class="placeholder-email" placeholder="Correo electrónico">
-                        </div>
-                        <button class="boton-suscribirse-footer">
-                            <div class="texto-suscribirse">Suscribirse</div>
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Derechos reservados -->
-        <div class="contenedor-derechos-footer">
-            <p class="texto-derechos-footer">® Todos los derechos reservados</p>
-            <p class="texto-empresa-footer">VisuAll S.A.C. - USAT, Chiclayo, Perú</p>
-        </div>
-    </footer>
 
 </body>
 
