@@ -56,10 +56,10 @@
 
                 <!-- ÁREA: imágenes -->
                 <div class="simulador-imagenes">
-                    <div class="imagen-box">
+                    <div class="imagen-box img-c-original">
                         <img id="img-original" src="../../../img/flor.jpg" alt="Original">
                     </div>
-                    <div class="imagen-box">
+                    <div class="imagen-box img-c-simulada">
                         <img id="img-simulada" src="../../../img/flor.jpg" alt="Simulada">
                     </div>
                 </div>
@@ -69,21 +69,21 @@
                     <fieldset class="diagnostico">
                         <legend>Tipo</legend>
 
-                        <div class="control-grid">
-                            <label>
+                        <div class="control-grid control-ast">
+                            <label class="label-control">
                                 <input type="radio" name="tipo" value="astigmatismo">
                                 Astigmatismo
                             </label>
-                            <input type="range" name="astigmatismo" min="0" max="7" value="3">
+                            <input class="input-control" type="range" name="astigmatismo" min="0" max="7" value="3">
                             <span class="valor-range">3</span>
                         </div>
 
-                        <div class="control-grid">
-                            <label>
+                        <div class="control-grid control-mio">
+                            <label class="label-control">
                                 <input type="radio" name="tipo" value="miopia">
                                 Miopía
                             </label>
-                            <input type="range" name="miopia" min="0" max="7" value="3">
+                            <input class="input-control" type="range" name="miopia" min="0" max="7" value="3">
                             <span class="valor-range">3</span>
                         </div>
 

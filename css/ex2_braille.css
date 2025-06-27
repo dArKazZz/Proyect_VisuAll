@@ -116,9 +116,16 @@
 
 
 /* RESPONSIVIDAD */
+/* @media (min-width: 1025px) {
+}
+@media (min-width: 601px) and (max-width: 1024px) {
+}
+@media (max-width: 600px) {
+} */
 
-
-@media (max-width: 1000px) {
+@media (min-width: 1025px) {
+}
+@media (min-width: 601px) and (max-width: 1024px) {
   .traductor {
     display: grid;
     grid-template-columns: 1fr;
@@ -127,3 +134,24 @@
     width: 100%;
   }
 }
+@media (max-width: 600px) {
+  .traductor {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 1.5rem;
+    width: 100%;
+  }
+  .area-traductor textarea{
+    min-height: 300px;
+  }
+  .boton-descarga{
+    margin: 0 auto;
+  }
+}
+
+
+
+
+
+
