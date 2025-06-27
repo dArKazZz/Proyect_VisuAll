@@ -6,7 +6,7 @@ main {
     display: flex;
     flex-wrap: wrap;
     background-color: #E0F0EF;
-    min-height: 100vh;
+    min-height: 80vh;
 }
 
 .contenedor-formulario {
@@ -111,6 +111,9 @@ label {
     flex: 1 1 400px;
     display: flex;
     align-items: stretch;
+    background: url(../img/imagen-registro.jpg);
+    background-size: cover;
+    background-position: center;
 }
 
 .imagen-registrarse img {
