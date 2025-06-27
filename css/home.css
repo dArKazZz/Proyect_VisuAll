@@ -2,11 +2,6 @@
    PÁGINA HOME
    ================================= */
 
-/* Importando tipo de letra 
-   ============================================================
-*/
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
-
 /* Espaciado entre el borde de la página
    ============================================================
 */
@@ -142,45 +137,49 @@ span.texto_carrusel {
 /* swiper button css */
 /* Para el botón de "Siguiente" */
 .swiper-button-next {
-    right: 35px; /* Separar 20px del borde derecho. Ajusta este valor. */
+    right: 35px;
+    /* Separar 20px del borde derecho. Ajusta este valor. */
 }
 
 /* Para el botón de "Anterior" */
 .swiper-button-prev {
-    left: 35px; /* Separar 20px del borde izquierdo. Ajusta este valor. */
+    left: 35px;
+    /* Separar 20px del borde izquierdo. Ajusta este valor. */
 }
 
 .nav-btn::before,
 .nav-btn::after {
-  font-size: 30px;
-  color: #fff;
+    font-size: 30px;
+    color: #fff;
 }
 
 .swiper-pagination-bullet {
-  opacity: 1;
-  height: 12px;
-  width: 12px;
-  background-color: #fff;
+    opacity: 1;
+    height: 12px;
+    width: 12px;
+    background-color: #fff;
 }
 
 .swiper-pagination-bullet-active {
-  border: 2px solid #fff;
-  background-color: #2B2C2E;
+    border: 2px solid #fff;
+    background-color: #2B2C2E;
 }
 
 .contenido_home {
-    margin-top: 20px; /* Ajusta este valor (ej. 20px, 30px, 1em, etc.) */
+    margin-top: 20px;
+    /* Ajusta este valor (ej. 20px, 30px, 1em, etc.) */
     /* ... otros estilos que ya tengas para .contenido_home ... */
 }
 
 /* Categoría de Productos destacados
    ============================================================
 */
-.subtitulo_home h1{
+.subtitulo_home h1 {
     margin-top: 70px;
     margin-bottom: 20px;
     font-size: 24px;
 }
+
 /* Contenedor rectángulo bordeado*/
 .contenido_categorias_main {
     /* Ocupar todo el espacio disponible (limitado por las características del main) */
@@ -199,13 +198,19 @@ span.texto_carrusel {
     padding: 20px;
 }
 
-
-
-
-
-
-
-
-
-
-
+.carrusel_categorias {
+    /* Ocupar todo el espacio disponible (limitado por las características del main) */
+    align-self: stretch;
+    /* Sombra y borde redondo */
+    /* Le quito de momento porque con el swiper se ve raro*/
+    /*box-shadow: 0 0 10px rgba(0, 0, 0, .25);*/
+    border-radius: 9px;
+    border: 0.5px solid #AAAAAA;
+    /* Altura del carrusel */
+    height: 100%;
+    /*Importante para que la imágen no se salga*/
+    overflow: hidden;
+    /* Esto permite que los elementos hijos con 'position: absolute' se posicionen en relación a este contenedor. */
+    position: relative;
+    padding: 20px;
+}
