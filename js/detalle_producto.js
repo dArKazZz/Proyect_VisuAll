@@ -1,7 +1,31 @@
 $(function () {
 
+    const idProducto = $('.tarjeta-producto-principal').attr('data-id');
+    const $cantidadProducto = $('#cantidad-producto');
+    const $btnAgregarPrincipal = $('#btnAgregarPrincipal');
 
     ////////// EVENTOS //////////
+
+    // 
+    function agregarProducto(id, cantidad) {
+        let cantidad_existente = 0;
+        let raw = localStorage.getItem(id);
+        if (raw !== null) {
+            cantidad_existente = parseInt(raw);
+        }
+        localStorage.setItem(id, cantidad + cantidad_existente);
+    };
+
+    // 
+    $btnAgregarPrincipal.on('click', function () {
+        let cantidad = parseInt($cantidadProducto.text());
+
+        $cantidadProducto.text(1);
+
+        agregarProducto(idProducto, cantidad);
+
+    });
+
 
     // Cambiar imagen
     $('.imagen-alternativa').on('click', function () {

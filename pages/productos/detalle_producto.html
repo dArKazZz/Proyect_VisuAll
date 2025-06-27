@@ -32,17 +32,14 @@
                 </div>
 
                 <!-- Contenido del detalle del producto -->
-                <div class="tarjeta-producto-principal">
+                <div class="tarjeta-producto-principal" data-id="1">
                     <!-- Imagenes -->
                     <div class="tarjeta-imagenes">
                         <!-- Imagenes alternativas -->
                         <div class="img-alternativas">
-                            <img src="../../img/productos/producto_b_baston1_a.avif" alt="img-alt1"
-                                class="imagen-alternativa">
-                            <img src="../../img/productos/producto_b_baston1_b.avif" alt="img-alt1"
-                                class="imagen-alternativa">
-                            <img src="../../img/productos/producto_b_baston1_c.avif" alt="img-alt1"
-                                class="imagen-alternativa">
+                            <img src="" alt="img-alt1" class="imagen-alternativa">
+                            <img src="" alt="img-alt1" class="imagen-alternativa">
+                            <img src="" alt="img-alt1" class="imagen-alternativa">
                         </div>
                         <!-- Imagen principal -->
                         <div class="contenedor-imagen-principal">
@@ -53,41 +50,41 @@
                     <div class="detalles">
                         <div class="datos-detalles">
                             <!-- nombre-producto -->
-                            <div class="p-nombre-producto">
-                                Bastón inteligente con vibración detector de obstáculos 110 cm
+                            <div class="p-nombre-producto" id="nombreProducto">
+                                [Nombre del producto]
                             </div>
-                            <div class="p-calificacion-producto valoracion-producto">★★★★☆</div>
+                            <div class="p-calificacion-producto valoracion-producto">[Calificación]</div>
                             <!-- Contenedor de datos -->
                             <div class="p-datos-producto">
                                 <div class="div-marca">
                                     <div class="sp">Marca:</div>
-                                    <div class="p-marca marca-produco">Titex</div>
+                                    <div class="p-marca marca-produco">[Marca]</div>
                                 </div>
                                 <div class="div-precio">
                                     <div class="sp">Precio:</div>
-                                    <div class="p-precio precio-producto">S/. 1480.00</div>
+                                    <div class="p-precio precio-producto">
+                                        S/. <span id="precio-producto">[Precio]</span>
+                                    </div>
                                 </div>
                                 <div class="div-cantidad">
                                     <div class="sp">Cantidad:</div>
                                     <div class="p-cantidad">
                                         <button class="btn-disminuir">-</button>
-                                        <span class="cantidad-actual">1</span>
+                                        <span class="cantidad-actual" id="cantidad-producto">1</span>
                                         <button class="btn-aumentar">+</button>
                                     </div>
                                 </div>
                             </div>
                         </div>
-                        <button class="boton-agregar-carrito">Agregar al carrito</button>
+                        <button class="boton-agregar-carrito" id="btnAgregarPrincipal">Agregar al carrito</button>
                     </div>
                 </div>
 
                 <!-- Descripción -->
                 <div class="descripcion">
                     <h2>Descripción</h2>
-                    <p>
-                        El bastón inteligente es una ayuda teconológica de viaje que se adapta al pliegue superior del
-                        bastón blanco. Sirve como una mejora al mismo y supera sus limitaciones por la detección de
-                        obstáculos por encima de la rodilla evitándolos más fácilmente.
+                    <p id="descripcionProducto">
+                        [Descripción del producto]
                     </p>
                 </div>
 
@@ -159,32 +156,15 @@
                 <div class="comentarios">
                     <h3>Comentarios</h3>
                     <div class="contenedor-comentario">
-
-                        <div class="comentario">
-                            <img src="https://placehold.co/280x174" alt="" class="imagen-comentario">
+                        <!-- Plantilla oculta -->
+                        <div class="comentario template" style="display:none;">
+                            <img src="" alt="" class="imagen-comentario">
                             <div class="datos-comentario">
-                                <div class="nombre-comentario">Eme</div>
-                                <div class="calificacion-comentario">★★★★☆</div>
-                                <div class="fecha-comentario">12/10/2023</div>
+                                <div class="nombre-comentario"></div>
+                                <div class="calificacion-comentario"></div>
+                                <div class="fecha-comentario"></div>
                             </div>
-                            <p class="contenido-comentario">
-                                "Excelente producto, me ha ayudado mucho en mi día a día. Muy recomendable."
-                            </p>
-                        </div>
-
-                        <div class="comentario">
-                            <img src="https://placehold.co/280x174" alt="" class="imagen-comentario">
-                            <div class="datos-comentario">
-                                <div class="nombre-comentario">Javier Prieto</div>
-                                <div class="calificacion-comentario">★★★★☆</div>
-                                <div class="fecha-comentario">28/02/2025</div>
-                            </div>
-                            <p class="contenido-comentario">
-                                Como padre de un niño con baja visión, agradezco muchísimo este producto. Le ha ayudado
-                                a
-                                reforzar su motricidad fina y a practicar el Braille en casa. El manual que lo acompaña
-                                es
-                                breve pero muy claro. ¡Un 10 para este tablero! </p>
+                            <p class="contenido-comentario"></p>
                         </div>
                     </div>
 
@@ -195,6 +175,8 @@
     </main>
 
     <script src="../../js/jquery-3.7.1.min.js"></script>
+    <!-- <script src="../../js/productos_lista.js"></script> -->
+    <script src="../../js/carga_detalle_productos.js"></script>
     <script src="../../js/detalle_producto.js"></script>
 
 </body>

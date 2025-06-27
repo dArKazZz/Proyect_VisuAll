@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "nombre": "Bastón inteligente con vibración detector de obstáculos 110 cm",
+    "marca": "Titex",
+    "calificacion": "★★★★☆",
+    "precio": 1480.00,
+    "imagen1": "../../img/productos/producto_b_baston1_a.avif",
+    "imagen2": "../../img/productos/producto_b_baston1_b.avif",
+    "imagen3": "../../img/productos/producto_b_baston1_c.avif",
+    "descripcion": "El bastón inteligente es una ayuda teconológica de viaje que se adapta al pliegue superior del bastón blanco. Sirve como una mejora al mismo y supera sus limitaciones por la detección de obstáculos por encima de la rodilla evitándolos más fácilmente.",
+    "comentarios": [
+      {
+        "usuario": "Eme",
+        "foto": "https://placehold.co/280x174",
+        "calificacion": "★★★★☆",
+        "fecha": "12/10/2023",
+        "contenido": "Excelente producto, me ha ayudado mucho en mi día a día. Muy recomendable."
+      },
+      {
+        "usuario": "Javier Prieto",
+        "foto": "https://placehold.co/280x174",
+        "calificacion": "★★★★☆",
+        "fecha": "28/02/2025",
+        "contenido": "Como padre de un niño con baja visión, agradezco muchísimo este producto..."
+      }
+    ]
+  },
+  
+  {
+    "id": 2,
+    "nombre": "Aje",
+    "marca": "Titex",
+    "calificacion": "★★★☆☆",
+    "precio": 850.00,
+    "imagen1": "../../img/productos/producto_j_ajedrez1_a.avif",
+    "imagen2": "../../img/productos/producto_b_baston1_b.avif",
+    "imagen3": "../../img/productos/producto_b_baston1_c.avif",
+    "descripcion": "a",
+    "comentarios":[]
+  }
+]
