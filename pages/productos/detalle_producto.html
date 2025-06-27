@@ -17,7 +17,8 @@
         <!-- Barra de navegación atrás -->
         <div class="supraCont">
             <div class="barra-retroceso">
-                <button class="boton-retroceso" onclick="">
+                <button class="boton-retroceso" type="button"
+                    onclick="window.location.href='../producto_categoria.html'">
                     <span class="icono-retroceso">←</span>
                     Atrás
                 </button>
@@ -36,29 +37,35 @@
                     <div class="tarjeta-imagenes">
                         <!-- Imagenes alternativas -->
                         <div class="img-alternativas">
-                            <img src="https://placehold.co/280x174" alt="img-alt1" class="imagen-alternativa">
-                            <img src="https://placehold.co/280x174" alt="img-alt1" class="imagen-alternativa">
-                            <img src="https://placehold.co/280x174" alt="img-alt1" class="imagen-alternativa">
+                            <img src="../../img/productos/producto_b_baston1_a.avif" alt="img-alt1"
+                                class="imagen-alternativa">
+                            <img src="../../img/productos/producto_b_baston1_b.avif" alt="img-alt1"
+                                class="imagen-alternativa">
+                            <img src="../../img/productos/producto_b_baston1_c.avif" alt="img-alt1"
+                                class="imagen-alternativa">
                         </div>
                         <!-- Imagen principal -->
                         <div class="contenedor-imagen-principal">
-                            <img src="https://placehold.co/280x174" alt="img" class="imagen-principal">
+                            <img src="../../img/productos/producto_b_baston1_a.avif" alt="img" class="imagen-principal">
                         </div>
                     </div>
                     <!-- Detalle -->
                     <div class="detalles">
                         <div class="datos-detalles">
-                            <div class="p-nombre-producto">Tabla para escritura</div>
-                            <div class="p-calificacion-producto">★★★★☆</div>
+                            <!-- nombre-producto -->
+                            <div class="p-nombre-producto">
+                                Bastón inteligente con vibración detector de obstáculos 110 cm
+                            </div>
+                            <div class="p-calificacion-producto valoracion-producto">★★★★☆</div>
                             <!-- Contenedor de datos -->
                             <div class="p-datos-producto">
                                 <div class="div-marca">
                                     <div class="sp">Marca:</div>
-                                    <div class="p-marca">Titex</div>
+                                    <div class="p-marca marca-produco">Titex</div>
                                 </div>
                                 <div class="div-precio">
                                     <div class="sp">Precio:</div>
-                                    <div class="p-precio">S/. 150.00</div>
+                                    <div class="p-precio precio-producto">S/. 1480.00</div>
                                 </div>
                                 <div class="div-cantidad">
                                     <div class="sp">Cantidad:</div>
@@ -78,12 +85,9 @@
                 <div class="descripcion">
                     <h2>Descripción</h2>
                     <p>
-                        Diseñada para la enseñanza del Braille, esta tabla facilita la construcción de palabras de hasta
-                        5
-                        letras. Ideal para estudiantes ciegos o con baja visión, permite practicar la escritura de
-                        manera
-                        precisa y accesible, promoviendo el aprendizaje autónomo y la fluidez en el uso del sistema
-                        Braille.
+                        El bastón inteligente es una ayuda teconológica de viaje que se adapta al pliegue superior del
+                        bastón blanco. Sirve como una mejora al mismo y supera sus limitaciones por la detección de
+                        obstáculos por encima de la rodilla evitándolos más fácilmente.
                     </p>
                 </div>
 
@@ -92,9 +96,9 @@
                     <h3>Productos que te pueden interesar</h3>
 
                     <div class="productos-mas">
-                        <div class="tarjeta-producto">
+                        <div class="tarjeta-producto producto">
                             <div class="imagen-producto">
-                                <img src="https://placehold.co/280x174" alt="Producto">
+                                <img src="../../img/productos/producto_j_ajedrez1_a.avif" alt="Producto">
                             </div>
                             <div class="div-marca">
                                 <div class="sp">Marca:</div>
@@ -108,7 +112,7 @@
 
                         <div class="tarjeta-producto">
                             <div class="imagen-producto">
-                                <img src="https://placehold.co/280x174" alt="Producto">
+                                <img src="../../img/productos/producto_j_domino1_a.avif" alt="Producto">
                             </div>
                             <div class="div-marca">
                                 <div class="sp">Marca:</div>
@@ -122,7 +126,7 @@
 
                         <div class="tarjeta-producto">
                             <div class="imagen-producto">
-                                <img src="https://placehold.co/280x174" alt="Producto">
+                                <img src="../../img/productos/producto_r__tabla1_a.avif" alt="Producto">
                             </div>
                             <div class="div-marca">
                                 <div class="sp">Marca:</div>
@@ -136,7 +140,7 @@
 
                         <div class="tarjeta-producto">
                             <div class="imagen-producto">
-                                <img src="https://placehold.co/280x174" alt="Producto">
+                                <img src="../../img/productos/producto_j_uno1_a.avif" alt="Producto">
                             </div>
                             <div class="div-marca">
                                 <div class="sp">Marca:</div>
@@ -190,6 +194,8 @@
         </div>
     </main>
 
+    <script src="../../js/jquery-3.7.1.min.js"></script>
+    <script src="../../js/detalle_producto.js"></script>
 
 </body>
 

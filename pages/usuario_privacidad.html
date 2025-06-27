@@ -5,33 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../css/global.css">
-    <link rel="stylesheet" href="../css/ex1_simulador.css">
-
-    <title>Carrito | VisuAll</title>
+    <link rel="stylesheet" href="../css/usuario_seguridad.css">
+    <title>Privacidad | VisuAll</title>
 </head>
-
-<!-- filtros para daltonismo -->
-<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
-    <filter id="protan">
-        <feColorMatrix type="matrix" values="0.567 0.433 0 0 0
-              0.558 0.442 0 0 0
-              0    0.242 0.758 0 0
-              0    0     0     1 0" />
-    </filter>
-    <filter id="deutan">
-        <feColorMatrix type="matrix" values="0.625 0.375 0     0 0
-              0.7   0.3   0     0 0
-              0     0.3   0.7   0 0
-              0     0     0     1 0" />
-    </filter>
-    <filter id="tritan">
-        <feColorMatrix type="matrix" values="0.95  0.05  0    0 0
-              0     0.433 0.567 0 0
-              0     0.475 0.525 0 0
-              0     0     0     1 0" />
-    </filter>
-</svg>
-
 
 <body>
 
@@ -53,11 +29,11 @@
                     <img class="icono" src="../img/ico-idioma.png" alt="Cambiar idioma">
                     <span class="texto-boton">Idioma</span>
                 </button>
-                <button class="boton-accion activo" id="boton-carrito">
+                <button class="boton-accion" id="boton-carrito">
                     <img class="icono" src="../img/ico-carrito.png" alt="Carrito de compras">
                     <span class="texto-boton">Carrito</span>
                 </button>
-                <button class="boton-accion" id="boton-cuenta">
+                <button class="boton-accion activo" id="boton-cuenta">
                     <img class="icono" src="../img/ico-perfil.png" alt="Cuenta de usuario">
                     <span class="texto-boton">Cuenta</span>
                 </button>
@@ -90,8 +66,8 @@
         </nav>
     </header>
 
-    <main class="contenido-principal">
-        <div class="contenedor">
+    <main id="contenido-principal">
+        <div class="contenedor-privacidad">
             <!-- Barra de navegación atrás -->
             <div class="barra-retroceso">
                 <button class="boton-retroceso">
@@ -100,84 +76,54 @@
                 </button>
             </div>
 
-            <!-- Título de la página -->
-            <div class="titulo">
-                <h1>Simulador</h1>
+            <!-- Contenedor principal con sidebar y contenido -->
+            <div class="contenedor-perfil-contenido">
+                <!-- Sidebar de perfil -->
+                <div class="sidebar-perfil">
+                    <div class="info-usuario">
+                        <img src="https://placehold.co/151x150" alt="Foto de perfil" class="foto-perfil">
+                        <h2 class="nombre-usuario">Luis Reyes</h2>
+                    </div>
+                    <nav class="menu-perfil">
+                        <a href="#" class="item-menu">Mi perfil</a>
+                        <a href="#" class="item-menu activo">Seguridad</a>
+                        <a href="#" class="item-menu">Privacidad</a>
+                        <a href="#" class="item-menu">Mis pedidos</a>
+                    </nav>
+                </div>
+
+                <!-- Contenido principal -->
+                <div class="contenido-privacidad">
+                    <!-- Sección de correo electrónico -->
+                    <div class="seccion-configuracion">
+                        <h2 class="titulo-seccion">CORREO ELECTRÓNICO</h2>
+                        <div class="config-body">
+                            <div class="inputs-correos">
+                                <input type="text" placeholder="correo@dominio.com">
+                                <input type="text" placeholder="correo_recuperacion@dominio.com">
+                            </div>
+                            <div class="botones-correo">
+                                <button class="boton-cuenta btn-editar">Editar</button>
+                                <button class="boton-cuenta btn-guardar">Guardar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sección de cambio de contraeña -->
+                    <div class="seccion-configuracion">
+                        <h2 class="titulo-seccion">CAMBIAR CONTRASEÑA</h2>
+                        <div class="config-body">
+                            <div class="inputs-contraseñas">
+                                <input type="text" placeholder="Contraseña actual">
+                                <input type="text" placeholder="Nueva contraseña">
+                            </div>
+                            <div class="botones-contraseña">
+                                <button class="btn-guardar">Guardar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-
-            <!-- Contenido del simulador -->
-            <section class="simulador">
-                <!-- 1. Botón de subir imagen -->
-                <!-- Agrupa los dos botones -->
-                <div class="simulador-acciones">
-                    <button type="button" class="boton-subir">Subir imagen</button>
-                    <button type="button" class="boton-reset">Volver a imagen de prueba</button>
-                </div>
-
-                <!-- 2. Previsualización de imágenes -->
-                <div class="simulador-imagenes">
-                    <div class="imagen-box">
-                        <img id="img-original" src="../img/flor.jpg" alt="Original">
-                    </div>
-                    <div class="imagen-box">
-                        <img id="img-simulada" src="../img/flor.jpg" alt="Simulada">
-                    </div>
-                </div>
-
-                <!-- 3. Controles de diagnóstico -->
-                <div class="simulador-controles">
-                    <!-- Tipo: Astigmatismo / Miopía -->
-                    <fieldset class="diagnostico">
-                        <legend>Tipo</legend>
-
-                        <!-- Astigmatismo -->
-                        <div class="control-grid">
-                            <label>
-                                <input type="radio" name="tipo" value="astigmatismo">
-                                Astigmatismo
-                            </label>
-                            <input type="range" name="astigmatismo" min="0" max="7" value="3">
-                            <span class="valor-range">3</span>
-                        </div>
-
-                        <!-- Miopía -->
-                        <div class="control-grid">
-                            <label>
-                                <input type="radio" name="tipo" value="miopia">
-                                Miopía
-                            </label>
-                            <input type="range" name="miopia" min="0" max="7" value="3">
-                            <span class="valor-range">3</span>
-                        </div>
-
-                        <!-- Daltonismo (sin slider) -->
-                        <div class="control-grid">
-                            <label>
-                                <input type="radio" name="tipo" value="daltonismo">
-                                Daltonismo
-                            </label>
-                        </div>
-
-                        <!-- Sub-opciones de Daltonismo, ocultas por defecto -->
-                        <div class="sub-daltonismo">
-                            <label>
-                                <input type="radio" name="daltonismo" value="protan" checked>
-                                Protan (rojo)
-                            </label>
-                            <label>
-                                <input type="radio" name="daltonismo" value="deutan">
-                                Deután (verde)
-                            </label>
-                            <label>
-                                <input type="radio" name="daltonismo" value="tritan">
-                                Tritán (azul)
-                            </label>
-                        </div>
-                    </fieldset>
-
-                </div>
-            </section>
-
         </div>
     </main>
 
@@ -291,10 +237,6 @@
             <p class="texto-empresa-footer">VisuAll S.A.C. - USAT, Chiclayo, Perú</p>
         </div>
     </footer>
-
-
-    <script src="../js/ex1_simulador.js"></script>
-
 
 </body>
 
