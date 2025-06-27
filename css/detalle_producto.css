@@ -22,7 +22,7 @@
 .barra-retroceso {
     align-self: stretch;
     height: 43px;
-    padding: 10px 0;
+    padding: 10px 40px;
     display: flex;
     justify-content: flex-start;
     align-items: center;
@@ -49,16 +49,29 @@
     font-weight: 700;
 }
 
-/* BODY */
+/* MAIN */
+
+/* main{
+    width: 90%;
+    margin: 0 auto;
+} */
+
 .contenedor-detalle{
-    width: 1440px;
-    padding: 10px 48px 30px 48px;
+    width: 90%;
+    margin: 0 auto;
+
+    padding: 10px 0px 30px 0px;
     background: white;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 15px;
+    gap: 20px;    
+    /* border: 1px solid #FFA500; */
 }
+
+/* .contenedor-detalle{
+    
+} */
 
 /* tarjetas */
 .tarjeta-imagenes, .detalles, .descripcion, .productos-relacionados, .comentarios, .comentario{
@@ -70,30 +83,50 @@
 
 }
 
+/* --- PRINCIPAL --- */
 .tarjeta-producto-principal{
-    width: 100%;
     display: grid;
-    grid-template-columns: 2fr 0.75fr;
-    gap: 20px;
+    grid-template-columns: 1.75fr 0.75fr;
+    gap: 50px;
+    align-items: start;
 }
 
 .tarjeta-imagenes{
     display: grid;
     grid-template-columns: 1fr 3fr;
-    gap: 20px;
+    gap:50px;
+}
+
+.tarjeta-imagenes img{
+    width: 100%;
+  height: auto;   /* <-- cambiado */
+  display: block;
 }
 
 .imagen-principal{
     width: 100%;
 }
+.tarjeta-producto-principal{
+    height: fit-content;
+}
 
 .img-alternativas{
     display: grid;
     grid-template-rows: repeat(3, 1fr);
-    gap: 5px;
+    gap: 10px;
 }
+
 .imagen-alternativa{
-    width: 100%;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.imagen-alternativa:hover{
+    box-shadow: 0px 0px 5px #aaa;
+    filter: brightness(0.95);
+}
+.contenedor-imagen-principal{
+    display: flex;
+    
 }
 
 /* ----------------------------------------- */
@@ -111,27 +144,38 @@
 }
 .div-marca, .div-precio, .div-cantidad{
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1.75fr 1fr;
 }
 
 /* CANTIDADES */
-
-.p-cantidad{
-    display: grid;
-    grid-template-columns: 1fr 1.5fr 1fr;
-    text-align: center;
-    align-items: center;
+.div-cantidad {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  column-gap: 12px;
+  align-items: center;
 }
-.p-cantidad button{
-    width: 100%;
-    background: #000000;
-    border: none;
-    border-radius: 4px;
-    color: rgb(255, 255, 255);
-    font-weight: 600;
-    cursor: pointer;
-    padding: 10px 20px;
-    transition: all 0.3s ease;
+
+.p-cantidad {
+  display: grid;
+  grid-template-columns: 32px auto 32px; /* botones fijos de 32px */
+  column-gap: 8px;
+  align-items: center;
+  justify-items: center;
+}
+.p-cantidad button {
+  width: 100%;      /* rellena esos 32px */
+  height: 32px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 18px;  /* agranda el símbolo */
+  line-height: 1;
+  cursor: pointer;
+}
+.p-cantidad .cantidad-actual {
+  font-size: 16px;
+  font-weight: 500;
 }
 
 /* BOTON AGREGAR */
@@ -154,6 +198,10 @@
 }
 
 /* Estilos detalles */
+.descripcion p{
+    padding-top: 10px;
+    /* border: 1px solid #333;; */
+}
 .p-nombre-producto{
     font-size: 24px;
     font-weight: 700;
@@ -174,25 +222,44 @@
 
 }
 
-.productos-mas{
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    gap: 20px;    
+.productos-relacionados h3{
+    margin-bottom: 20px;
 }
 
-/* Tarjetas de productos */
-.tarjeta-producto {
-    flex: 1;
-    height: 383px;
-    padding: 20px;
+.productos-mas{
+    display: flex;
+  flex-wrap: wrap;            /* permite que bajen a la siguiente línea */
+  justify-content: space-around;    /* centra siempre las filas */
+  gap: 20px; 
+}
+
+.tarjeta-imagenes img{
+    border-radius: 8px;
     background: white;
     box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
     border: 0.5px solid rgba(0, 0, 0, 0.15);
     border-radius: 8px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 20px;
+    padding: 20px;
+}
+/* .productos-mas{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;    
+} */
+
+
+/* Tarjetas de productos */
+.tarjeta-producto {
+    flex: 0 0 300px;      /* ancho fijo de 200px */
+  padding: 20px;
+  background: white;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+  border: 0.5px solid rgba(0, 0, 0, 0.15);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
 }
 
 .imagen-producto {
@@ -238,14 +305,10 @@
 }
 
 .precio-producto {
-    align-self: stretch;
-    flex: 1;
     display: flex;
     align-items: center;
     color: black;
     font-size: 20px;
-    
-    font-weight: 400;
     text-align: center;
 }
 
@@ -267,8 +330,8 @@
 /* Contenedor general */
 .comentarios {
     width: 100%;
-  margin: 0 auto;
-  padding: 1rem;
+    margin: 0 auto;
+    padding: 1rem;
 }
 .comentarios h3 {
   font-size: 1.5rem;
@@ -285,7 +348,8 @@
   margin-bottom: 1rem;
 
   display: grid;
-    grid-template-columns: 1fr 1.5fr 12fr;
+  grid-template-columns: 0.75fr 1.75fr 12fr;
+  gap: 40px
 }
 
 /* Avatar circular */
@@ -311,8 +375,8 @@
  
 /* Datos (nombre + estrellas + fecha) */
 .datos-comentario {
-    display: grid;
-    grid-template-rows: auto 1fr auto;
+    display: flex;
+    flex-direction: column;
     text-align: center;
 }
 
@@ -349,5 +413,56 @@
   margin: 0;  /* ya hay separación en .comentario */
   flex-basis: 100%;
 }
+/*  */
+main{
+    /* border: 1px solid red; */
+    /* width: 100%; */
+}
+
+/* .contenedor-detalle{
+    /* border: 1px solid rgb(37, 190, 70); */
+    /* width: 100%;
+} */
 
 
+/* RESPONSIVIDAD */
+
+@media (min-width: 1200px) {
+    
+}
+
+/* (min-width: 768px) */
+
+@media (max-width: 1000px) {
+    .tarjeta-producto-principal{
+        display: flex;
+        flex-direction: column-reverse;
+    }
+    .tarjeta-imagenes{
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 3fr;
+    }
+    .img-alternativas{
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr;
+    }
+
+    .productos-mas{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .detalles{
+        width: 50%;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 768px) {
+  .productos-mas {
+    flex-direction: column;
+    align-items: center;      /* centra cada tarjeta en la columna */
+    gap: 20px;
+  }
+}

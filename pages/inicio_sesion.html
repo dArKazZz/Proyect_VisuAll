@@ -5,13 +5,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../css/global.css">
-    <link rel="stylesheet" href="../css/ex2_braille.css">
-
-    <title>Carrito | VisuAll</title>
+    <link rel="stylesheet" href="../css/inicio_sesion.css">
+    <link rel="icon" href="../img/Icono_VisuAll.png" type="image/png">
+    <title>Iniciar Sesión | VisuAll</title>
 </head>
 
 <body>
-
     <header id="encabezado-sitio">
         <div class="encabezado-principal">
             <div class="contenedor-logo">
@@ -30,14 +29,11 @@
                     <img class="icono" src="../img/ico-idioma.png" alt="Cambiar idioma">
                     <span class="texto-boton">Idioma</span>
                 </button>
-                <button class="boton-accion activo" id="boton-carrito">
+                <button class="boton-accion" id="boton-carrito">
                     <img class="icono" src="../img/ico-carrito.png" alt="Carrito de compras">
                     <span class="texto-boton">Carrito</span>
                 </button>
-                <button class="boton-accion" id="boton-cuenta">
-                    <img class="icono" src="../img/ico-perfil.png" alt="Cuenta de usuario">
-                    <span class="texto-boton">Cuenta</span>
-                </button>
+                <a href="inicio_sesion.html" class="boton-inicio-sesion boton-accion" id="boton-cuenta">Iniciar Sesión</a>
             </div>
         </div>
         <nav class="navegacion-principal">
@@ -52,13 +48,13 @@
                     <a href="#" class="enlace-navegacion">Nosotros</a>
                 </li>
                 <li class="elemento-navegacion">
-                    <a href="#" class="enlace-navegacion">Servicios</a>
+                    <a href="servicios.html" class="enlace-navegacion">Servicios</a>
                 </li>
                 <li class="elemento-navegacion">
-                    <a href="#" class="enlace-navegacion">Productos</a>
+                    <a href="productos.html" class="enlace-navegacion">Productos</a>
                 </li>
                 <li class="elemento-navegacion">
-                    <a href="#" class="enlace-navegacion">Contáctanos</a>
+                    <a href="contactanos.html" class="enlace-navegacion">Contáctanos</a>
                 </li>
                 <li class="elemento-navegacion">
                     <a href="#" class="enlace-navegacion">Preguntas frecuentes</a>
@@ -67,40 +63,33 @@
         </nav>
     </header>
 
-    <main class="contenido-principal">
-        <div class="contenedor">
-            <!-- Barra de navegación atrás -->
-            <div class="barra-retroceso">
-                <button class="boton-retroceso">
-                    <span class="icono-retroceso">←</span>
-                    Atrás
-                </button>
+    <main>
+        <div class="contenedor-formulario">
+            <div class="titulos">
+                <h2>Iniciar Sesión</h2>
+                <h3>¡Bienvenido a VisuAll!</h3>
             </div>
+            <div id="formulario">
+                <form>
+                    <label for="correo">Correo electrónico</label>
+                    <input class="inicio-input" type="email" id="correo" name="correo" placeholder="ejemplo@correo.com"
+                        required>
 
-            <!-- Título de la página -->
-            <div class="titulo">
-                <h1>Traductor</h1>
+                    <label for="clave">Contraseña</label>
+                    <input class="inicio-input" type="password" id="clave" name="clave"
+                        placeholder="Ingresar contraseña*" required>
+
+                    <button type="submit" class="botones">Iniciar Sesión</button>
+                    <a href="#" class="enlace-secundario">¿Olvidaste tu contraseña?</a>
+                    <button type="button" class="botones">Iniciar Sesión con Google</button>
+                    <p id="texto-secundario">¿No tienes una cuenta?</p>
+                    <a href="#" class="botones">Registrarse</a>
+                </form>
             </div>
+        </div>
 
-            <!-- Contenido del simulador -->
-            <!-- Traductor -->
-            <section class="traductor">
-                <!-- Input de texto plano -->
-                <div class="area-traductor">
-                    <textarea id="input-text" placeholder="Escribe aquí tu texto…"></textarea>
-                </div>
-
-                <!-- Output en Braille/BRF (sólo lectura) -->
-                <div class="area-traductor">
-                    <textarea id="output-text" readonly placeholder="Aquí verás la traducción en Braille…"></textarea>
-                </div>
-
-                <!-- Botón de descarga -->
-                <button id="download-brf" class="boton-descarga">
-                    DESCARGAR .BRF PARA IMPRESORAS
-                </button>
-            </section>
-
+        <div class="imagen-inicio-sesion">
+            <!-- <img src="../img/imagen_inicio_sesion.jpg" alt="Inicio de Sesion"> -->
         </div>
     </main>
 
@@ -214,9 +203,6 @@
             <p class="texto-empresa-footer">VisuAll S.A.C. - USAT, Chiclayo, Perú</p>
         </div>
     </footer>
-
-    <script src="../js/ex2_braille.js"></script>
-
 </body>
 
 </html>

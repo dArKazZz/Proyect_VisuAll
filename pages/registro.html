@@ -5,13 +5,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../css/global.css">
-    <link rel="stylesheet" href="../css/ex1_simulador.css">
-
-    <title>Carrito | VisuAll</title>
+    <link rel="stylesheet" href="../css/registro.css">
+    <link rel="icon" href="../img/Icono_VisuAll.png" type="image/png">
+    <title>Registrarse | VisuAll</title>
 </head>
 
 <body>
-
     <header id="encabezado-sitio">
         <div class="encabezado-principal">
             <div class="contenedor-logo">
@@ -30,14 +29,12 @@
                     <img class="icono" src="../img/ico-idioma.png" alt="Cambiar idioma">
                     <span class="texto-boton">Idioma</span>
                 </button>
-                <button class="boton-accion activo" id="boton-carrito">
+                <button class="boton-accion" id="boton-carrito">
                     <img class="icono" src="../img/ico-carrito.png" alt="Carrito de compras">
                     <span class="texto-boton">Carrito</span>
                 </button>
-                <button class="boton-accion" id="boton-cuenta">
-                    <img class="icono" src="../img/ico-perfil.png" alt="Cuenta de usuario">
-                    <span class="texto-boton">Cuenta</span>
-                </button>
+                <a href="inicio_sesion.html" class="boton-inicio-sesion boton-accion" id="boton-cuenta">Iniciar
+                    Sesión</a>
             </div>
         </div>
         <nav class="navegacion-principal">
@@ -52,13 +49,13 @@
                     <a href="#" class="enlace-navegacion">Nosotros</a>
                 </li>
                 <li class="elemento-navegacion">
-                    <a href="#" class="enlace-navegacion">Servicios</a>
+                    <a href="servicios.html" class="enlace-navegacion">Servicios</a>
                 </li>
                 <li class="elemento-navegacion">
-                    <a href="#" class="enlace-navegacion">Productos</a>
+                    <a href="productos.html" class="enlace-navegacion">Productos</a>
                 </li>
                 <li class="elemento-navegacion">
-                    <a href="#" class="enlace-navegacion">Contáctanos</a>
+                    <a href="contactanos.html" class="enlace-navegacion">Contáctanos</a>
                 </li>
                 <li class="elemento-navegacion">
                     <a href="#" class="enlace-navegacion">Preguntas frecuentes</a>
@@ -67,91 +64,42 @@
         </nav>
     </header>
 
-    <main class="contenido-principal">
-        <div class="contenedor">
-            <!-- Barra de navegación atrás -->
-            <div class="barra-retroceso">
-                <button class="boton-retroceso">
-                    <span class="icono-retroceso">←</span>
-                    Atrás
-                </button>
-            </div>
-
-            <!-- Título de la página -->
-            <div class="titulo">
-                <h1>Simulador</h1>
-            </div>
-
-            <!-- Contenido del simulador -->
-            <section class="simulador">
-                <!-- 1. Botón de subir imagen -->
-                <button type="button" class="boton-subir">Subir imagen</button>
-
-                <!-- 2. Previsualización de imágenes -->
-                <div class="simulador-imagenes">
-                    <div class="imagen-box">
-                        <img id="img-original" src="../img/flor.jpg" alt="Original">
-                    </div>
-                    <div class="imagen-box">
-                        <img id="img-simulada" src="../img/flor.jpg" alt="Simulada">
-                    </div>
-                </div>
-
-                <!-- 3. Controles de diagnóstico -->
-                <div class="simulador-controles">
-                    <!-- Tipo: Astigmatismo / Miopía -->
-                    <fieldset class="diagnostico">
-                        <legend>Tipo</legend>
-
-                        <!-- Astigmatismo -->
-                        <div class="control-grid">
-                            <label>
-                                <input type="radio" name="tipo" value="astigmatismo">
-                                Astigmatismo
-                            </label>
-                            <input type="range" name="astigmatismo" min="0" max="7" value="3">
-                            <span class="valor-range">3</span>
-                        </div>
-
-                        <!-- Miopía -->
-                        <div class="control-grid">
-                            <label>
-                                <input type="radio" name="tipo" value="miopia">
-                                Miopía
-                            </label>
-                            <input type="range" name="miopia" min="0" max="7" value="3">
-                            <span class="valor-range">3</span>
-                        </div>
-
-                        <!-- Daltonismo (sin slider) -->
-                        <div class="control-grid">
-                            <label>
-                                <input type="radio" name="tipo" value="daltonismo">
-                                Daltonismo
-                            </label>
-                        </div>
-
-                        <!-- Sub-opciones de Daltonismo, ocultas por defecto -->
-                        <div class="sub-daltonismo">
-                            <label>
-                                <input type="radio" name="daltonismo" value="protan" checked>
-                                Protan (rojo)
-                            </label>
-                            <label>
-                                <input type="radio" name="daltonismo" value="deutan">
-                                Deután (verde)
-                            </label>
-                            <label>
-                                <input type="radio" name="daltonismo" value="tritan">
-                                Tritán (azul)
-                            </label>
-                        </div>
-                    </fieldset>
-
-                </div>
-            </section>
-
+    <main>
+        <div class="imagen-registrarse">
+            <!-- <img src="../img/imagen-registro.jpg" alt="Registrarse"> -->
         </div>
+        <div class="contenedor-formulario">
+            <div class="titulos">
+                <h2>¡Regístrate en VisuAll!</h2>
+            </div>
+            <div id="formulario">
+                <form>
+                    <div class="grupo-doble">
+                        <div>
+                            <label for="nombres">Nombres</label>
+                            <input class="inicio-input" type="text" id="nombres" name="nombres"
+                                placeholder="Ingresar nombres*" required>
+                        </div>
+                        <div>
+                            <label for="apellidos">Apellidos</label>
+                            <input class="inicio-input" type="text" id="apellidos" name="apellidos"
+                                placeholder="Ingresar apellidos*" required>
+                        </div>
+                    </div>
+                    <label for="correo">Correo electrónico</label>
+                    <input class="inicio-input" type="email" id="correo" name="correo" placeholder="ejemplo@correo.com"
+                        required>
+                    <label for="telefono">Teléfono</label>
+                    <input class="inicio-input" type="tel" id="telefono" name="telefono" placeholder="+51" required>
+                    <label for="clave">Contraseña</label>
+                    <input class="inicio-input" type="password" id="clave" name="clave"
+                        placeholder="Ingresar contraseña*" required>
+
+                    <button type="submit" class="botones">Crear cuenta</button>
+                </form>
+            </div>
+        </div>
+
     </main>
 
     <footer class="pie-pagina" id="pie-pagina">
@@ -264,11 +212,6 @@
             <p class="texto-empresa-footer">VisuAll S.A.C. - USAT, Chiclayo, Perú</p>
         </div>
     </footer>
-
-
-    <script src="../js/ex1_simulador.js"></script>
-
-
 </body>
 
 </html>
