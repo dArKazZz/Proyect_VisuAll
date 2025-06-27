@@ -1,0 +1,135 @@
+/* =================================
+   PÁGINA POLÍTICA DE PRIVACIDAD
+   ================================= */
+
+/* Contenedor principal*/
+main {
+    padding: 10px 48px 30px 48px;
+    background: white;
+}
+
+/* Barra de navegación atrás */
+.barra-retroceso {
+    align-self: stretch;
+    height: 43px;
+    padding: 10px 0;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+}
+
+.boton-retroceso {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: black;
+    font-size: 15px;
+    font-weight: 300;
+}
+
+.icono-retroceso {
+    color: black;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+/* Título de la página */
+.contenedor-politica-titulo h1 {
+    flex: 1;
+    color: black;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+/* Introducción */
+.introduccion-politica {
+    background-color: #FFFFFF;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #AAAAAA;
+    margin-bottom: 30px;
+    font-size: 16px;
+    line-height: 1.6;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .25);
+}
+
+/* Subtítulo */
+.contenedor-politica-subtitulo h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+details {
+    padding: 1rem;
+    border: 1px solid #AAAAAA;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .25);
+    margin-bottom: 1rem; 
+    cursor: pointer;
+}
+
+summary {
+    list-style: none;
+}
+
+summary.politica-titulo {
+    position: relative;
+    padding-right: 2rem;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+summary.politica-titulo::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 50px;
+    height: 50px;
+    background-image: url('../img/ico-mas.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* Ícono cuando está abierto: signo - */
+details[open] > summary.politica-titulo::after {
+    background-image: url('../img/ico-menos.png');
+}
+
+.politica-contenenido {
+    margin-top: 10px;
+    font-size: 16px;
+    padding: 10px;
+    text-align: justify;
+}
+
+.lista-politica{
+    padding: 10px;
+    list-style: none;
+}
+
+.lista-politica span{
+    font-weight: bold;
+}
+
+.lista-politica li {
+    margin-bottom: 1rem;
+}
+
+.lista-politica-cookies li {
+    padding: 10px;
+    margin-left: 30px;
+}
+
+.lista-politica-cookies ul {
+    padding-left: 10px;
+}
