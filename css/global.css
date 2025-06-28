@@ -376,42 +376,6 @@ body {
     margin-top: -1px;
 }
 
-/* Iconos específicos de redes sociales */
-.icono-facebook {
-    width: 21px;
-    height: 20px;
-    background-color: #FFFFFF;
-    border-radius: 3px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #4B5B6F;
-    font-size: 8px;
-    font-weight: bold;
-}
-
-.texto-facebook {
-    width: 67px;
-}
-
-.icono-instagram {
-    width: 21px;
-    height: 21px;
-    background-color: #FFFFFF;
-    border-radius: 3px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #4B5B6F;
-    font-size: 8px;
-    font-weight: bold;
-}
-
-.texto-instagram {
-    width: 71px;
-    margin-top: -0.67px;
-}
-
 .red-social-youtube {
     display: flex;
     width: 95px;
@@ -423,41 +387,7 @@ body {
     flex-grow: 1;
 }
 
-.icono-youtube {
-    width: 19px;
-    height: 15px;
-    background-color: #ffffff;
-    border-radius: 3px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #4b5b6f;
-    font-size: 7px;
-    font-weight: bold;
-}
 
-.texto-youtube {
-    width: 59px;
-    margin-top: -0.67px;
-}
-
-.icono-twitter {
-    width: 21px;
-    height: 17px;
-    background-color: #ffffff;
-    border-radius: 3px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #4b5b6f;
-    font-size: 7px;
-    font-weight: bold;
-}
-
-.texto-twitter {
-    width: 49px;
-    margin-top: -0.67px;
-}
 
 /* Certificaciones */
 .seccion-certificaciones-footer {
@@ -712,57 +642,7 @@ body {
     font-size: 14px;
 }
 
-.icono-facebook {
-    width: 21px;
-    height: 20px;
-    background-color: #ffffff;
-    border-radius: 3px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #4b5b6f;
-    font-size: 8px;
-    font-weight: bold;
-}
 
-.icono-instagram {
-    width: 21px;
-    height: 21px;
-    background-color: #ffffff;
-    border-radius: 3px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #4b5b6f;
-    font-size: 8px;
-    font-weight: bold;
-}
-
-.icono-youtube {
-    width: 19px;
-    height: 15px;
-    background-color: #ffffff;
-    border-radius: 3px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #4b5b6f;
-    font-size: 7px;
-    font-weight: bold;
-}
-
-.icono-twitter {
-    width: 21px;
-    height: 17px;
-    background-color: #ffffff;
-    border-radius: 3px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #4b5b6f;
-    font-size: 7px;
-    font-weight: bold;
-}
 
 .imagen-certificacion-placeholder {
     width: 125px;
@@ -781,42 +661,39 @@ body {
     text-align: center;
 }
 
-/* Botón de ayuda flotante */
-.boton-ayuda-flotante {
-    position: fixed;
-    top: 163px;
-    right: 0;
-    width: 45px;
-    height: 45px;
-    background: #F5A623;
-    border-top-left-radius: 8px;
-    border-bottom-left-radius: 8px;
+.contenedor-logo-busqueda {
     display: flex;
-    justify-content: center;
-    align-items: center;
-    cursor: pointer;
-    z-index: 1000;
-    padding: 5px;
+    flex-direction: row;
+    gap: 1rem;
+    width: 100%
 }
 
-/* Menú hamburguesa */
-.menu-hamburguesa {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-}
+@media screen and (max-width: 768px) {
+    /* * {
+        border: 1px solid red;
+    } */
 
-.icono-hamburguesa {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 6px;
-}
+    #encabezado-sitio {
+        display: flex;
+        flex-direction: column;
+    }
 
-.linea-hamburguesa {
-    width: 21px;
-    height: 2px;
-    background: white;
-    border-radius: 4px;
+    .encabezado-principal {
+        display: flex;
+        flex-direction: column;
+        height: fit-content;
+        padding: 10px;
+    }
+
+    .contenedor-logo-busqueda {
+        display: flex;
+        flex-direction: row;
+        gap: 1rem;
+        width: 100%
+    }
+
+
+    .barra-busqueda {
+        width: 100%;
+    }
 }
