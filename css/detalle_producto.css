@@ -10,7 +10,7 @@
     flex: 1;
     color: black;
     font-size: 24px;
-    
+
     font-weight: 700;
     margin: 0;
     display: flex;
@@ -38,14 +38,14 @@
     gap: 10px;
     color: black;
     font-size: 15px;
-    
+
     font-weight: 300;
 }
 
 .icono-retroceso {
     color: black;
     font-size: 36px;
-    
+
     font-weight: 700;
 }
 
@@ -56,7 +56,7 @@
     margin: 0 auto;
 } */
 
-.contenedor-detalle{
+.contenedor-detalle {
     width: 90%;
     margin: 0 auto;
 
@@ -65,7 +65,7 @@
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 20px;    
+    gap: 20px;
     /* border: 1px solid #FFA500; */
 }
 
@@ -74,7 +74,12 @@
 } */
 
 /* tarjetas */
-.tarjeta-imagenes, .detalles, .descripcion, .productos-relacionados, .comentarios, .comentario{
+.tarjeta-imagenes,
+.detalles,
+.descripcion,
+.productos-relacionados,
+.comentarios,
+.comentario {
     background: white;
     box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
     border: 0.5px solid rgba(0, 0, 0, 0.15);
@@ -84,98 +89,110 @@
 }
 
 /* --- PRINCIPAL --- */
-.tarjeta-producto-principal{
+.tarjeta-producto-principal {
     display: grid;
     grid-template-columns: 1.75fr 1fr;
     gap: 50px;
     align-items: start;
 }
 
-.tarjeta-imagenes{
+.tarjeta-imagenes {
     display: grid;
     grid-template-columns: 1fr 3fr;
-    gap:50px;
+    gap: 50px;
 }
 
-.tarjeta-imagenes img{
+.tarjeta-imagenes img {
     width: 100%;
-  height: auto;   /* <-- cambiado */
-  display: block;
+    height: auto;
+    /* <-- cambiado */
+    display: block;
 }
 
-.imagen-principal{
+.imagen-principal {
     width: 100%;
 }
-.tarjeta-producto-principal{
+
+.tarjeta-producto-principal {
     height: fit-content;
 }
 
-.img-alternativas{
+.img-alternativas {
     display: grid;
     grid-template-rows: repeat(3, 1fr);
     gap: 10px;
 }
 
-.imagen-alternativa{
+.imagen-alternativa {
     cursor: pointer;
     transition: all 0.2s ease;
 }
-.imagen-alternativa:hover{
+
+.imagen-alternativa:hover {
     box-shadow: 0px 0px 5px #aaa;
     filter: brightness(0.95);
 }
-.contenedor-imagen-principal{
+
+.contenedor-imagen-principal {
     display: flex;
-    
+
 }
 
 /* ----------------------------------------- */
 /* DETALLE */
-.datos-detalles{
+.datos-detalles {
     display: grid;
     gap: 20px;
     font-weight: bold;
     font-size: 1.2em;
 }
 
-.p-datos-producto{
+.p-datos-producto {
     display: grid;
     gap: 20px;
 }
-.div-marca, .div-precio, .div-cantidad{
+
+.div-marca,
+.div-precio,
+.div-cantidad {
     display: grid;
     grid-template-columns: 1.5fr 1fr;
 }
 
 /* CANTIDADES */
 .div-cantidad {
-  display: grid;
-  grid-template-columns: 1.5fr 1fr;
-  column-gap: 12px;
-  align-items: center;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    column-gap: 12px;
+    align-items: center;
 }
 
 .p-cantidad {
-  display: grid;
-  grid-template-columns: 32px auto 32px; /* botones fijos de 32px */
-  column-gap: 8px;
-  align-items: center;
-  justify-items: center;
+    display: grid;
+    grid-template-columns: 32px auto 32px;
+    /* botones fijos de 32px */
+    column-gap: 8px;
+    align-items: center;
+    justify-items: center;
 }
+
 .p-cantidad button {
-  width: 100%;      /* rellena esos 32px */
-  height: 32px;
-  background: #000;
-  color: #fff;
-  border: none;
-  border-radius: 4px;
-  font-size: 18px;  /* agranda el símbolo */
-  line-height: 1;
-  cursor: pointer;
+    width: 100%;
+    /* rellena esos 32px */
+    height: 32px;
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 18px;
+    /* agranda el símbolo */
+    line-height: 1;
+    cursor: pointer;
 }
+
 .p-cantidad .cantidad-actual {
-  font-size: 16px;
-  font-weight: 500;
+    font-size: 16px;
+    font-weight: 500;
 }
 
 /* BOTON AGREGAR */
@@ -198,22 +215,24 @@
     background: #e69412;
 }
 
-.descripcion{
+.descripcion {
     width: 100%;
 }
 
 /* Estilos detalles */
-.descripcion p{
+.descripcion p {
     padding-top: 10px;
     /* border: 1px solid #333;; */
 }
-.p-nombre-producto{
+
+.p-nombre-producto {
     font-size: 24px;
     font-weight: 700;
     color: black;
     margin: 0;
 }
-.p-calificacion-producto{
+
+.p-calificacion-producto {
     font-size: 1.2em;
     color: #FFA500;
     margin: 5px 0;
@@ -227,18 +246,20 @@
 
 }
 
-.productos-relacionados h3{
+.productos-relacionados h3 {
     margin-bottom: 20px;
 }
 
-.productos-mas{
+.productos-mas {
     display: flex;
-  flex-wrap: wrap;            /* permite que bajen a la siguiente línea */
-  justify-content: space-around;    /* centra siempre las filas */
-  gap: 20px; 
+    flex-wrap: wrap;
+    /* permite que bajen a la siguiente línea */
+    justify-content: space-around;
+    /* centra siempre las filas */
+    gap: 20px;
 }
 
-.tarjeta-imagenes img{
+.tarjeta-imagenes img {
     border-radius: 8px;
     background: white;
     box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
@@ -246,6 +267,7 @@
     border-radius: 8px;
     padding: 20px;
 }
+
 /* .productos-mas{
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -255,16 +277,17 @@
 
 /* Tarjetas de productos */
 .tarjeta-producto {
-    flex: 0 0 300px;      /* ancho fijo de 200px */
-  padding: 20px;
-  background: white;
-  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
-  border: 0.5px solid rgba(0, 0, 0, 0.15);
-  border-radius: 8px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 20px;
+    flex: 0 0 300px;
+    /* ancho fijo de 200px */
+    padding: 20px;
+    background: white;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+    border: 0.5px solid rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
 }
 
 .imagen-producto {
@@ -292,7 +315,7 @@
     align-items: center;
     color: black;
     font-size: 15px;
-    
+
     font-weight: 300;
     text-align: center;
 }
@@ -304,7 +327,7 @@
     align-items: center;
     color: black;
     font-size: 20px;
-    
+
     font-weight: 400;
     text-align: center;
 }
@@ -338,34 +361,35 @@
     margin: 0 auto;
     padding: 1rem;
 }
+
 .comentarios h3 {
-  font-size: 1.5rem;
-  margin-bottom: 1rem;
-  font-weight: 600;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
 }
 
 /* Cada tarjeta de comentario */
 .comentario {
-  background: #fff;
-  border: 1px solid #e0e0e0;
-  border-radius: 8px;
-  padding: 1rem;
-  margin-bottom: 1rem;
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
 
-  display: grid;
-  grid-template-columns: 0.75fr 1.75fr 12fr;
-  gap: 40px
+    display: grid;
+    grid-template-columns: 0.75fr 1.75fr 12fr;
+    gap: 40px
 }
 
 /* Avatar circular */
 .imagen-comentario {
-  width: 64px;
-  height: 64px;
-  flex-shrink: 0;
-  border-radius: 50%;
-  object-fit: cover;
-  background: #ccc;
-  margin-right: 1rem;
+    width: 64px;
+    height: 64px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #ccc;
+    margin-right: 1rem;
 }
 
 /* Si no tienes img y usas .contenedor-comentario, ponla encima del img:
@@ -377,7 +401,7 @@
   background: #bdbdbd;
   margin-right: 1rem;
 }*/
- 
+
 /* Datos (nombre + estrellas + fecha) */
 .datos-comentario {
     display: flex;
@@ -386,15 +410,15 @@
 }
 
 .nombre-comentario {
-  font-size: 1rem;
-  font-weight: 600;
+    font-size: 1rem;
+    font-weight: 600;
 }
 
 .calificacion-comentario {
-  /* Si usas caracteres ★/☆ */
-  color: #ffb400;
-  font-size: 1rem;
-  line-height: 1;
+    /* Si usas caracteres ★/☆ */
+    color: #ffb400;
+    font-size: 1rem;
+    line-height: 1;
 }
 
 /* Si prefieres iconos SVG o Font-Awesome pon:
@@ -409,21 +433,23 @@
 
 /* Texto del comentario */
 .contenido-comentario {
-  font-size: 1rem;
-  line-height: 1.5;
-  color: #424242;
-  margin: 0;  /* ya hay separación en .comentario */
-  flex-basis: 100%;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #424242;
+    margin: 0;
+    /* ya hay separación en .comentario */
+    flex-basis: 100%;
 }
+
 /*  */
-main{
+main {
     /* border: 1px solid red; */
     /* width: 100%; */
 }
 
 /* .contenedor-detalle{
     /* border: 1px solid rgb(37, 190, 70); */
-    /* width: 100%;
+/* width: 100%;
 } */
 
 
@@ -441,66 +467,77 @@ main{
 @media (max-width: 600px) {
 } */
 
-@media (min-width: 1200px) {
-    
-}
+@media (min-width: 1200px) {}
 
 /* (min-width: 768px) */
 
 @media (min-width: 601px) and (max-width: 1024px) {
-    .tarjeta-producto-principal{
+    .tarjeta-producto-principal {
         display: flex;
         flex-direction: column-reverse;
     }
-    .tarjeta-imagenes{
+
+    .tarjeta-imagenes {
         grid-template-columns: 1fr;
         grid-template-rows: 1fr 3fr;
     }
-    .img-alternativas{
+
+    .img-alternativas {
         grid-template-columns: 1fr 1fr 1fr;
         grid-template-rows: 1fr;
     }
 
-    .productos-mas{
+    .productos-mas {
         display: flex;
         flex-direction: row;
         justify-content: center;
     }
 
-    .detalles{
+    .detalles {
         width: 70%;
         margin: 0 auto;
     }
 }
 
 @media (max-width: 600px) {
-  
-    .tarjeta-producto-principal{
+
+    .tarjeta-producto-principal {
         display: flex;
         flex-direction: column-reverse;
     }
-    .tarjeta-imagenes{
+
+    .tarjeta-imagenes {
         grid-template-columns: 1fr;
         grid-template-rows: 1fr 3fr;
     }
-    .img-alternativas{
+
+    .img-alternativas {
         grid-template-columns: 1fr 1fr 1fr;
         grid-template-rows: 1fr;
     }
+
     /* .productos-mas { */
     /* flex-direction: column;
     align-items: center;      /* centra cada tarjeta en la columna */
     /*gap: 20px; */
-  /* } */
+    /* } */
 
-  /* Contenedor general */
-  /* Cada tarjeta de comentario */
-    .imagen-comentario {grid-area: comentario-img;}
-    .datos-comentario {grid-area: comentario-datos;}
-    .contenido-comentario {grid-area: comentario-contendido;}
+    /* Contenedor general */
+    /* Cada tarjeta de comentario */
+    .imagen-comentario {
+        grid-area: comentario-img;
+    }
 
-  
-  .comentario {
+    .datos-comentario {
+        grid-area: comentario-datos;
+    }
+
+    .contenido-comentario {
+        grid-area: comentario-contendido;
+    }
+
+
+    .comentario {
         background: #fff;
         border: 1px solid #e0e0e0;
         border-radius: 8px;
@@ -510,8 +547,8 @@ main{
         display: grid;
         grid-template-columns: 0.75fr 1.75fr;
         grid-template-rows: 1fr auto;
-        grid-template-areas: 
-            "comentario-img comentario-datos" 
+        grid-template-areas:
+            "comentario-img comentario-datos"
             "comentario-contendido comentario-contendido";
         gap: 40px
     }

@@ -24,15 +24,9 @@ body {
 main {
     display: flex;
     flex-direction: column;
-    min-height: 0;
-    /* Permite que el main se contraiga si es necesario */
+    min-height: auto;
+    overflow: visible;
 }
-
-/* Asegurar que el footer siempre esté abajo */
-footer {
-    margin-top: auto;
-}
-
 
 @media (max-width: 768px) {
 
@@ -768,6 +762,8 @@ footer {
         display: flex;
         position: relative;
         flex-wrap: wrap;
+        align-items: stretch;
+        /* Asegurar que ambos elementos tengan la misma altura */
     }
 
     .campo-email-footer {
@@ -776,12 +772,13 @@ footer {
         gap: 8px;
         padding: 12px 16px;
         position: relative;
-        flex: 1;
-        flex-grow: 1;
+        flex: 2;
+        flex-grow: 2;
         background-color: #ededed;
         border-radius: 4px;
         height: 44px;
         box-sizing: border-box;
+        min-width: 150px;
     }
 
     .placeholder-email {
@@ -856,15 +853,18 @@ footer {
 
     /* Formulario empieza a adaptarse */
     .campo-email-footer {
-        min-width: 180px;
+        min-width: 200px;
+        flex: 2;
     }
 
     .boton-suscribirse-footer {
-        min-width: 120px;
+        min-width: 100px;
+        max-width: 120px;
+        flex: 1;
     }
 }
 
-@media (max-width: 1173px) {
+@media (max-width: 1253px) {
     .texto-social-footer {
         display: none;
     }
@@ -929,5 +929,28 @@ footer {
 
     .seccion-suscripcion-footer {
         max-width: 220px;
+    }
+}
+
+@media (max-width: 1150px) and (min-width: 1101px) {
+
+    /* Ajustar específicamente el formulario en este rango problemático */
+    .contenedor-formulario-suscripcion {
+        display: flex;
+        gap: 10px;
+        align-items: stretch;
+    }
+
+    .campo-email-footer {
+        flex: 3;
+        min-width: 160px;
+        height: 44px;
+    }
+
+    .boton-suscribirse-footer {
+        flex: 1;
+        min-width: 100px;
+        max-width: 110px;
+        height: 44px;
     }
 }
