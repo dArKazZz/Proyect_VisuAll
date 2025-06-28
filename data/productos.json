@@ -1,13 +1,32 @@
 [
+
+  {
+    "id": 0,
+    "nombre": "",
+    "marca": "",
+    "categoria": "",
+    "calificacion": "★☆",
+    "precio": -1.00,
+    "imagenes":[
+      ""
+    ],
+    "descripcion": "",
+    "comentarios":[]
+  },
+
+
   {
     "id": 1,
     "nombre": "Bastón inteligente con vibración detector de obstáculos 110 cm",
     "marca": "Titex",
+    "categoria": "baston",
     "calificacion": "★★★★☆",
     "precio": 1480.00,
-    "imagen1": "../../img/productos/producto_b_baston1_a.avif",
-    "imagen2": "../../img/productos/producto_b_baston1_b.avif",
-    "imagen3": "../../img/productos/producto_b_baston1_c.avif",
+    "imagenes":[
+      "../../img/productos/producto_b_baston1_a.avif",
+      "../../img/productos/producto_b_baston1_b.avif",
+      "../../img/productos/producto_b_baston1_c.avif"
+    ],
     "descripcion": "El bastón inteligente es una ayuda teconológica de viaje que se adapta al pliegue superior del bastón blanco. Sirve como una mejora al mismo y supera sus limitaciones por la detección de obstáculos por encima de la rodilla evitándolos más fácilmente.",
     "comentarios": [
       {
@@ -22,21 +41,69 @@
         "foto": "https://placehold.co/280x174",
         "calificacion": "★★★★☆",
         "fecha": "28/02/2025",
-        "contenido": "Como padre de un niño con baja visión, agradezco muchísimo este producto..."
+        "contenido": "Como padre de un niño con baja visión, agradezco muchísimo este producto."
       }
     ]
   },
-  
+
+
   {
     "id": 2,
-    "nombre": "Aje",
-    "marca": "Titex",
-    "calificacion": "★★★☆☆",
-    "precio": 850.00,
-    "imagen1": "../../img/productos/producto_j_ajedrez1_a.avif",
-    "imagen2": "../../img/productos/producto_b_baston1_b.avif",
-    "imagen3": "../../img/productos/producto_b_baston1_c.avif",
-    "descripcion": "a",
+    "nombre": "Juego de ajedrez blanco tipo maleta bloque",
+    "marca": "Mitex",
+    "categoria": "juego",
+    "calificacion": "★★★★☆",
+    "precio": 240.00,
+    "imagenes":[
+      "../../img/productos/producto_j_ajedrez1_a.avif"
+    ],
+    "descripcion": "Este tablero de ajedrez ha sido diseñado especialmente para jugadores ciegos y con baja visión, ofreciendo una experiencia de juego accesible e inclusiva. El casillero de las piezas negras cuenta con relieve para facilitar su identificación al tacto.",
+    "comentarios":[]
+  },
+
+
+  {
+    "id": 3,
+    "nombre": "Domino en relieve chancho 6",
+    "marca": "Mitex",
+    "categoria": "juego",
+    "calificacion": "★★★★☆",
+    "precio": 250.00,
+    "imagenes":[
+      "../../img/productos/producto_j_domino1_a.avif"
+    ],
+    "descripcion": "Juego de mesa, Dominó de plástico en relieve que contiene fichas hasta el chancho 6. viene en una caja de color negra.",
+    "comentarios":[]
+  },
+
+
+  {
+    "id": 4,
+    "nombre": "Uno en braille",
+    "marca": "Unex",
+    "categoria": "juego",
+    "calificacion": "★★★★☆",
+    "precio": 100.00,
+    "imagenes":[
+      "../../img/productos/producto_j_uno1_a.avif"
+    ],
+    "descripcion": "El clásico juego de cartas UNO , favorito de la familia, ahora es totalmente accesible para personas con discapacidad visual.",
+    "comentarios":[]
+  },
+
+
+  {
+    "id": 5,
+    "nombre": "Lupa Monocular 4x12",
+    "marca": "Monex",
+    "categoria": "lupa",
+    "calificacion": "★★★★☆",
+    "precio": 410.00,
+    "imagenes":[
+      "../../img/productos/producto_l_lupa1_a.avif"
+    ],
+    "descripcion": "",
     "comentarios":[]
   }
+
 ]

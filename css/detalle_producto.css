@@ -179,7 +179,7 @@
 }
 
 /* BOTON AGREGAR */
-
+.boton-agregar-carrito-principal,
 .boton-agregar-carrito {
     width: 100%;
     background: #F5A623;
@@ -193,6 +193,7 @@
     margin: 20px 0;
 }
 
+.boton-agregar-carrito-principal:hover,
 .boton-agregar-carrito:hover {
     background: #e69412;
 }

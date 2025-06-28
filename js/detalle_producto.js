@@ -4,9 +4,9 @@ $(function () {
     const $cantidadProducto = $('#cantidad-producto');
     const $btnAgregarPrincipal = $('#btnAgregarPrincipal');
 
-    ////////// EVENTOS //////////
+    ////////// ---------- FUNCIONES ---------- //////////
 
-    // 
+    // Agregar producto a
     function agregarProducto(id, cantidad) {
         let cantidad_existente = 0;
         let raw = localStorage.getItem(id);
@@ -16,7 +16,9 @@ $(function () {
         localStorage.setItem(id, cantidad + cantidad_existente);
     };
 
-    // 
+    ////////// ---------- EVENTOS ---------- //////////
+
+    // Agregar producto
     $btnAgregarPrincipal.on('click', function () {
         let cantidad = parseInt($cantidadProducto.text());
 
@@ -26,15 +28,11 @@ $(function () {
 
     });
 
-
-    // Cambiar imagen
-    $('.imagen-alternativa').on('click', function () {
-        var nuevaSrc = $(this).attr('src');
-        $('.imagen-principal').fadeOut(150, function () {
-            $(this).attr('src', nuevaSrc).fadeIn(150);
-        });
+    $('.boton-agregar-carrito').on('click', function () {
+        const $producto = $(this).closest('.tarjeta-producto');
+        const idSeq = $producto.attr('data-id');
+        agregarProducto(idSeq, 1);
     });
-
 
     //Modificar cantidad
     $('.div-cantidad').each(function () {
