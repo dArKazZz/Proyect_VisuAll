@@ -97,8 +97,8 @@
   align-items: center;
   justify-content: center;
 }
-.imagen-box img {
-  max-width: 100%;
+.simulador-imagenes .imagen-box img {
+  width: 100%;
   height: auto;
 }
 
