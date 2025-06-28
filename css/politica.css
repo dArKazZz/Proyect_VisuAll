@@ -72,7 +72,7 @@ details {
     border: 1px solid #AAAAAA;
     border-radius: 8px;
     box-shadow: 0 0 10px rgba(0, 0, 0, .25);
-    margin-bottom: 1rem; 
+    margin-bottom: 1rem;
     cursor: pointer;
 }
 
@@ -101,7 +101,7 @@ summary.politica-titulo::after {
 }
 
 /* Ícono cuando está abierto: signo - */
-details[open] > summary.politica-titulo::after {
+details[open]>summary.politica-titulo::after {
     background-image: url('../img/ico-menos.png');
 }
 
@@ -112,12 +112,12 @@ details[open] > summary.politica-titulo::after {
     text-align: justify;
 }
 
-.lista-politica{
+.lista-politica {
     padding: 10px;
     list-style: none;
 }
 
-.lista-politica span{
+.lista-politica span {
     font-weight: bold;
 }
 
@@ -132,4 +132,94 @@ details[open] > summary.politica-titulo::after {
 
 .lista-politica-cookies ul {
     padding-left: 10px;
+}
+
+/* Para móviles */
+@media (max-width: 600px) {
+    main {
+        padding: 10px 16px 20px 16px;
+    }
+
+    .contenedor-politica-titulo h1 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .introduccion-politica {
+        padding: 15px;
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .contenedor-politica-subtitulo h2 {
+        font-size: 18px;
+        text-align: center;
+    }
+
+    details {
+        padding: 10px;
+    }
+
+    summary.politica-titulo {
+        font-size: 18px;
+        padding-right: 2rem;
+    }
+
+    summary.politica-titulo::after {
+        width: 32px;
+        height: 32px;
+    }
+
+    .politica-contenenido {
+        font-size: 14px;
+        padding: 5px;
+    }
+
+    .lista-politica li,
+    .lista-politica-cookies li {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    .barra-retroceso {
+        padding: 8px 0;
+        font-size: 14px;
+    }
+
+    .icono-retroceso {
+        font-size: 14px;
+    }
+}
+
+/* Para tablets */
+@media (min-width: 601px) and (max-width: 1000px) {
+    main {
+        padding: 20px 32px;
+    }
+
+    .contenedor-politica-titulo h1 {
+        font-size: 22px;
+    }
+
+    .introduccion-politica {
+        padding: 18px;
+        font-size: 15px;
+    }
+
+    .contenedor-politica-subtitulo h2 {
+        font-size: 20px;
+    }
+
+    summary.politica-titulo {
+        font-size: 20px;
+    }
+
+    .politica-contenenido {
+        font-size: 15px;
+    }
+
+    .lista-politica li,
+    .lista-politica-cookies li {
+        font-size: 15px;
+    }
 }
