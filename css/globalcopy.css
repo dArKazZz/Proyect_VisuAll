@@ -139,6 +139,10 @@ main {
         cursor: pointer;
     }
 
+    button{
+    cursor: pointer;
+}
+
     .boton-accion {
         width: 25px;
         height: 25px;
@@ -932,8 +936,19 @@ main {
     }
 }
 
-@media (max-width: 1150px) and (min-width: 1101px) {
+/* Estilos para el carrito */
+#cantidad-carrito{
+    background-color: #F5A623;
+    width: 25px;
+    height: 25px;
+    color: white;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
+@media (max-width: 1150px) and (min-width: 1101px) {
     /* Ajustar específicamente el formulario en este rango problemático */
     .contenedor-formulario-suscripcion {
         display: flex;
@@ -952,5 +967,14 @@ main {
         min-width: 100px;
         max-width: 110px;
         height: 44px;
+    }
+}
+
+@media (max-width: 769px) {
+    #boton-carrito{
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
     }
 }
