@@ -74,7 +74,6 @@ main {
 /*Datos de Contaco*/
 
 .datos-contacto{
-    width: 25%;
     background-color: #e0f0ef;
     border-radius: 8px;
     padding: 30px;
@@ -179,4 +178,29 @@ input::placeholder, textarea::placeholder{
     border: none;
     width: 100%;
     cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .contenedor-contactanos{
+        flex-wrap: wrap;
+    }
+
+    .datos-contacto{
+        width: 100%;
+        align-items: center;
+    }
+
+    #contenedor-form-contacto{
+        width: 100%;
+    }
+}
+
+@media (min-width: 1441px){
+    .contenedor-contactanos{
+        justify-content: center;
+    }
+
+    #contenedor-form-contacto{
+        width: max-content;
+    }
 }
