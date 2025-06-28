@@ -24,7 +24,7 @@ body {
 main {
     display: flex;
     flex-direction: column;
-    min-height: 0;
+    min-height: 1;
     /* Permite que el main se contraiga si es necesario */
 }
 
