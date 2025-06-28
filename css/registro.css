@@ -126,3 +126,60 @@ label {
     height: 100%;
     object-fit: cover;
 }
+
+/* Para móviles */
+@media (max-width: 599px) {
+    main {
+        flex-direction: column;
+    }
+
+    .imagen-registrarse {
+        display: none;
+    }
+
+    .contenedor-formulario {
+        padding: 20px;
+        flex: 1 1 100%;
+    }
+
+    .botones {
+        width: 100%;
+        max-width: none;
+    }
+
+    #formulario {
+        padding: 20px;
+    }
+
+    .grupo-doble {
+        flex-direction: column;
+    }
+} 
+
+/* Para tablets */
+@media (min-width: 600px) and (max-width: 1000px) {
+    main {
+        flex-direction: row;
+    }
+
+    .contenedor-formulario, .imagen-registrarse {
+        flex: 1 1 50%;
+    }
+
+    .contenedor-formulario {
+        padding: 40px;
+    }
+
+    #formulario {
+        padding: 25px;
+    }
+
+    .grupo-doble {
+        gap: 20px;
+    }
+
+    .imagen-inicio-sesion {
+        display: flex;
+        min-height: auto;
+    }
+}

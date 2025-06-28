@@ -15,7 +15,7 @@ main {
 }
 
 .contenedor-formulario {
-    flex: 1 1 400px;    
+    flex: 1 1 400px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -37,7 +37,7 @@ main {
     border: 1px solid #AAAAAA;
     border-radius: 8px;
     padding: 30px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
 form {
@@ -84,7 +84,7 @@ label {
     background-color: #e29310;
 }
 
-.boton-inicio-sesion{
+.boton-inicio-sesion {
     background-color: #F5A623;
     border-radius: 8px;
     color: #000000;
@@ -121,11 +121,62 @@ label {
 .imagen-inicio-sesion {
     flex: 1 1 400px;
     display: flex;
-    align-items: stretch; /* que la imagen ocupe toda la altura */
+    align-items: stretch;
+    /* que la imagen ocupe toda la altura */
     background: url(../img/imagen_inicio_sesion.jpg);
     background-size: cover;
     background-position: center;
 }
 
+/* Para tablets */
+@media (min-width: 600px) and (max-width: 1000px) {
+    main {
+        flex-direction: row;
+    }
 
+    .contenedor-formulario, .imagen-inicio-sesion {
+        flex: 1 1 50%;
+    }
 
+    .contenedor-formulario {
+        padding: 40px;
+    }
+
+    .imagen-inicio-sesion {
+        display: flex;
+        min-height: auto;
+    }
+
+    #formulario {
+        padding: 25px;
+    }
+}
+
+/* Para moviles */
+@media (max-width: 599px) {
+    main {
+        flex-direction: column;
+    }
+
+    .contenedor-formulario {
+        flex: 1 1 100%;
+        padding: 20px;
+    }
+
+    .imagen-inicio-sesion {
+        display: none;
+    }
+
+    #formulario {
+        padding: 20px;
+    }
+
+    .botones {
+        width: 100%;
+        max-width: none;
+    }
+
+    #formulario {
+        padding: 20px;
+    }
+}

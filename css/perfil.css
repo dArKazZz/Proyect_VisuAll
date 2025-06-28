@@ -1,0 +1,381 @@
+/* =================================
+   PÁGINA MANEJO DE PERFIL
+   ================================= */
+
+/* Contenedor principal*/
+main {
+    padding: 10px 48px 30px 48px;
+    background: white;
+}
+
+
+/* Barra de navegación atrás */
+.barra-retroceso {
+    align-self: stretch;
+    height: 43px;
+    padding: 10px 0;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+}
+
+.boton-retroceso {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: black;
+    font-size: 15px;
+    font-weight: 300;
+}
+
+.icono-retroceso {
+    color: black;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.contenedor-perfil {
+    width: 100%;
+    padding: 10px 48px 30px 48px;
+    background: white;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+/* Contenedor principal con sidebar y contenido */
+.contenedor-perfil-contenido {
+    align-self: stretch;
+    display: flex;
+    justify-content: flex-start;
+    align-items: stretch;
+    gap: 30px;
+}
+
+/* Sidebar de perfil */
+.sidebar-perfil {
+    width: 293px;
+    padding: 30px;
+    background: #E0F0EF;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+    align-self: stretch;
+}
+
+.info-usuario {
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.foto-perfil {
+    width: 151px;
+    height: 150px;
+    border-radius: 100px;
+}
+
+.nombre-usuario {
+    align-self: stretch;
+    text-align: center;
+    color: black;
+    font-size: 24px;
+
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Menú de perfil */
+.menu-perfil {
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.item-menu {
+    align-self: stretch;
+    height: 35px;
+    padding: 0 10px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-weight: 400;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.item-menu.activo {
+    font-weight: 700;
+}
+
+.contenido-perfil {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 15px;
+    align-self: stretch;
+}
+
+.seccion-configuracion {
+    align-self: stretch;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    border: 1px solid #AAAAAA;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.titulo-seccion {
+    align-self: stretch;
+    height: 53px;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin: 0 0 1rem;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #222;
+    padding: 20px 0;
+}
+
+.config-body {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem 2rem;
+    align-items: end;
+}
+
+/* inputs: ocupan toda la zona disponible */
+.input-nombre input,
+.input-usuario input,
+.input-correo input,
+.input-telefono input,
+.input-fecha input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    color: #333;
+    box-sizing: border-box;
+    margin-bottom: 0.5rem;
+}
+
+input::placeholder {
+    color: #000;
+}
+
+.idioma-acordeon {
+    width: 100%;
+    margin-bottom: 0.5rem;
+}
+
+.detalle-idioma {
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    background-color: white;
+    box-sizing: border-box;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+summary {
+    list-style: none;
+}
+
+.idioma-titulo {
+    padding: 0.75rem 1rem;
+    cursor: pointer;
+    color: #333;
+    font-size: 0.95rem;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: none;
+}
+
+.idioma-titulo::after {
+    content: "";
+    width: 16px;
+    height: 16px;
+    background-image: url('../img/ico-hacia-abajo.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-left: 1rem;
+}
+
+
+/* Ícono al abrir */
+.detalle-idioma[open] .idioma-titulo::after {
+    background-image: url('../img/ico-hacia-arriba.png');
+}
+
+
+/* Lista de idiomas */
+.lista-idiomas {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-top: 1px solid #ccc;
+    background-color: white;
+}
+
+.lista-idiomas li {
+    padding: 0.75rem 1rem;
+    font-size: 0.95rem;
+    cursor: pointer;
+    color: #333;
+}
+
+.lista-idiomas li:hover {
+    background-color: #f0f0f0;
+}
+
+.boton-perfil {
+    display: flex;
+    gap: 10px;
+    justify-content: end;
+}
+
+.btn-editar {
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    background-color: #000;
+    color: #fff;
+}
+
+.btn-editar:hover {
+    background: #222;
+}
+
+/* Para móviles */
+@media (max-width: 600px) {
+
+    .config-body {
+        grid-template-columns: 1fr;
+    }
+
+    .boton-perfil {
+        flex-direction: row;
+        justify-content: flex-start;
+    }
+
+    .contenedor-perfil {
+        padding: 20px;
+    }
+
+    .contenedor-perfil-contenido {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .sidebar-perfil {
+        width: 100%;
+        padding: 20px;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+
+    .info-usuario {
+        width: 100%;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .menu-perfil {
+        width: 100%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .item-menu {
+        width: auto;
+        font-size: 16px;
+        padding: 5px 10px;
+        border: none;
+    }
+
+    .contenido-perfil {
+        gap: 10px;
+    }
+
+    .seccion-configuracion {
+        padding: 20px;
+    }
+
+    .boton-perfil {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .btn-editar {
+        width: 100%;
+    }
+}
+
+/* Para tablets */
+@media (min-width: 601px) and (max-width: 1000px) {
+    .contenedor-perfil {
+        padding: 20px;
+    }
+
+    .contenedor-perfil-contenido {
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    .sidebar-perfil {
+        width: 250px;
+        padding: 20px;
+    }
+
+    .menu-perfil,
+    .item-menu {
+        font-size: 18px;
+    }
+
+    .contenido-perfil {
+        gap: 12px;
+    }
+
+    .seccion-configuracion {
+        padding: 1.2rem;
+    }
+}
