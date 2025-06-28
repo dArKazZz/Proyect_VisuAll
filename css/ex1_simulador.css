@@ -49,7 +49,7 @@
 }
 
 .contenedor{
-    width: 1440px;
+    width: 100%;
     padding: 10px 48px 30px 48px;
     background: white;
     display: flex;
@@ -63,152 +63,366 @@
 
 
 
-/* 1. Contenedor interno del simulador */
+/* --- Layout general del simulador --- */
 .simulador {
   display: grid;
-  grid-template-rows: auto 1fr auto;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "acciones acciones"
+    "imagenes controles";
   gap: 1.5rem;
   width: 100%;
+
+  /* align-items: start; */
 }
 
-/* 1.1 Botón subir imagen */
-.boton-subir {
-  justify-self: start;
-  background: #fff;
-  border: 1px solid #ccc;
-  border-radius: 4px;
-  padding: 0.5rem 1rem;
-  font-size: 0.875rem;
-  cursor: pointer;
+.simulador-controles {
+  /* ...tus otras reglas... */
+  align-self: start;     /* este panel no se estira, toma sólo su alto necesario */
+  height: auto;          /* refuerza que su alto sea según contenido */
 }
 
-/* 2. Vista de imágenes */
-.simulador-imagenes {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1rem;
-}
+.simulador-acciones   { grid-area: acciones; display: flex; gap: .5rem; }
+.simulador-imagenes   { grid-area: imagenes; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.simulador-controles  { grid-area: controles; }
 
+/* Boxes de imagen */
 .imagen-box {
   background: #fff;
   border: 1px solid #e0e0e0;
   border-radius: 8px;
   padding: 1rem;
   display: flex;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
 }
-
 .imagen-box img {
   max-width: 100%;
   height: auto;
 }
 
-/* 3. Panel de controles */
+/* Botones subir/reset */
+.boton-subir, .boton-reset {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: .5rem 1rem;
+  font-size: .875rem;
+  cursor: pointer;
+}
+.boton-subir:hover,
+.boton-reset:hover {
+  background: #f5f5f5;
+}
+
+/* Controles internos */
 .simulador-controles {
   background: #fff;
   border: 1px solid #e0e0e0;
   border-radius: 8px;
   padding: 1rem;
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1rem;
 }
 
-/* 3.1 Fieldsets */
-.simulador-controles fieldset {
+/* Fieldset “Tipo” */
+.diagnostico {
   border: none;
-  padding: 0;
   margin: 0;
+  padding: 0;
 }
-
-.simulador-controles legend {
+.diagnostico legend {
   font-size: 1rem;
   font-weight: 600;
-  margin-bottom: 0.5rem;
+  margin-bottom: .5rem;
 }
 
-/* 3.2 Controles de rango + etiqueta */
+/* Cada fila de radio + slider + valor */
 .control-grid {
   display: grid;
   grid-template-columns: auto 1fr auto;
   align-items: center;
-  gap: 0.5rem;
-  margin-bottom: 0.5rem;
+  gap: .5rem;
+  margin-bottom: .75rem;
 }
-
 .control-grid label {
   white-space: nowrap;
-  font-size: 0.9rem;
+  font-size: .9rem;
 }
-
 .control-grid input[type="range"] {
   width: 100%;
 }
-
 .valor-range {
-  width: 2rem;
+  width: 2.2rem;
   text-align: center;
-  font-size: 0.9rem;
+  font-size: .9rem;
 }
 
-/* 3.3 Grupo de daltonismo */
-.daltonismo {
-  display: flex;
-  gap: 1rem;
-}
-
-.daltonismo label {
-  font-size: 0.9rem;
-  display: flex;
-  align-items: center;
-  gap: 0.3rem;
-}
-
-
-/*  */
-
-/* Oculta las sub-opciones de Daltonismo por defecto */
+/* Opciones de Daltonismo ocultas por defecto */
 .sub-daltonismo {
   display: none;
   padding-left: 1.5rem;
-  margin-top: 0.5rem;
+  margin-bottom: .75rem;
   gap: 1rem;
-  /* si ya usabas flex para las opciones de daltonismo: */
+  flex-wrap: wrap;
   display: flex;
 }
-
-/* Estilo interno de cada opción */
 .sub-daltonismo label {
-  font-size: 0.9rem;
+  font-size: .9rem;
   display: flex;
   align-items: center;
-  gap: 0.3rem;
+  gap: .3rem;
+}
+
+/* Mostrar sub-daltonismo cuando “Daltonismo” está checked */
+input[name="tipo"][value="daltonismo"]:checked
+  ~ .sub-daltonismo {
+  display: flex;
 }
 
 
+/* ESTILOS DE LOS CONTROLES */
+/* —————————————————————— */
+/*  ESTILOS GLOBALES PARA FORM  */
+/* —————————————————————— */
+.diagnostico {
+  font-family: sans-serif;
+  padding: 1rem;
+}
 
-
-
-/*  */
-
-
-.simulador-acciones {
-  display: flex;
-  gap: 0.5rem;
+.diagnostico legend {
+  font-size: 1.1rem;
+  font-weight: 600;
   margin-bottom: 1rem;
 }
 
-.boton-reset {
-  background: #fff;
-  border: 1px solid #ccc;
-  border-radius: 4px;
-  padding: 0.5rem 1rem;
-  font-size: 0.875rem;
+/* Etiqueta + control en fila */
+.control-grid {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* Label más visible */
+.control-grid label {
+  font-weight: 500;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
   cursor: pointer;
 }
 
-/* Opcional: añadir hover igual que en .boton-descarga */
-.boton-reset:hover {
-  background: #f5f5f5;
+/* —————————————————————— */
+/*   RADIOBUTTONS PERSONAL   */
+/* —————————————————————— */
+/* ocultamos apariencia nativa */
+input[type="radio"] {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #666;
+  border-radius: 50%;
+  position: relative;
+  cursor: pointer;
+  transition: border-color .2s ease;
+}
+
+/* círculo interior (marcado) */
+input[type="radio"]::after {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #f5a623;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  transition: transform .15s ease-out;
+}
+
+/* estado checked */
+input[type="radio"]:checked {
+  border-color: #f5a623;
+}
+input[type="radio"]:checked::after {
+  transform: translate(-50%, -50%) scale(1);
+}
+
+/* Label + radio juntos */
+.control-grid label input[type="radio"] {
+  margin: 0;
+}
+
+/* —————————————————————— */
+/*   SLIDER CUSTOM (RANGE)   */
+/* —————————————————————— */
+input[type="range"] {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 12px;
+  background: #c1e1dc;
+  border-radius: 6px;
+  outline: none;
+  margin: 0 0.5rem;
+}
+
+/* Track Webkit */
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 12px;
+  background: inherit;
+  border-radius: 6px;
+}
+
+/* Thumb Webkit */
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  background: #f5a623;
+  border-radius: 50%;
+  margin-top: -4px; /* centra verticalmente */
+  cursor: pointer;
+  transition: background .2s ease;
+}
+input[type="range"]::-webkit-slider-thumb:hover {
+  background: #e09e18;
+}
+
+/* Firefox */
+input[type="range"]::-moz-range-track {
+  height: 12px;
+  background: inherit;
+  border-radius: 6px;
+}
+input[type="range"]::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  background: #f5a623;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* IE */
+input[type="range"]::-ms-track {
+  height: 12px;
+  background: transparent;
+  border-color: transparent;
+  color: transparent;
+}
+input[type="range"]::-ms-fill-lower,
+input[type="range"]::-ms-fill-upper {
+  background: #c1e1dc;
+  border-radius: 6px;
+}
+input[type="range"]::-ms-thumb {
+  width: 20px;
+  height: 20px;
+  background: #f5a623;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  margin-top: 0; /* IE coloca distinto */
+}
+
+/* Opcional: marcas debajo del slider usando datalist */
+/* Requiere en el HTML: 
+   <input type="range" min="0" max="7" list="ticks" ...>
+   <datalist id="ticks">
+     <option value="0"><option value="1">...<option value="7">
+   </datalist>
+*/
+input[type="range"][list] {
+  background-image:
+    linear-gradient(to right, #888 0%, #888 0%) , 
+    linear-gradient(to right, #888 0%, #888 0%) ,
+    none;
+  background-size: 
+    100% 2px, /* linea base */
+    0px 2px;  /* marcas */
+  background-repeat: no-repeat;
+}
+input[type="range"][list]::-webkit-slider-runnable-track {
+  background: #c1e1dc;
+}
+input[type="range"][list]::-webkit-slider-thumb {
+  position: relative;
+  z-index: 1;
+}
+
+
+
+/* --- Responsive: móvil (<768px) pasa a 1 columna --- */
+
+
+/* Estilos para escritorio (desktops y pantallas grandes) */
+@media (min-width: 1025px) {
+  /* Aquí van los estilos para desktop */
+}
+
+/* Estilos para tablets */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .simulador {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: auto 2fr auto;
+    grid-template-areas:
+      "acciones acciones"
+      "imagenes imagenes"
+      "controles controles" ;
+    gap: 1.5rem;
+    width: 100%;
+  }
+}
+
+/* Estilos para dispositivos móviles (teléfonos) */
+@media (max-width: 600px) {
+  
+  .label-control{grid-area: label-l;}
+  .input-control{grid-area: input-l;}
+  .valor-range{grid-area: valor-l;}
+
+  .control-grid {
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: 3fr 1fr;
+    grid-template-areas:
+    "label-l label-l"
+    "input-l valor-l";
+    align-items: center;
+    gap: .5rem;
+    margin-bottom: .75rem;
+  }
+
+  .simulador-acciones   { grid-area: acciones; display: flex; gap: .5rem; }
+  .img-c-original {grid-area: imagenO;}
+  .img-c-simulada {grid-area: imagenS;}
+  .simulador-imagenes   { 
+    /* grid-area: imagenes;  */
+    display: grid; 
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "imagenS" "imagenO"  ;
+    gap: 1rem; 
+  }
+  .simulador-controles  { grid-area: controles; }
+
+
+  .simulador {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+    "acciones acciones"
+    "controles controles"
+    "imagenes imagenes";
+    gap: 1.5rem;
+    width: 100%;
+  }
+  .simulador-imagenes {
+    grid-template-columns: 1fr;
+  }
 }

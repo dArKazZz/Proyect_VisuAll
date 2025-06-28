@@ -1,0 +1,263 @@
+/* =================================
+   PÁGINA SERVICIOS
+   ================================= */
+
+/* Contenedor principal*/
+main {
+    padding: 10px 48px 30px 48px;
+    background: white;
+}
+
+/* Barra de navegación atrás */
+.barra-retroceso {
+    align-self: stretch;
+    height: 43px;
+    padding: 10px 0;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+}
+
+.boton-retroceso {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: black;
+    font-size: 15px;
+    font-weight: 300;
+}
+
+.icono-retroceso {
+    color: black;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+
+
+/* Título de la página */
+.contenedor-nosotros-titulo h1 {
+    flex: 1;
+    color: black;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+
+
+/*Contenedor nosotros*/
+.contenedor-nosotros {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+
+/*Contenedor Servicio Individual*/
+.nosotros-info {
+    border: .5px solid #aaa;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .25);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 20px;
+}
+
+.nosotros {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 1.75fr 1fr;
+  grid-template-rows: auto auto auto;
+  grid-template-areas:
+    "somos  somos"
+    "mision logo "
+    "vision logo ";
+}
+
+.nosotros-info h2 {
+  margin-bottom: .5em;
+}
+
+.nosotros-somos {grid-area: somos;}
+.nosotros-mision {grid-area: mision;}
+.nosotros-vision {grid-area: vision;}
+.nosotros-logo-imagen {
+    grid-area: logo;
+    grid-area: logo;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;              /* espacio interior opcional */
+  background-color: #84B8B5;
+}
+
+.nosotros-logo-imagen img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #84B8B5;
+     max-width: 100%;     /* nunca excede el ancho del contenedor */
+  max-height: 100%;    /* nunca excede la altura disponible */
+  width: auto;         /* mantiene proporción */
+  height: auto;
+  object-fit: contain;
+}
+
+
+
+/* ---------- EQUIPO ------------ */
+
+/* Contenedor general */
+#nosotros-equipo {
+  padding: 40px 20px;
+}
+#nosotros-equipo > h2 {
+  font-size: 2rem;
+  margin-bottom: 24px;
+}
+
+/* Grid de miembros */
+.miembros {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* Tarjeta de cada miembro */
+.miembro {
+    background: #fff;
+    /* border: 0.5px solid #ddd; */
+    border: .5px solid #aaa;
+    border-radius: 8px;
+    /* box-shadow: 0 2px 8px rgba(0,0,0,0.1); */
+    box-shadow: 0 0 10px rgba(0, 0, 0, .25);
+    border-radius: 8px;
+    
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+}
+
+/* Foto circular */
+.imagen-miembro {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 16px;
+  /* opcional: un ligero borde blanco */
+  border: 3px solid #fff;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+}
+
+/* Nombre */
+.nombre-miembro {
+  font-weight: 600;
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+}
+
+/* Descripción */
+.descripcion-miembro {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 12px;
+  /* para que empuje la parte baja si hay poco texto */
+  flex-grow: 1;
+  line-height: 1.4;
+}
+
+/* Rol */
+.rol-miembro {
+  font-size: 0.9rem;
+  font-style: italic;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+/* Botón de contacto */
+.btn-contactar {
+  background-color: #f5a623;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.btn-contactar:hover {
+  background-color: #d18a1e;
+}
+
+
+
+
+/* RESPONSIVIDAD */
+
+/* RESPONSIVIDAD */
+/* @media (min-width: 1025px) {
+}
+@media (min-width: 601px) and (max-width: 1024px) {
+}
+@media (max-width: 600px) {
+} */
+
+
+
+/* RESPONSIVIDAD */
+@media (min-width: 1025px) {
+    .nosotros {
+        /* display: grid; */
+        gap: 20px;
+        grid-template-columns: 1fr 1.5fr;
+        grid-template-rows: auto auto auto;
+        grid-template-areas:
+            "somos  somos"
+            "mision logo "
+            "vision logo ";
+    }
+
+    .nosotros-logo-imagen {
+        height: 500px;
+    }
+
+}
+@media (min-width: 601px) and (max-width: 1024px) { 
+    .nosotros{
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto auto;
+        grid-template-areas: "logo" "somos" "vision" "mision";
+    }
+    .nosotros-logo-imagen {
+        height: 200px;
+    }
+
+    .miembros{
+        display: flex;
+        flex-direction: column;
+    }
+
+}
+@media (max-width: 600px) {
+    .nosotros{
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto auto;
+        grid-template-areas: "logo" "somos" "vision" "mision";
+    }
+    .nosotros-logo-imagen {
+        height: 200px;
+    }
+}

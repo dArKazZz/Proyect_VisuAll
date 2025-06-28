@@ -5,13 +5,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../css/global.css">
-    <link rel="stylesheet" href="../css/ex2_braille.css">
-
-    <title>Carrito | VisuAll</title>
+    <link rel="stylesheet" href="../css/nosotros.css">
+    <link rel="icon" href="../img/Icono_VisuAll.png" type="image/png">
+    <title>Nosotros | VisuAll</title>
 </head>
 
 <body>
-
     <header id="encabezado-sitio">
         <div class="encabezado-principal">
             <div class="contenedor-logo">
@@ -30,7 +29,7 @@
                     <img class="icono" src="../img/ico-idioma.png" alt="Cambiar idioma">
                     <span class="texto-boton">Idioma</span>
                 </button>
-                <button class="boton-accion activo" id="boton-carrito">
+                <button class="boton-accion" id="boton-carrito">
                     <img class="icono" src="../img/ico-carrito.png" alt="Carrito de compras">
                     <span class="texto-boton">Carrito</span>
                 </button>
@@ -67,41 +66,130 @@
         </nav>
     </header>
 
-    <main class="contenido-principal">
-        <div class="contenedor">
+    <!--  -->
+    <main id="contenido-principal">
+        <section class="contenedor-nosotros">
             <!-- Barra de navegación atrás -->
             <div class="barra-retroceso">
-                <button class="boton-retroceso">
+                <button class="boton-retroceso" onclick="window.location.href='home.html'">
                     <span class="icono-retroceso">←</span>
                     Atrás
                 </button>
             </div>
 
-            <!-- Título de la página -->
-            <div class="titulo">
-                <h1>Traductor</h1>
+            <!-- Título de la categoría -->
+            <div class="contenedor-nosotros-titulo">
+                <h1>NOSOTROS</h1>
             </div>
 
-            <!-- Contenido del simulador -->
-            <!-- Traductor -->
-            <section class="traductor">
-                <!-- Input de texto plano -->
-                <div class="area-traductor">
-                    <textarea id="input-text" placeholder="Escribe aquí tu texto…"></textarea>
+            <article id="nosotros-principal" class="nosotros">
+                <!-- Quienes somos -->
+                <div class="nosotros-info nosotros-somos">
+                    <h2>Quienes somos</h2>
+                    <div class="nosotros-info-descripcion">
+                        <p>
+                            En Visual ALL encontrarás todo lo necesario para mejorar la calidad de vida de las personas
+                            con dificultades visuales. Desde lentes correctivos hasta dispositivos de asistencia táctil,
+                            nuestra oferta cubre diferentes requerimientos: ceguera total, baja visión, miopía,
+                            astigmatismo y más.
+                        </p>
+
+                    </div>
                 </div>
 
-                <!-- Output en Braille/BRF (sólo lectura) -->
-                <div class="area-traductor">
-                    <textarea id="output-text" readonly placeholder="Aquí verás la traducción en Braille…"></textarea>
+                <!-- Misión -->
+                <div class="nosotros-info nosotros-mision">
+                    <h2>Visión</h2>
+                    <div class="nosotros-info-descripcion">
+                        <p>
+                            Ofrecer soluciones ópticas y de asistencia táctil de alta calidad para personas con
+                            discapacidad visual (ceguera, miopía, astigmatismo y baja visión), facilitando su autonomía
+                            y bienestar a través de asesoría personalizada y productos accesibles.
+                        </p>
+
+                    </div>
                 </div>
 
-                <!-- Botón de descarga -->
-                <button id="download-brf" class="boton-descarga">
-                    DESCARGAR .BRF PARA IMPRESORAS
-                </button>
-            </section>
+                <!-- Visión -->
+                <div class="nosotros-info nosotros-vision">
+                    <h2>Misión</h2>
+                    <div class="nosotros-info-descripcion">
+                        <p>
+                            Ser la tienda de referencia nacional e internacional en productos para dificultades
+                            visuales, reconocidos por nuestro catálogo completo, innovación constante y compromiso con
+                            la inclusión de todos los usuarios.
+                        </p>
 
-        </div>
+                    </div>
+                </div>
+
+                <div class="nosotros-info nosotros-logo-imagen">
+                    <img src="../img/Logo500px.png" alt="logo">
+                </div>
+            </article>
+
+            <article id="nosotros-equipo" class="">
+                <h2>Nuestro equipo</h2>
+
+                <div class="miembros">
+
+                    <div class="miembro">
+                        <img class="imagen-miembro" src="../img/equipo/chacon.jpg" alt="Marco">
+                        <div class="nombre-miembro">Marco</div>
+                        <div class="descripcion-miembro">
+                            Combina investigación de usuarios y prototipado rápido …
+                        </div>
+                        <div class="rol-miembro">Diseñador UX</div>
+                        <button class="btn-contactar">Contacto</button>
+                    </div>
+
+                    <div class="miembro">
+                        <img class="imagen-miembro" src="../img/equipo/henckell.jpg" alt="Jeremy">
+                        <div class="nombre-miembro">Rodrigo</div>
+                        <div class="descripcion-miembro">
+                            Combina investigación de usuarios y prototipado rápido …
+                        </div>
+                        <div class="rol-miembro">Diseñador UX</div>
+                        <button class="btn-contactar">Contacto</button>
+                    </div>
+
+                    <div class="miembro">
+                        <img class="imagen-miembro" src="../img/equipo/garcia.jpg" alt="Rodrigo">
+                        <div class="nombre-miembro">Jeremy</div>
+                        <div class="descripcion-miembro">
+                            Combina investigación de usuarios y prototipado rápido …
+                        </div>
+                        <div class="rol-miembro">Diseñador UX</div>
+                        <button class="btn-contactar">Contacto</button>
+                    </div>
+
+                    <div class="miembro">
+                        <img class="imagen-miembro" src="../img/equipo/pongo.jpg" alt="Adolfo">
+                        <div class="nombre-miembro">Adolfo</div>
+                        <div class="descripcion-miembro">
+                            Combina investigación de usuarios y prototipado rápido …
+                        </div>
+                        <div class="rol-miembro">Diseñador UX</div>
+                        <button class="btn-contactar">Contacto</button>
+                    </div>
+
+                    <div class="miembro">
+                        <img class="imagen-miembro" src="../img/equipo/zamora.jpg" alt="Yamir">
+                        <div class="nombre-miembro">Yamir</div>
+                        <div class="descripcion-miembro">
+                            Combina investigación de usuarios y prototipado rápido …
+                        </div>
+                        <div class="rol-miembro">Diseñador UX</div>
+                        <button class="btn-contactar">Contacto</button>
+                    </div>
+
+
+
+                </div>
+
+            </article>
+
+        </section>
     </main>
 
     <footer class="pie-pagina" id="pie-pagina">
@@ -214,9 +302,6 @@
             <p class="texto-empresa-footer">VisuAll S.A.C. - USAT, Chiclayo, Perú</p>
         </div>
     </footer>
-
-    <script src="../js/ex2_braille.js"></script>
-
 </body>
 
 </html>

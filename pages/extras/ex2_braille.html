@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/ex2_braille.css">
+
+    <title>Carrito | VisuAll</title>
+</head>
+
+<body>
+
+
+
+    <main class="contenido-principal">
+        <div class="contenedor">
+            <!-- Barra de navegación atrás -->
+            <div class="barra-retroceso">
+                <button class="boton-retroceso" type="button" onclick="window.location.href='../home.html'">
+                    <span class="icono-retroceso">←</span>
+                    Atrás
+                </button>
+            </div>
+
+            <!-- Título de la página -->
+            <div class="titulo">
+                <h1>Traductor a formato .BRF</h1>
+            </div>
+
+            <!-- Contenido del simulador -->
+            <!-- Traductor -->
+            <section class="traductor">
+                <!-- Input de texto plano -->
+                <div class="area-traductor">
+                    <textarea id="input-text" placeholder="Escribe aquí tu texto…"></textarea>
+                </div>
+
+                <!-- Output en Braille/BRF (sólo lectura) -->
+                <div class="area-traductor">
+                    <textarea id="output-text" readonly placeholder="Aquí verás la traducción en Braille…"></textarea>
+                </div>
+
+                <!-- Botón de descarga -->
+                <button id="download-brf" class="boton-descarga boton-m">
+                    DESCARGAR .BRF PARA IMPRESORAS
+                </button>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- -------------------- SCRIPTS -------------------- -->
+
+    <script src="../../js/jquery-3.7.1.min.js"></script>
+    <script src="../../js/gsap.min.js"></script>
+
+    <script src="../../js/animaciones_generales.js"></script>
+
+    <script src="../../js/ex2_braille.js"></script>
+
+</body>
+
+</html>

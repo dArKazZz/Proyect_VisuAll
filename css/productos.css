@@ -88,6 +88,10 @@ main {
     background: url(../img/categoria-juegos-mesa.jpg);
 }
 
+/* #categoria-regletas .categoria-imagen{
+    background: url(../img/categoria-juegos-mesa.jpg);
+} */
+
 #categoria-lentes .categoria-imagen, 
 #categoria-softwrare .categoria-imagen, 
 #categoria-bastones .categoria-imagen,

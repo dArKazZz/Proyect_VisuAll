@@ -1,0 +1,264 @@
+/* =================================
+   PÁGINA PRIVACIDAD
+   ================================= */
+
+/* Contenedor principal */
+.contenedor-privacidad {
+    width: 100%;
+    padding: 10px 48px 30px 48px;
+    background: white;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+/* Barra de navegación atrás */
+.barra-retroceso {
+    align-self: stretch;
+    height: 43px;
+    padding: 10px 0;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+}
+
+.boton-retroceso {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: black;
+    font-size: 15px;
+    
+    font-weight: 300;
+}
+
+.icono-retroceso {
+    color: black;
+    font-size: 36px;
+    
+    font-weight: 700;
+}
+
+/* Contenedor principal con sidebar y contenido */
+.contenedor-perfil-contenido {
+    align-self: stretch;
+    display: flex;
+    justify-content: flex-start;
+    align-items: stretch;
+    gap: 30px;
+}
+
+/* Sidebar de perfil */
+.sidebar-perfil {
+    width: 293px;
+    padding: 30px;
+    background: #E0F0EF;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+    align-self: stretch;
+}
+
+.info-usuario {
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.foto-perfil {
+    width: 151px;
+    height: 150px;
+    border-radius: 100px;
+}
+
+.nombre-usuario {
+    align-self: stretch;
+    text-align: center;
+    color: black;
+    font-size: 24px;
+    
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Menú de perfil */
+.menu-perfil {
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.item-menu {
+    align-self: stretch;
+    height: 35px;
+    padding: 0 10px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    
+    font-weight: 400;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.item-menu.activo {
+    font-weight: 700;
+}
+
+/* Contenido principal de privacidad */
+.contenido-privacidad {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 15px;
+    align-self: stretch;
+}
+
+
+/* Secciones de configuración */
+.seccion-configuracion {
+    align-self: stretch;
+    padding: 30px;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    border: 0.5px solid #AAAAAA;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.titulo-seccion {
+    align-self: stretch;
+    height: 53px;
+    padding: 20px 0;
+    color: black;
+    font-size: 24px;
+    
+    font-weight: 700;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+
+/*  */
+
+/*  */
+
+/* sección general */
+.seccion-configuracion {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+/* título */
+.titulo-seccion {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #222;
+}
+
+/* contenedor de body: inputs + botones */
+.config-body {
+    width: 100%;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem 2rem; /* fila y columna */
+  align-items: end;
+}
+
+/* inputs: ocupan toda la zona disponible */
+.inputs-correos input,
+.inputs-contraseñas input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  color: #333;
+  background: #fafafa;
+  box-sizing: border-box;
+  margin-bottom: 0.5rem;
+}
+
+/* cuando son varios inputs en stack */
+.inputs-contraseñas {
+  display: grid;
+  grid-template-rows: repeat(3, auto);
+  gap: 0.75rem;
+}
+
+/* área de botones */
+.botones-correo, .botones-contraseña{
+    display: flex;
+    gap: 10px;
+    justify-content: end;
+}
+
+/* estilo general de botones */
+.btn-editar,
+.btn-guardar {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* botón editar (outline) */
+.btn-editar {
+  background: #fff;
+  color: #333;
+  border: 1px solid #aaa;
+}
+.btn-editar:hover {
+  background: #f5f5f5;
+}
+
+/* botón guardar (primary) */
+.btn-guardar {
+  background: #000;
+  color: #fff;
+}
+.btn-guardar:hover {
+  background: #222;
+}
+
+/* adaptativo: en móvil apila inputs y botones */
+@media (max-width: 600px) {
+  .config-body {
+    grid-template-columns: 1fr;
+  }
+  .botones-correo,
+  .botones-contraseña {
+    flex-direction: row;
+    justify-content: flex-start;
+  }
+}
+
