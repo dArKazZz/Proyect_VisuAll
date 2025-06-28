@@ -145,6 +145,10 @@ footer {
         cursor: pointer;
     }
 
+    button{
+    cursor: pointer;
+}
+
     .boton-accion {
         width: 25px;
         height: 25px;
