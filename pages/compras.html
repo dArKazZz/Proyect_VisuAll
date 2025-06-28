@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/globalcopy.css">
+    <link rel="stylesheet" href="../css/compras.css">
+    <title>Compras | VisuAll</title>
+</head>
+
+<body>
+    <header id="encabezado-sitio">
+        <div class="encabezado-principal">
+            <img src="../img/ico-menu-hamburguesa.png" alt="Menú" class="menu-hamburguesa">
+            <div class="contenedor-logo">
+                <img src="../img/logo.png" alt="Logo VisuAll" id="logo-imagen">
+            </div>
+            <div class="acciones-encabezado">
+                <div class="barra-busqueda" id="barra-busqueda-grande">
+                    <div class="contenedor-busqueda">
+                        <input type="text" id="campo-busqueda" placeholder="Buscar productos...">
+                        <button type="submit" id="boton-buscar-search-grande">
+                            <img src="../img/ico-lupa.png" alt="Buscar" class="icono">
+                        </button>
+                    </div>
+                </div>
+                <div class="botones-accion">
+                    <button id="boton-buscar" class="boton-accion">
+                        <img src="../img/ico-lupa.png" alt="Buscar" class="icono">
+                    </button>
+                    <button id="boton-idioma" class="boton-accion">
+                        <img src="../img/ico-idioma.png" alt="Idioma" class="icono">
+                        <span class="texto-boton">Idioma</span>
+                    </button>
+                    <button id="boton-carrito" class="boton-accion">
+                        <img src="../img/ico-carrito.png" alt="Carrito" class="icono">
+                        <span class="texto-boton">Carrito</span>
+                        <span id="cantidad-carrito">0</span>
+                    </button>
+                    <button id="boton-cuenta" class="boton-accion">
+                        <img src="../img/ico-perfil.png" alt="Cuenta" class="icono">
+                        <span class="texto-boton">Cuenta</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <nav class="navegacion-principal">
+            <ul class="lista-navegacion">
+                <li class="elemento-navegacion">
+                    <a href="#" id="todas-categorias" class="enlace-navegacion">Todas las categorías</a>
+                </li>
+                <li class="elemento-navegacion">
+                    <a href="home.html" class="enlace-navegacion">Inicio</a>
+                </li>
+                <li class="elemento-navegacion">
+                    <a href="nosotros.html" class="enlace-navegacion">Nosotros</a>
+                </li>
+                <li class="elemento-navegacion">
+                    <a href="servicios.html" class="enlace-navegacion">Servicios</a>
+                </li>
+                <li class="elemento-navegacion">
+                    <a href="productos.html" class="enlace-navegacion">Productos</a>
+                </li>
+                <li class="elemento-navegacion">
+                    <a href="contactanos.html" class="enlace-navegacion">Contáctanos</a>
+                </li>
+                <li class="elemento-navegacion">
+                    <a href="#" class="enlace-navegacion">Preguntas frecuentes</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- Barra de navegación hacia atrás -->
+
+    <main>
+        <div class="barra-retroceso">
+            <button class="boton-retroceso">
+                <span class="icono-retroceso">←</span>
+                Atrás
+            </button>
+        </div>
+        <h1 class="datos_de_pago">Datos de Pago</h1>
+        <div class="contenedor">
+            <div class="datos_de_pago">
+                <details class="detalle_cliente">
+                    <summary>Detalles del cliente</summary>
+                    <label for="correo_cliente">Correo electrónico:</label>
+                    <input type="email" id="correo_cliente" value="direccion@dominio.com">
+
+                    <label for="telefono_cliente">Número de teléfono:</label>
+                    <input type="tel" id="telefono_cliente" value="+51 95484523">
+
+                    <label>
+                        <input type="checkbox" id="ofertas_cliente">
+                        Permito que me envíen ofertas y promociones
+                    </label>
+                </details>
+
+                <details class="detalle_envio">
+                    <summary>Detalles de envío</summary>
+                    <div class="envio">
+                        <label for="opciones_envio">Envió</label>
+                        <div class="envio_opciones">
+                            <label for="envio_estandar">Estándar (3-5 días)</label>
+                            <input type="radio" name="envio" id="envio_estandar">
+                            <label for="envio_expres">Expres (2-3 días)</label>
+                            <input type="radio" name="envio" id="envio_expres" checked>
+                        </div>
+                    </div>
+                    <div class="recoger_tienda">
+                        <label for="recoger_tienda">Recoger en tienda</label>
+                        <input type="checkbox" id="recoger_tienda"> Gratis
+                    </div>
+
+
+                    <h3 class="datos_entrega">Datos Entrega</h3>
+                    <div class="datos_entrega">
+                        <label for="nombre_envio">Nombres:</label>
+                        <input type="text" id="nombre_envio" placeholder="Nombre de contacto">
+
+                        <label for="apellido_envio">Apellidos:</label>
+                        <input type="text" id="apellido_envio" placeholder="Apellidos de contacto">
+
+                        <label for="direccion_envio">Dirección:</label>
+                        <input type="text" id="direccion_envio" placeholder="Calle, avenida, etc.">
+
+                        <label for="departamento_envio">Departamento:</label>
+                        <input type="text" id="departamento_envio" placeholder="Lambayeque">
+
+                        <label for="provincia_envio">Provincia:</label>
+                        <input type="text" id="provincia_envio" placeholder="Chiclayo">
+
+                        <label for="codigo_postal">Código Postal:</label>
+                        <input type="text" id="codigo_postal" placeholder="14013">
+                    </div>
+                </details>
+
+
+                <details class="metodos_pago">
+                    <summary>Métodos de pago</summary>
+
+                    <div class="opciones_pago">
+                        <label for="tarjeta">Tarjeta</label>
+                        <input type="radio" name="metodo_pago" id="tarjeta" checked>
+
+                        <label for="yape">Yape</label>
+                        <input type="radio" name="metodo_pago" id="yape">
+
+                        <label for="plin">Plin</label>
+                        <input type="radio" name="metodo_pago" id="plin">
+                    </div>
+
+                    <div class="tarjeta">
+                        <label for="tarjeta_numero">Número de tarjeta:</label>
+                        <input type="text" id="tarjeta_numero" placeholder="1234 5678 9012 3456">
+
+                        <label for="fecha_expiracion">Fecha de expiración:</label>
+                        <input type="month" id="fecha_expiracion">
+
+                        <label for="cvv">CVV:</label>
+                        <input type="text" id="cvv" placeholder="123">
+
+                        <label>
+                            <input type="checkbox" id="facturacion">
+                            Usar dirección de entrega como dirección de facturación
+                        </label>
+                    </div>
+
+                    <div class="yape">
+                        <!-- Aquí puedes agregar el contenido de Yape -->
+                    </div>
+
+                    <div class="plin">
+                        <!-- Aquí puedes agregar el contenido de Plin -->
+                    </div>
+                </details>
+
+            </div>
+
+            <div class="resumen_compra">
+                <h2>Resumen de compra</h2>
+                <p><strong>Subtotal:</strong> S/. 382.00</p>
+                <p><strong>Envío:</strong> S/. 20.00</p>
+                <p><strong>IGV (18%):</strong> S/. 68.36</p>
+                <p><strong>Total:</strong> S/. 402.00</p>
+                <button class="realizar_pedido">Realizar pedido</button>
+            </div>
+        </div>
+    </main>
+
+
+
+    <footer class="pie-pagina" id="pie-pagina">
+        <div class="seccion-suscripcion-footer-mobile">
+            <div class="marco-suscripcion">
+                <div class="contenedor-titulo-suscripcion">
+                    <div class="titulo-suscripcion-footer">¡Suscríbete a las notificaciones!</div>
+                    <p class="descripcion-suscripcion-footer">¿Quieres estar al tanto de todas nuestras ultimas
+                        noticias,
+                        ofertas exclusivas y descuentos? </p>
+                </div>
+                <div class="contenedor-formulario-suscripcion">
+                    <div class="campo-email-footer">
+                        <input type="email" class="placeholder-email" placeholder="Correo electrónico">
+                    </div>
+                    <button class="boton-suscribirse-footer">
+                        <div class="texto-suscribirse">Suscribirse</div>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="pie-pagina-contenido">
+
+            <div class="barra-navegacion-footer">
+                <div class="enlaces-pagina-footer">
+                    <div class="enlace-pagina-footer">
+                        <a href="#" class="texto-enlace-footer">Inicio</a>
+                    </div>
+                    <div class="enlace-pagina-footer">
+                        <a href="#" class="texto-enlace-footer">Nosotros</a>
+                    </div>
+                    <div class="enlace-pagina-footer">
+                        <a href="#" class="texto-enlace-footer">Servicios</a>
+                    </div>
+                    <div class="enlace-pagina-footer">
+                        <a href="#" class="texto-enlace-footer">Productos</a>
+                    </div>
+                    <div class="enlace-pagina-footer">
+                        <a href="#" class="texto-enlace-footer">Contáctanos</a>
+                    </div>
+                    <div class="enlace-pagina-footer">
+                        <a href="#" class="texto-enlace-footer">Preguntas frecuentes</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contenido-footer">
+                <div class="logo-footer">
+                    <img id="logo-footer" src="../img/logo.png" alt="...">
+                    <img id="logo-footer-desktop" src="../img/Logo500px.png" alt="...">
+                </div>
+                <div class="seccion-contacto-footer-desktop">
+                    <div class="contenedor-contacto">
+                        <div class="titulo-contacto-footer">Contáctanos</div>
+                        <div class="texto-contacto-footer">+51 954584523</div>
+                        <div class="texto-contacto-footer">+51 954584302</div>
+                        <div class="texto-contacto-footer">at.clienteCix@visuall.com</div>
+                        <div class="texto-contacto-footer">at.clienteJLO@visuall.com</div>
+                    </div>
+                    <div class="input-standard-wrapper">
+                        <a href="#" class="enlace-politicas-footer">Políticas de privacidad</a>
+                    </div>
+                </div>
+                <!-- Redes sociales -->
+                <div class="seccion-redes-footer">
+                    <div class="contenedor-redes">
+                        <div class="red-social-footer">
+                            <img class="texto-red-footer texto-facebook" src="../img/facebook-brands.svg"
+                                alt="Facebook">
+                            <span class="texto-social-footer">Facebook</span>
+                        </div>
+                        <div class="red-social-footer">
+                            <img class="icono-red-footer icono-instagram" src="../img/instagram-brands.svg"
+                                alt="Instagram">
+                            <span class="texto-social-footer">Instagram</span>
+                        </div>
+                        <div class="red-social-footer">
+                            <img class="icono-red-footer icono-youtube" src="../img/youtube-brands.svg" alt="Youtube">
+                            <span class="texto-social-footer">Youtube</span>
+                        </div>
+                        <div class="red-social-footer">
+                            <img class="icono-red-footer icono-x" src="../img/square-x-twitter-brands.svg" alt="X">
+                            <span class="texto-social-footer">X</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Información de contacto -->
+                <div class="seccion-certificaciones-footer-desktop">
+                    <div class="titulo-certificaciones-footer">
+                        <div class="texto-certificaciones">Certificaciones y normativas</div>
+                    </div>
+                    <div class="marco-certificaciones">
+                        <div class="contenedor-certificaciones-footer">
+                            <div class="imagen-certificacion imagen-certificacion-placeholder"></div>
+                            <div class="imagen-certificacion imagen-certificacion-placeholder"></div>
+                        </div>
+                        <div class="contenedor-certificaciones-footer">
+                            <div class="imagen-certificacion imagen-certificacion-placeholder"></div>
+                            <div class="imagen-certificacion imagen-certificacion-placeholder"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="seccion-contacto-footer">
+                    <div class="input-standard-wrapper">
+                        <a href="#" class="enlace-politicas-footer">Políticas de privacidad</a>
+                    </div>
+                </div>
+                <!-- Suscripción -->
+                <div class="seccion-suscripcion-footer">
+                    <div class="marco-suscripcion">
+                        <div class="contenedor-titulo-suscripcion">
+                            <div class="titulo-suscripcion-footer">Suscríbete a las notificaciones</div>
+                            <p class="descripcion-suscripcion-footer">Mantente actualizado con nuestras nuevas ofertas
+                            </p>
+                        </div>
+                        <div class="contenedor-formulario-suscripcion">
+                            <div class="campo-email-footer">
+                                <input type="email" class="placeholder-email" placeholder="Correo electrónico">
+                            </div>
+                            <button class="boton-suscribirse-footer">
+                                <div class="texto-suscribirse">Suscribirse</div>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Derechos reservados -->
+        <div class="contenedor-derechos-footer">
+            <p class="texto-derechos-footer">® Todos los derechos reservados</p>
+            <p class="texto-empresa-footer">VisuAll S.A.C. - USAT, Chiclayo, Perú</p>
+        </div>
+    </footer>
+    <script src="../js/compras.js"></script>
+
+</body>
+
+</html>

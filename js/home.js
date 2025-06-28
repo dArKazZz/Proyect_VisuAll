@@ -1,8 +1,11 @@
 /* Inicializando Swiper (lo uso para el Carrusel) */
-var swiper2 = new Swiper(".mySwiper", {
+var swiper = new Swiper(".swiper", {
     slidesPerView: 1,
-    spaceBetween: 30,
     loop: true,
+    autoplay: {
+        delay: 5000, // Cambia de slide cada 3 segundos (3000 ms)
+        disableOnInteraction: false, // Para que siga deslizando después de una interacción del usuario
+    },
     pagination: {
         el: ".swiper-pagination",
         clickable: true,
@@ -13,24 +16,34 @@ var swiper2 = new Swiper(".mySwiper", {
     },
 });
 
-var swiper = new Swiper('.swiper2', {
-    slidesPerView: 3,
-    direction: getDirection(),
-    navigation: {
-        nextEl: '.swiper-button-next2',
-        prevEl: '.swiper-button-prev2',
+//CATEGORÍAS DE PRODUCTOS DESTACADOS
+const swiper2 = new Swiper('.contenedor-productos-destacados-interno', {
+    loop: true,
+    //Pagination
+    pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+        dynamicBullets: true,
     },
-    on: {
-        resize: function () {
-            swiper.changeDirection(getDirection());
+
+    // Navigation arrows
+    navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+    },
+
+    breakpoints: {
+        0: {
+            slidesPerView: 1,
+        },
+        768: {
+            slidesPerView: 2,
+        },
+        1024: {
+            slidesPerView: 3,
         },
     },
+
+    spaceBetween: 60,
+
 });
-
-function getDirection() {
-    var windowWidth = window.innerWidth;
-    var direction = window.innerWidth <= 760 ? 'vertical' : 'horizontal';
-
-    return direction;
-}
-    
