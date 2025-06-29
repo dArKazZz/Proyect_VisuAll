@@ -2,276 +2,975 @@
    PÁGINA PRIVACIDAD
    ================================= */
 
-/* Contenedor principal */
-.contenedor-privacidad {
-    width: 1440px;
-    padding: 10px 48px 30px 48px;
-    background: white;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 15px;
+/* MOBILE - Responsive Design */
+@media (max-width: 768px) {
+    .contenedor-privacidad {
+        width: 100%;
+        padding: 12px;
+        background: white;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        box-sizing: border-box;
+    }
+
+    /* Barra de navegación atrás - Mobile */
+    .barra-retroceso {
+        align-self: stretch;
+        height: 43px;
+        padding: 8px 0;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .boton-retroceso {
+        background: none;
+        border: none;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: black;
+        font-size: 14px;
+        font-weight: 300;
+    }
+
+    .icono-retroceso {
+        color: black;
+        font-size: 28px;
+        font-weight: 700;
+    }
+
+    /* Contenedor principal con sidebar y contenido - Mobile */
+    .contenedor-perfil-contenido {
+        align-self: stretch;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    /* Sidebar de perfil - Mobile */
+    .sidebar-perfil {
+        width: 100%;
+        padding: 16px;
+        background: #E0F0EF;
+        border-radius: 8px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 16px;
+        box-sizing: border-box;
+    }
+
+    .info-usuario {
+        align-self: stretch;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .foto-perfil {
+        width: 80px;
+        height: 80px;
+        border-radius: 50px;
+    }
+
+    .nombre-usuario {
+        align-self: stretch;
+        text-align: center;
+        color: black;
+        font-size: 18px;
+        font-weight: 700;
+        margin: 0;
+    }
+
+    /* Menú de perfil - Mobile */
+    .menu-perfil {
+        align-self: stretch;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .item-menu {
+        height: 32px;
+        padding: 0 12px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-decoration: none;
+        color: black;
+        font-size: 14px;
+        font-weight: 400;
+        border: 1px solid rgba(0, 0, 0, 0.1);
+        border-radius: 4px;
+        background: white;
+        box-sizing: border-box;
+        min-width: 80px;
+    }
+
+    .item-menu.activo {
+        font-weight: 700;
+        background: white;
+        border-color: #333;
+    }
+
+    /* Contenido principal de privacidad - Mobile */
+    .contenido-privacidad {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 12px;
+        align-self: stretch;
+    }
+
+    /* Secciones de configuración - Mobile */
+    .seccion-configuracion {
+        align-self: stretch;
+        padding: 16px;
+        box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+        border-radius: 8px;
+        border: 0.5px solid #AAAAAA;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        box-sizing: border-box;
+    }
+
+    .titulo-seccion {
+        align-self: stretch;
+        padding: 12px 0;
+        color: black;
+        font-size: 16px;
+        font-weight: 700;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        line-height: 1.3;
+    }
+
+    /* Lista de permisos - Mobile */
+    .lista-permisos {
+        align-self: stretch;
+        padding: 12px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .item-permiso {
+        align-self: stretch;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .toggle-permiso {
+        width: 20px;
+        height: 20px;
+        background: white;
+        border: 2px solid #ccc;
+        border-radius: 4px;
+        flex-shrink: 0;
+        margin-top: 4px;
+        position: relative;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        appearance: none;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        outline: none;
+    }
+
+    .toggle-permiso:checked {
+        background: #2C2D2F;
+        border-color: #2C2D2F;
+    }
+
+    .toggle-permiso::before {
+        content: '';
+        position: absolute;
+        width: 8px;
+        height: 4px;
+        border: 2px solid white;
+        border-top: none;
+        border-right: none;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -60%) rotate(-45deg);
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .toggle-permiso:checked::before {
+        opacity: 1;
+    }
+
+    .info-permiso {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    .titulo-permiso {
+        align-self: stretch;
+        color: black;
+        font-size: 14px;
+        font-weight: 600;
+        margin: 0;
+        line-height: 1.3;
+        cursor: pointer;
+        transition: color 0.3s ease;
+    }
+
+    .titulo-permiso:hover {
+        color: #333;
+    }
+
+    .descripcion-permiso {
+        align-self: stretch;
+        color: black;
+        font-size: 12px;
+        font-weight: 300;
+        margin: 0;
+        line-height: 1.4;
+    }
+
+    /* Sección de cerrar cuenta - Mobile */
+    .contenido-cerrar-cuenta {
+        align-self: stretch;
+        padding: 12px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: stretch;
+        gap: 16px;
+    }
+
+    .advertencia-cuenta {
+        align-self: stretch;
+        color: black;
+        font-size: 14px;
+        font-weight: 300;
+        margin: 0;
+        line-height: 1.4;
+    }
+
+    .advertencia-cuenta strong {
+        font-weight: 600;
+    }
+
+    .boton-cerrar-cuenta {
+        width: 100%;
+        height: 40px;
+        padding: 10px 16px;
+        background: #A02D22;
+        border: none;
+        border-radius: 4px;
+        color: white;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        white-space: nowrap;
+        box-sizing: border-box;
+    }
 }
 
-/* Barra de navegación atrás */
-.barra-retroceso {
-    align-self: stretch;
-    height: 43px;
-    padding: 10px 0;
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
-    gap: 10px;
+/* TABLET - Responsive Design */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .contenedor-privacidad {
+        width: 100%;
+        padding: 20px;
+        background: white;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        box-sizing: border-box;
+    }
+
+    /* Barra de navegación atrás - Tablet */
+    .barra-retroceso {
+        align-self: stretch;
+        height: 43px;
+        padding: 10px 0;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .boton-retroceso {
+        background: none;
+        border: none;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: black;
+        font-size: 15px;
+        font-weight: 300;
+    }
+
+    .icono-retroceso {
+        color: black;
+        font-size: 32px;
+        font-weight: 700;
+    }
+
+    /* Contenedor principal con sidebar y contenido - Tablet */
+    .contenedor-perfil-contenido {
+        align-self: stretch;
+        display: flex;
+        justify-content: flex-start;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    /* Sidebar de perfil - Tablet */
+    .sidebar-perfil {
+        width: 280px;
+        padding: 24px;
+        background: #E0F0EF;
+        border-radius: 8px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 18px;
+        align-self: stretch;
+        box-sizing: border-box;
+    }
+
+    .info-usuario {
+        align-self: stretch;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .foto-perfil {
+        width: 120px;
+        height: 120px;
+        border-radius: 80px;
+    }
+
+    .nombre-usuario {
+        align-self: stretch;
+        text-align: center;
+        color: black;
+        font-size: 20px;
+        font-weight: 700;
+        margin: 0;
+    }
+
+    /* Menú de perfil - Tablet */
+    .menu-perfil {
+        align-self: stretch;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .item-menu {
+        align-self: stretch;
+        height: 35px;
+        padding: 0 10px;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        text-decoration: none;
+        color: black;
+        font-size: 18px;
+        font-weight: 400;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    }
+
+    .item-menu.activo {
+        font-weight: 700;
+    }
+
+    /* Contenido principal de privacidad - Tablet */
+    .contenido-privacidad {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 15px;
+        align-self: stretch;
+    }
+
+    /* Secciones de configuración - Tablet */
+    .seccion-configuracion {
+        align-self: stretch;
+        padding: 24px;
+        box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+        border-radius: 8px;
+        border: 0.5px solid #AAAAAA;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        box-sizing: border-box;
+    }
+
+    .titulo-seccion {
+        align-self: stretch;
+        padding: 16px 0;
+        color: black;
+        font-size: 20px;
+        font-weight: 700;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+    }
+
+    /* Lista de permisos - Tablet */
+    .lista-permisos {
+        align-self: stretch;
+        padding: 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .item-permiso {
+        align-self: stretch;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .toggle-permiso {
+        width: 22px;
+        height: 22px;
+        background: white;
+        border: 2px solid #ccc;
+        border-radius: 4px;
+        flex-shrink: 0;
+        position: relative;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        appearance: none;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        outline: none;
+    }
+
+    .toggle-permiso:checked {
+        background: #2C2D2F;
+        border-color: #2C2D2F;
+    }
+
+    .toggle-permiso::before {
+        content: '';
+        position: absolute;
+        width: 9px;
+        height: 5px;
+        border: 2px solid white;
+        border-top: none;
+        border-right: none;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -60%) rotate(-45deg);
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .toggle-permiso:checked::before {
+        opacity: 1;
+    }
+
+    .info-permiso {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .titulo-permiso {
+        align-self: stretch;
+        padding: 0 16px;
+        color: black;
+        font-size: 18px;
+        font-weight: 600;
+        margin: 0;
+        line-height: 1.3;
+        cursor: pointer;
+        transition: color 0.3s ease;
+    }
+
+    .titulo-permiso:hover {
+        color: #333;
+    }
+
+    .descripcion-permiso {
+        align-self: stretch;
+        padding: 0 16px;
+        color: black;
+        font-size: 14px;
+        font-weight: 300;
+        margin: 0;
+        line-height: 1.4;
+    }
+
+    /* Sección de cerrar cuenta - Tablet */
+    .contenido-cerrar-cuenta {
+        align-self: stretch;
+        padding: 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-end;
+        gap: 18px;
+    }
+
+    .advertencia-cuenta {
+        align-self: stretch;
+        padding: 0 16px;
+        color: black;
+        font-size: 16px;
+        font-weight: 300;
+        margin: 0;
+        line-height: 1.4;
+    }
+
+    .advertencia-cuenta strong {
+        font-weight: 600;
+    }
+
+    .boton-cerrar-cuenta {
+        width: 160px;
+        height: 40px;
+        padding: 10px 20px;
+        background: #A02D22;
+        border: none;
+        border-radius: 4px;
+        color: white;
+        font-size: 15px;
+        font-weight: 600;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        white-space: nowrap;
+        box-sizing: border-box;
+    }
 }
 
-.boton-retroceso {
-    background: none;
-    border: none;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    color: black;
-    font-size: 15px;
-    
-    font-weight: 300;
+/* DESKTOP - Responsive Design */
+@media (min-width: 1025px) {
+    .contenedor-privacidad {
+        width: 100%;
+        max-width: 1440px;
+        padding: 10px 48px 30px 48px;
+        background: white;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        margin: 0 auto;
+        box-sizing: border-box;
+    }
+
+    /* Barra de navegación atrás - Desktop */
+    .barra-retroceso {
+        align-self: stretch;
+        height: 43px;
+        padding: 10px 0;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .boton-retroceso {
+        background: none;
+        border: none;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: black;
+        font-size: 15px;
+        font-weight: 300;
+        transition: color 0.3s ease;
+    }
+
+    .boton-retroceso:hover {
+        color: #333;
+    }
+
+    .icono-retroceso {
+        color: black;
+        font-size: 36px;
+        font-weight: 700;
+        transition: color 0.3s ease;
+    }
+
+    .boton-retroceso:hover .icono-retroceso {
+        color: #333;
+    }
+
+    /* Contenedor principal con sidebar y contenido - Desktop */
+    .contenedor-perfil-contenido {
+        align-self: stretch;
+        display: flex;
+        justify-content: flex-start;
+        align-items: stretch;
+        gap: 30px;
+    }
+
+    /* Sidebar de perfil - Desktop */
+    .sidebar-perfil {
+        width: 293px;
+        padding: 30px;
+        background: #E0F0EF;
+        border-radius: 8px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 20px;
+        align-self: stretch;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .sidebar-perfil:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .info-usuario {
+        align-self: stretch;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .foto-perfil {
+        width: 151px;
+        height: 150px;
+        border-radius: 100px;
+        transition: transform 0.3s ease;
+    }
+
+    .foto-perfil:hover {
+        transform: scale(1.05);
+    }
+
+    .nombre-usuario {
+        align-self: stretch;
+        text-align: center;
+        color: black;
+        font-size: 24px;
+        font-weight: 700;
+        margin: 0;
+    }
+
+    /* Menú de perfil - Desktop */
+    .menu-perfil {
+        align-self: stretch;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .item-menu {
+        align-self: stretch;
+        height: 35px;
+        padding: 0 10px;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        text-decoration: none;
+        color: black;
+        font-size: 20px;
+        font-weight: 400;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease;
+        border-radius: 4px;
+    }
+
+    .item-menu:hover {
+        background-color: rgba(255, 255, 255, 0.5);
+        transform: translateX(5px);
+    }
+
+    .item-menu.activo {
+        font-weight: 700;
+        background-color: rgba(255, 255, 255, 0.7);
+    }
+
+    /* Contenido principal de privacidad - Desktop */
+    .contenido-privacidad {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 15px;
+        align-self: stretch;
+    }
+
+    /* Secciones de configuración - Desktop */
+    .seccion-configuracion {
+        align-self: stretch;
+        padding: 30px;
+        box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+        border-radius: 8px;
+        border: 0.5px solid #AAAAAA;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .seccion-configuracion:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    .titulo-seccion {
+        align-self: stretch;
+        height: 53px;
+        padding: 20px 0;
+        color: black;
+        font-size: 24px;
+        font-weight: 700;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+    }
+
+    /* Lista de permisos - Desktop */
+    .lista-permisos {
+        align-self: stretch;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .item-permiso {
+        align-self: stretch;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px;
+        border-radius: 8px;
+        transition: background-color 0.3s ease;
+    }
+
+    .item-permiso:hover {
+        background-color: rgba(224, 240, 239, 0.3);
+    }
+
+    .toggle-permiso {
+        width: 24px;
+        height: 24px;
+        background: white;
+        border: 2px solid #ccc;
+        border-radius: 4px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        appearance: none;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        outline: none;
+        position: relative;
+    }
+
+    .toggle-permiso:checked {
+        background: #2C2D2F;
+        border-color: #2C2D2F;
+    }
+
+    .toggle-permiso::before {
+        content: '';
+        position: absolute;
+        width: 10px;
+        height: 6px;
+        border: 2px solid white;
+        border-top: none;
+        border-right: none;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -60%) rotate(-45deg);
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .toggle-permiso:checked::before {
+        opacity: 1;
+    }
+
+    .toggle-permiso:hover {
+        border-color: #999;
+    }
+
+    .toggle-permiso:checked:hover {
+        background: #2C2D2F;
+        border-color: #2C2D2F;
+    }
+
+    .info-permiso {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+    }
+
+    .titulo-permiso {
+        align-self: stretch;
+        padding: 0 20px;
+        color: black;
+        font-size: 20px;
+        font-weight: 600;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 10px;
+        line-height: 1.3;
+    }
+
+    .descripcion-permiso {
+        align-self: stretch;
+        padding: 0 20px;
+        color: black;
+        font-size: 15px;
+        font-weight: 300;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 10px;
+        line-height: 1.4;
+    }
+
+    /* Sección de cerrar cuenta - Desktop */
+    .contenido-cerrar-cuenta {
+        align-self: stretch;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-end;
+        gap: 20px;
+    }
+
+    .advertencia-cuenta {
+        align-self: stretch;
+        height: 50px;
+        padding: 0 20px;
+        color: black;
+        font-size: 20px;
+        font-weight: 300;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 10px;
+        line-height: 1.4;
+    }
+
+    .advertencia-cuenta strong {
+        font-weight: 600;
+    }
+
+    .boton-cerrar-cuenta {
+        width: 140px;
+        height: 40px;
+        padding: 10px 20px;
+        background: #A02D22;
+        border: none;
+        border-radius: 4px;
+        color: white;
+        font-size: 15px;
+        font-weight: 600;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        white-space: nowrap;
+        transition: all 0.3s ease;
+    }
+
+    .boton-cerrar-cuenta:hover {
+        background: #8a2419;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 10px rgba(160, 45, 34, 0.3);
+    }
 }
 
-.icono-retroceso {
-    color: black;
-    font-size: 36px;
-    
-    font-weight: 700;
-}
-
-/* Contenedor principal con sidebar y contenido */
-.contenedor-perfil-contenido {
-    align-self: stretch;
-    display: flex;
-    justify-content: flex-start;
-    align-items: stretch;
-    gap: 30px;
-}
-
-/* Sidebar de perfil */
-.sidebar-perfil {
-    width: 293px;
-    padding: 30px;
-    background: #E0F0EF;
-    border-radius: 8px;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: center;
-    gap: 20px;
-    align-self: stretch;
-}
-
-.info-usuario {
-    align-self: stretch;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
-}
-
-.foto-perfil {
-    width: 151px;
-    height: 150px;
-    border-radius: 100px;
-}
-
-.nombre-usuario {
-    align-self: stretch;
-    text-align: center;
-    color: black;
-    font-size: 24px;
-    
-    font-weight: 700;
-    margin: 0;
-}
-
-/* Menú de perfil */
-.menu-perfil {
-    align-self: stretch;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
-    gap: 10px;
-}
-
-.item-menu {
-    align-self: stretch;
-    height: 35px;
-    padding: 0 10px;
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
-    text-decoration: none;
-    color: black;
-    font-size: 20px;
-    
-    font-weight: 400;
-    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
-}
-
-.item-menu.activo {
-    font-weight: 700;
-}
-
-/* Contenido principal de privacidad */
-.contenido-privacidad {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
-    gap: 15px;
-    align-self: stretch;
-}
-
-/* Secciones de configuración */
-.seccion-configuracion {
-    align-self: stretch;
-    padding: 30px;
-    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
-    border-radius: 8px;
-    border: 0.5px solid #AAAAAA;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
-}
-
-.titulo-seccion {
-    align-self: stretch;
-    height: 53px;
-    padding: 20px 0;
-    color: black;
-    font-size: 24px;
-    
-    font-weight: 700;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
-}
-
-/* Lista de permisos */
-.lista-permisos {
-    align-self: stretch;
-    padding: 20px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 20px;
-}
-
+/* Animaciones generales */
 .item-permiso {
-    align-self: stretch;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+    animation: fadeIn 0.5s ease-in-out;
 }
 
-.toggle-permiso {
-    width: 30px;
-    height: 29px;
-    background: #2C2D2F;
+.seccion-configuracion {
+    animation: fadeIn 0.5s ease-in-out;
 }
 
-.info-permiso {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
-}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
 
-.titulo-permiso {
-    align-self: stretch;
-    padding: 0 20px;
-    color: black;
-.titulo-permiso {
-    align-self: stretch;
-    padding: 0 20px;
-    color: black;
-    font-size: 20px;
-    
-    font-weight: 600;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 10px;
-}
-}
-
-.descripcion-permiso {
-    align-self: stretch;
-    padding: 0 20px;
-    color: black;
-    font-size: 15px;
-    
-    font-weight: 300;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 10px;
-}
-
-/* Sección de cerrar cuenta */
-.contenido-cerrar-cuenta {
-    align-self: stretch;
-    padding: 20px;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-end;
-    gap: 20px;
-}
-
-.advertencia-cuenta {
-    align-self: stretch;
-    height: 50px;
-    padding: 0 20px;
-    color: black;
-    font-size: 20px;
-    
-    font-weight: 300;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 10px;
-}
-
-.advertencia-cuenta strong {
-    font-weight: 600;
-}
-
-.boton-cerrar-cuenta {
-    width: 140px;
-    height: 40px;
-    padding: 10px 20px;
-    background: #A02D22;
-    border: none;
-    border-radius: 4px;
-    color: white;
-    font-size: 15px;
-    
-    font-weight: 600;
-    cursor: pointer;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    white-space: nowrap;
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
