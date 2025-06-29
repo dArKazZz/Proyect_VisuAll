@@ -123,10 +123,10 @@ class PaginacionProductos {
 
     ordenarProductos(tipoOrden) {
         console.log('Ordenando productos por:', tipoOrden);
-        
+
         // Guardar el tipo de ordenamiento actual
         this.ordenamientoActual = tipoOrden;
-        
+
         // Mostrar indicador de carga (opcional)
         const contenedorProductos = document.querySelector('.contenedor-productos');
         if (contenedorProductos) {
@@ -341,21 +341,21 @@ class PaginacionProductos {
     // Método para actualizar productos cuando se aplican filtros
     actualizarConFiltros(productosFiltrados) {
         this.productos = [...productosFiltrados];
-        
+
         // Reaplicar el ordenamiento actual
         this.aplicarOrdenamiento(this.ordenamientoActual);
-        
+
         // Actualizar totales
         this.totalProductos = this.productos.length;
         this.totalPaginas = Math.ceil(this.totalProductos / this.productosPorPagina);
-        
+
         // Volver a la primera página
         this.paginaActual = 1;
-        
+
         // Actualizar vista
         this.actualizarPaginacion();
         this.mostrarProductosPagina();
-        
+
         // Mantener el valor del dropdown seleccionado
         const selectOrdenar = document.getElementById('ordenar-productos');
         if (selectOrdenar) {
@@ -392,7 +392,7 @@ class PaginacionProductos {
                 this.productos.sort((a, b) => {
                     const calificacionA = this.obtenerCalificacionNumerica(a.calificacion);
                     const calificacionB = this.obtenerCalificacionNumerica(b.calificacion);
-                    
+
                     // Primero por calificación, luego por precio
                     if (calificacionB !== calificacionA) {
                         return calificacionB - calificacionA;
