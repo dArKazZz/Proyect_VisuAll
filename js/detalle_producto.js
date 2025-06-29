@@ -79,6 +79,7 @@ $(function () {
 
     $('.boton-agregar-carrito').on('click', function (e) {
         e.stopPropagation();
+        console.log('bbb');
         const $producto = $(this).closest('.tarjeta-producto');
         const idSeq = $producto.attr('data-id');
         agregarProducto(idSeq, 1);

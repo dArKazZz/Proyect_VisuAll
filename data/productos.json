@@ -19,14 +19,14 @@
     "marca": "Titex",
     "categoria": "baston",
     "categoria-producto": "bastones",
-    "color": "Blanco",
-    "material": "Aluminio",
+    "color": "Verde",
+    "material": "Fibra de vidrio",
     "calificacion": "★★★★☆",
     "precio": 1480.00,
     "imagenes": [
-      "/img/productos/producto_b_baston1_a.avif",
-      "/img/productos/producto_b_baston1_b.avif",
-      "/img/productos/producto_b_baston1_c.avif"
+      "/Proyect_VisuAll/img/productos/producto_b_baston1_a.avif",
+      "/Proyect_VisuAll/img/productos/producto_b_baston1_b.avif",
+      "/Proyect_VisuAll/img/productos/producto_b_baston1_c.avif"
     ],
     "descripcion": "El bastón inteligente es una ayuda teconológica de viaje que se adapta al pliegue superior del bastón blanco. Sirve como una mejora al mismo y supera sus limitaciones por la detección de obstáculos por encima de la rodilla evitándolos más fácilmente.",
     "comentarios": [
@@ -45,7 +45,7 @@
         "contenido": "Como padre de un niño con baja visión, agradezco muchísimo este producto."
       }
     ],
-    "src": "/pages/detalle_producto.html"
+    "src": "/Proyect_VisuAll/pages/productos/detalle_producto.html"
   },
   {
     "id": 2,
@@ -58,11 +58,11 @@
     "calificacion": "★★★★☆",
     "precio": 240.00,
     "imagenes": [
-      "/img/productos/producto_j_ajedrez1_a.avif"
+      "/Proyect_VisuAll/img/productos/producto_j_ajedrez1_a.avif"
     ],
     "descripcion": "Este tablero de ajedrez ha sido diseñado especialmente para jugadores ciegos y con baja visión, ofreciendo una experiencia de juego accesible e inclusiva. El casillero de las piezas negras cuenta con relieve para facilitar su identificación al tacto.",
     "comentarios": [],
-    "src": "/pages/productos/detalle_producto.html"
+    "src": "/Proyect_VisuAll/pages/productos/detalle_producto2.html"
   },
   {
     "id": 3,
@@ -75,7 +75,7 @@
     "calificacion": "★★★★☆",
     "precio": 250.00,
     "imagenes": [
-      "/img/productos/producto_j_domino1_a.avif"
+      "/Proyect_VisuAll/img/productos/producto_j_domino1_a.avif"
     ],
     "descripcion": "Juego de mesa, Dominó de plástico en relieve que contiene fichas hasta el chancho 6. viene en una caja de color negra.",
     "comentarios": [],
@@ -92,7 +92,7 @@
     "calificacion": "★★★★☆",
     "precio": 100.00,
     "imagenes": [
-      "/img/productos/producto_j_uno1_a.avif"
+      "/Proyect_VisuAll/img/productos/producto_j_uno1_a.avif"
     ],
     "descripcion": "El clásico juego de cartas UNO , favorito de la familia, ahora es totalmente accesible para personas con discapacidad visual.",
     "comentarios": []
@@ -108,7 +108,7 @@
     "calificacion": "★★★☆☆",
     "precio": 15.00,
     "imagenes": [
-      "/img/productos/producto_l_lupa1_a.avif"
+      "/Proyect_VisuAll/img/productos/producto_l_lupa1_a.avif"
     ],
     "descripcion": "Esta lupa monocular de mano proporciona un aumento de 4X con un objetivo de 12 mm de diámetro, lo que ofrece una imagen clara y nítida para facilitar la lectura y visualización de objetos pequeños.",
     "comentarios": []
@@ -124,10 +124,11 @@
     "calificacion": "★★★★★",
     "precio": 85.00,
     "imagenes": [
-      "/img/productos/producto_b_baston1_a.avif"
+      "/Proyect_VisuAll/img/productos/producto_b_baston1_a.avif"
     ],
     "descripcion": "Bastón de movilidad plegable de aluminio con segmentos blancos y rojos alternados. Ligero y resistente, ideal para uso diario.",
-    "comentarios": []
+    "comentarios": [],
+    "src": "/Proyect_VisuAll/pages/productos/detalle_producto2.html"
   },
   {
     "id": 7,
@@ -140,7 +141,7 @@
     "calificacion": "★★★★☆",
     "precio": 125.50,
     "imagenes": [
-      "/img/productos/producto_b_baston1_a.avif"
+      "/Proyect_VisuAll/img/productos/producto_b_baston1_a.avif"
     ],
     "descripcion": "Bastón telescópico ajustable con mango ergonómico antideslizante. Fácil de transportar y usar.",
     "comentarios": []
@@ -156,7 +157,7 @@
     "calificacion": "★★★★★",
     "precio": 200.00,
     "imagenes": [
-      "/img/productos/producto_b_baston1_a.avif"
+      "/Proyect_VisuAll/img/productos/producto_b_baston1_a.avif"
     ],
     "descripcion": "Bastón fabricado en fibra de carbono, extremadamente ligero y resistente. Perfecto para uso prolongado.",
     "comentarios": []
@@ -172,7 +173,7 @@
     "calificacion": "★★★★☆",
     "precio": 95.00,
     "imagenes": [
-      "/img/productos/producto_b_baston1_a.avif"
+      "/Proyect_VisuAll/img/productos/producto_b_baston1_a.avif"
     ],
     "descripcion": "Bastón de aluminio tradicional con segmentos alternados blancos y rojos. Incluye punta de goma antideslizante.",
     "comentarios": []
@@ -188,7 +189,7 @@
     "calificacion": "★★★★★",
     "precio": 150.00,
     "imagenes": [
-      "/img/productos/producto_b_baston1_a.avif"
+      "/Proyect_VisuAll/img/productos/producto_b_baston1_a.avif"
     ],
     "descripcion": "Bastón plegable de fibra de vidrio de alta resistencia. Diseño compacto para fácil transporte.",
     "comentarios": []
@@ -204,7 +205,7 @@
     "calificacion": "★★★★☆",
     "precio": 320.00,
     "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
+      "/Proyect_VisuAll/img/productos/producto_b_baston1_a.avif"
     ],
     "descripcion": "Bastón inteligente con conectividad Bluetooth y notificaciones por vibración. Tecnología avanzada para navegación.",
     "comentarios": []
@@ -220,7 +221,7 @@
     "calificacion": "★★★★☆",
     "precio": 75.00,
     "imagenes": [
-      "../img/productos/producto_l_lupa1_a.avif"
+      "/Proyect_VisuAll/img/productos/producto_l_lupa1_a.avif"
     ],
     "descripcion": "Lentes de aumento con magnificación 2.5X para lectura y actividades de precisión.",
     "comentarios": []
@@ -236,7 +237,7 @@
     "calificacion": "★★★★★",
     "precio": 280.00,
     "imagenes": [
-      "../img/productos/producto_l_lupa1_a.avif"
+      "/Proyect_VisuAll/img/productos/producto_l_lupa1_a.avif"
     ],
     "descripcion": "Lupa digital con pantalla LED y múltiples niveles de zoom. Ideal para lectura prolongada.",
     "comentarios": []
@@ -252,7 +253,7 @@
     "color": "Negro",
     "material": "Fibra de carbono",
     "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
+      "/Proyect_VisuAll/img/productos/producto_b_baston1_a.avif"
     ],
     "descripcion": "Bastón de última generación con tecnología infrarroja para detección temprana de obstáculos.",
     "comentarios": []
@@ -268,7 +269,7 @@
     "color": "Blanco/rojo",
     "material": "Aluminio",
     "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
+      "/Proyect_VisuAll/img/productos/producto_b_baston1_a.avif"
     ],
     "descripcion": "Bastón plegable de aluminio ultra ligero con segmentos de fácil montaje y desmontaje.",
     "comentarios": []
@@ -284,7 +285,7 @@
     "color": "Blanco",
     "material": "Fibra de vidrio",
     "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
+      "/Proyect_VisuAll/img/productos/producto_b_baston1_a.avif"
     ],
     "descripcion": "Bastón rígido con empuñadura ergonómica antideslizante para mayor comodidad de uso.",
     "comentarios": []
@@ -300,361 +301,9 @@
     "color": "Blanco/rojo/blanco",
     "material": "Aluminio",
     "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
+      "/Proyect_VisuAll/img/productos/producto_b_baston1_a.avif"
     ],
     "descripcion": "Bastón telescópico con altura ajustable mediante sistema de resorte y punta de goma antideslizante.",
-    "comentarios": []
-  },
-  {
-    "id": 20,
-    "nombre": "Bastón deportivo de fibra de carbono ultra resistente",
-    "marca": "Marsrut",
-    "categoria": "baston",
-    "categoria-producto": "bastones",
-    "calificacion": "★★★★★",
-    "precio": 195.00,
-    "color": "Negro",
-    "material": "Fibra de carbono",
-    "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
-    ],
-    "descripcion": "Bastón profesional para actividades deportivas con máxima resistencia y ligereza.",
-    "comentarios": []
-  },
-  {
-    "id": 21,
-    "nombre": "Bastón plegable compacto de viaje 100 cm",
-    "marca": "Baitaihem",
-    "categoria": "baston",
-    "categoria-producto": "bastones",
-    "calificacion": "★★★☆☆",
-    "precio": 45.50,
-    "color": "Verde",
-    "material": "Aluminio",
-    "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
-    ],
-    "descripcion": "Bastón compacto ideal para viajes con estuche de transporte incluido.",
-    "comentarios": []
-  },
-  {
-    "id": 22,
-    "nombre": "Bastón guía con sensor láser de proximidad",
-    "marca": "TechMobility",
-    "categoria": "baston",
-    "categoria-producto": "bastones",
-    "calificacion": "★★★★★",
-    "precio": 299.99,
-    "color": "Blanco",
-    "material": "Fibra de carbono",
-    "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
-    ],
-    "descripcion": "Bastón inteligente con sensor láser que detecta obstáculos hasta 2 metros de distancia.",
-    "comentarios": []
-  },
-  {
-    "id": 23,
-    "nombre": "Bastón clásico de madera barnizada 110 cm",
-    "marca": "Artisan Mobility",
-    "categoria": "baston",
-    "categoria-producto": "bastones",
-    "calificacion": "★★★★☆",
-    "precio": 85.00,
-    "color": "Marrón",
-    "material": "Madera",
-    "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
-    ],
-    "descripcion": "Bastón tradicional de madera maciza con acabado barnizado y empuñadura tallada.",
-    "comentarios": []
-  },
-  {
-    "id": 24,
-    "nombre": "Bastón plegable premium con estuche de lujo",
-    "marca": "GoSense",
-    "categoria": "baston",
-    "categoria-producto": "bastones",
-    "calificacion": "★★★★★",
-    "precio": 125.75,
-    "color": "Blanco/rojo",
-    "material": "Fibra de carbono",
-    "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
-    ],
-    "descripcion": "Bastón plegable de lujo con estuche de cuero genuino y accesorios premium.",
-    "comentarios": []
-  },
-  {
-    "id": 25,
-    "nombre": "Bastón ergonómico con amortiguación en la empuñadura",
-    "marca": "VISIONU",
-    "categoria": "baston",
-    "categoria-producto": "bastones",
-    "calificacion": "★★★★☆",
-    "precio": 110.00,
-    "color": "Azul",
-    "material": "Aluminio",
-    "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
-    ],
-    "descripcion": "Bastón con sistema de amortiguación que reduce el impacto en muñeca y brazo.",
-    "comentarios": []
-  },
-  {
-    "id": 26,
-    "nombre": "Bastón infantil ajustable 60-90 cm con diseños coloridos",
-    "marca": "KidsGuide",
-    "categoria": "baston",
-    "categoria-producto": "bastones",
-    "calificacion": "★★★★★",
-    "precio": 55.90,
-    "color": "Multicolor",
-    "material": "Plástico",
-    "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
-    ],
-    "descripcion": "Bastón especialmente diseñado para niños con patrones coloridos y altura ajustable.",
-    "comentarios": []
-  },
-  {
-    "id": 27,
-    "nombre": "Bastón de aluminio con LED integrado para visibilidad nocturna",
-    "marca": "DPOFIRS",
-    "categoria": "baston",
-    "categoria-producto": "bastones",
-    "calificacion": "★★★★☆",
-    "precio": 145.00,
-    "color": "Blanco",
-    "material": "Aluminio",
-    "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
-    ],
-    "descripcion": "Bastón con sistema LED integrado para mayor visibilidad durante la noche.",
-    "comentarios": []
-  },
-  {
-    "id": 28,
-    "nombre": "Bastón plegable de titanio ultraligero profesional",
-    "marca": "Titanium Mobility",
-    "categoria": "baston",
-    "categoria-producto": "bastones",
-    "calificacion": "★★★★★",
-    "precio": 350.00,
-    "color": "Plateado",
-    "material": "Titanio",
-    "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
-    ],
-    "descripcion": "Bastón de titanio de grado aeroespacial, el más ligero y resistente del mercado.",
-    "comentarios": []
-  },
-  {
-    "id": 29,
-    "nombre": "Bastón con GPS integrado y conectividad smartphone",
-    "marca": "SmartGuide",
-    "categoria": "baston",
-    "categoria-producto": "bastones",
-    "calificacion": "★★★★★",
-    "precio": 599.99,
-    "color": "Negro",
-    "material": "Fibra de carbono",
-    "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
-    ],
-    "descripcion": "Bastón inteligente con GPS, conectividad Bluetooth y aplicación móvil para navegación.",
-    "comentarios": []
-  },
-  {
-    "id": 30,
-    "nombre": "Bastón rígido económico básico 110 cm",
-    "marca": "BasicAid",
-    "categoria": "baston",
-    "categoria-producto": "bastones",
-    "calificacion": "★★★☆☆",
-    "precio": 25.90,
-    "color": "Blanco",
-    "material": "Plástico",
-    "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
-    ],
-    "descripcion": "Bastón básico económico ideal para uso ocasional o de respaldo.",
-    "comentarios": []
-  },
-  {
-    "id": 31,
-    "nombre": "Bastón plegable con punta de rodillo giratorio",
-    "marca": "Mondo Medical",
-    "categoria": "baston",
-    "categoria-producto": "bastones",
-    "calificacion": "★★★★☆",
-    "precio": 95.50,
-    "color": "Blanco/rojo",
-    "material": "Aluminio",
-    "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
-    ],
-    "descripcion": "Bastón con punta de rodillo que permite movimiento fluido sobre diferentes superficies.",
-    "comentarios": []
-  },
-  {
-    "id": 32,
-    "nombre": "Bastón telescópico resistente al agua IPX7",
-    "marca": "WeatherGuard",
-    "categoria": "baston",
-    "categoria-producto": "bastones",
-    "calificacion": "★★★★★",
-    "precio": 138.00,
-    "color": "Verde",
-    "material": "Aluminio",
-    "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
-    ],
-    "descripcion": "Bastón con certificación IPX7 para uso en condiciones climáticas adversas.",
-    "comentarios": []
-  },
-  {
-    "id": 33,
-    "nombre": "Bastón guía con vibración táctil y audio",
-    "marca": "SensoryTech",
-    "categoria": "baston",
-    "categoria-producto": "bastones",
-    "calificacion": "★★★★★",
-    "precio": 445.00,
-    "color": "Negro",
-    "material": "Fibra de carbono",
-    "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
-    ],
-    "descripcion": "Bastón con feedback táctil y auditivo para navegación asistida avanzada.",
-    "comentarios": []
-  },
-  {
-    "id": 34,
-    "nombre": "Bastón de aluminio con empuñadura de gel suave",
-    "marca": "Marsrut",
-    "categoria": "baston",
-    "categoria-producto": "bastones",
-    "calificacion": "★★★★☆",
-    "precio": 75.00,
-    "color": "Amarillo",
-    "material": "Aluminio",
-    "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
-    ],
-    "descripcion": "Bastón con empuñadura de gel que reduce la fatiga y proporciona mayor confort.",
-    "comentarios": []
-  },
-  {
-    "id": 35,
-    "nombre": "Bastón plegable compacto ultra portátil 90 cm",
-    "marca": "Baitaihem",
-    "categoria": "baston",
-    "categoria-producto": "bastones",
-    "calificacion": "★★★☆☆",
-    "precio": 42.90,
-    "color": "Rojo",
-    "material": "Aluminio",
-    "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
-    ],
-    "descripcion": "Bastón ultra compacto que se pliega hasta 20 cm para máxima portabilidad.",
-    "comentarios": []
-  },
-  {
-    "id": 36,
-    "nombre": "Bastón de fibra de vidrio con reflectores de seguridad",
-    "marca": "SafeWalk",
-    "categoria": "baston",
-    "categoria-producto": "bastones",
-    "calificacion": "★★★★☆",
-    "precio": 88.50,
-    "color": "Blanco/rojo/blanco",
-    "material": "Fibra de vidrio",
-    "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
-    ],
-    "descripcion": "Bastón con bandas reflectantes integradas para mayor visibilidad y seguridad.",
-    "comentarios": []
-  },
-  {
-    "id": 37,
-    "nombre": "Bastón ergonómico curvo para mayor comodidad",
-    "marca": "ErgoGuide",
-    "categoria": "baston",
-    "categoria-producto": "bastones",
-    "calificacion": "★★★★★",
-    "precio": 165.00,
-    "color": "Blanco",
-    "material": "Fibra de carbono",
-    "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
-    ],
-    "descripcion": "Bastón con diseño ergonómico curvo que se adapta naturalmente al movimiento del brazo.",
-    "comentarios": []
-  },
-  {
-    "id": 38,
-    "nombre": "Bastón telescópico premium con sistema de bloqueo seguro",
-    "marca": "VISIONU",
-    "categoria": "baston",
-    "categoria-producto": "bastones",
-    "calificacion": "★★★★★",
-    "precio": 155.90,
-    "color": "Azul/blanco",
-    "material": "Aluminio",
-    "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
-    ],
-    "descripcion": "Bastón telescópico con mecanismo de bloqueo de seguridad y ajuste micrométrico.",
-    "comentarios": []
-  },
-  {
-    "id": 39,
-    "nombre": "Bastón de entrenamiento para principiantes",
-    "marca": "LearnGuide",
-    "categoria": "baston",
-    "categoria-producto": "bastones",
-    "calificacion": "★★★★☆",
-    "precio": 35.00,
-    "color": "Naranja",
-    "material": "Plástico",
-    "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
-    ],
-    "descripcion": "Bastón especialmente diseñado para personas que aprenden a usar bastón guía.",
-    "comentarios": []
-  },
-  {
-    "id": 40,
-    "nombre": "Bastón plegable de lujo con certificación europea",
-    "marca": "EuroMobility",
-    "categoria": "baston",
-    "categoria-producto": "bastones",
-    "calificacion": "★★★★★",
-    "precio": 225.00,
-    "color": "Blanco/dorado",
-    "material": "Fibra de carbono",
-    "imagenes": [
-      "../img/productos/producto_b_baston1_a.avif"
-    ],
-    "descripcion": "Bastón premium con certificación CE y acabados de lujo en fibra de carbono.",
-    "comentarios": []
-  },
-  {
-    "id": 16,
-    "nombre": "Juego completo de ajedrez en relieve con piezas magnéticas de madera artesanal y tablero plegable ultra portable con sistema de almacenamiento integrado",
-    "marca": "MasterChess",
-    "categoria": "juego-de-mesa",
-    "categoria-producto": "juegos-mesa",
-    "calificacion": "★★★★☆",
-    "precio": 125.50,
-    "color": "Marrón",
-    "material": "Madera",
-    "imagenes": [
-      "../img/productos/producto_j_ajedrez1_a.avif"
-    ],
-    "descripcion": "Set de ajedrez profesional con piezas magnéticas y textura en relieve para jugadores con discapacidad visual.",
     "comentarios": []
   }
 ]
