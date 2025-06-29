@@ -24,9 +24,9 @@
     "calificacion": "★★★★☆",
     "precio": 1480.00,
     "imagenes": [
-      "/img/productos/producto_b_baston1_a.avif",
-      "/img/productos/producto_b_baston1_b.avif",
-      "/img/productos/producto_b_baston1_c.avif"
+      "/Proyect_VisuAll/img/productos/producto_b_baston1_a.avif",
+      "/Proyect_VisuAll/img/productos/producto_b_baston1_b.avif",
+      "/Proyect_VisuAll/img/productos/producto_b_baston1_c.avif"
     ],
     "descripcion": "El bastón inteligente es una ayuda teconológica de viaje que se adapta al pliegue superior del bastón blanco. Sirve como una mejora al mismo y supera sus limitaciones por la detección de obstáculos por encima de la rodilla evitándolos más fácilmente.",
     "comentarios": [
@@ -58,7 +58,7 @@
     "calificacion": "★★★★☆",
     "precio": 240.00,
     "imagenes": [
-      "/img/productos/producto_j_ajedrez1_a.avif"
+      "/Proyect_VisuAll/img/productos/producto_j_ajedrez1_a.avif"
     ],
     "descripcion": "Este tablero de ajedrez ha sido diseñado especialmente para jugadores ciegos y con baja visión, ofreciendo una experiencia de juego accesible e inclusiva. El casillero de las piezas negras cuenta con relieve para facilitar su identificación al tacto.",
     "comentarios": [],
@@ -75,7 +75,7 @@
     "calificacion": "★★★★☆",
     "precio": 250.00,
     "imagenes": [
-      "/img/productos/producto_j_domino1_a.avif"
+      "/Proyect_VisuAll/img/productos/producto_j_domino1_a.avif"
     ],
     "descripcion": "Juego de mesa, Dominó de plástico en relieve que contiene fichas hasta el chancho 6. viene en una caja de color negra.",
     "comentarios": [],
@@ -92,7 +92,7 @@
     "calificacion": "★★★★☆",
     "precio": 100.00,
     "imagenes": [
-      "/img/productos/producto_j_uno1_a.avif"
+      "/Proyect_VisuAll/img/productos/producto_j_uno1_a.avif"
     ],
     "descripcion": "El clásico juego de cartas UNO , favorito de la familia, ahora es totalmente accesible para personas con discapacidad visual.",
     "comentarios": []
@@ -108,7 +108,7 @@
     "calificacion": "★★★☆☆",
     "precio": 15.00,
     "imagenes": [
-      "/img/productos/producto_l_lupa1_a.avif"
+      "/Proyect_VisuAll/img/productos/producto_l_lupa1_a.avif"
     ],
     "descripcion": "Esta lupa monocular de mano proporciona un aumento de 4X con un objetivo de 12 mm de diámetro, lo que ofrece una imagen clara y nítida para facilitar la lectura y visualización de objetos pequeños.",
     "comentarios": []
@@ -220,7 +220,7 @@
     "calificacion": "★★★★☆",
     "precio": 75.00,
     "imagenes": [
-      "../img/productos/producto_l_lupa1_a.avif"
+      "./img/productos/producto_l_lupa1_a.avif"
     ],
     "descripcion": "Lentes de aumento con magnificación 2.5X para lectura y actividades de precisión.",
     "comentarios": []
