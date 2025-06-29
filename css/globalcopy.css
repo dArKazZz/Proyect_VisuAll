@@ -980,3 +980,52 @@ main {
         gap: 10px;
     }
 }
+
+/* Efectos hover para botón carrito */
+#boton-carrito {
+    transition: all 0.3s ease;
+    border-radius: 6px;
+    padding: 6px 10px;
+}
+
+#boton-carrito:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    transform: translateY(-1px);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    padding: 8px 12px;
+}
+
+@media (min-width: 770px) {
+    #boton-carrito {
+        padding: 8px 12px;
+        border-radius: 8px;
+    }
+    
+    #boton-carrito:hover {
+        background-color: rgba(255, 255, 255, 0.18);
+        transform: scale(1.03) translateY(-1px);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+        border-radius: 10px;
+        padding: 10px 14px;
+    }
+    
+    #boton-carrito:hover .icono {
+        transform: scale(1.05);
+    }
+}
+
+@media (max-width: 769px) {
+    #boton-carrito {
+        padding: 6px 8px;
+        border-radius: 6px;
+    }
+    
+    #boton-carrito:hover {
+        background-color: rgba(255, 255, 255, 0.12);
+        transform: translateY(-1px);
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        border-radius: 8px;
+        padding: 8px 10px;
+    }
+}
