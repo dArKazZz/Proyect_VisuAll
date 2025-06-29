@@ -13,7 +13,9 @@
 
     <header id="encabezado-sitio">
         <div class="encabezado-principal">
-            <img src="../img/ico-menu-hamburguesa.png" alt="Menú" class="menu-hamburguesa">
+            <button id="abrir" class="abrir-menu">
+                <img src="../img/ico-menu-hamburguesa.png" alt="Menú" class="menu-hamburguesa">
+            </button>
             <div class="contenedor-logo">
                 <img src="../img/logo.png" alt="Logo VisuAll" id="logo-imagen">
             </div>
@@ -46,8 +48,11 @@
                 </div>
             </div>
         </div>
-        <nav class="navegacion-principal">
-            <ul class="lista-navegacion">
+        <nav class="navegacion-principal nav" id="nav">
+            <button class="cerrar-menu" id="cerrar">
+                <img src="../img/ico-menu-hamburguesa-cerrar.png" alt="">
+            </button>
+            <ul class="lista-navegacion nav-list">
                 <li class="elemento-navegacion">
                     <a href="#" id="todas-categorias" class="enlace-navegacion">Todas las categorías</a>
                 </li>
@@ -283,6 +288,7 @@
         </div>
     </footer>
     <script src="../js/navegacion_comun.js"></script>
+    <script src="../js/menu_hamburguesa.js"></script>
 
 </body>
 

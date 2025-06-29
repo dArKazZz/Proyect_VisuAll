@@ -110,21 +110,12 @@ main {
     }
 
     .lista-navegacion {
-        position: absolute;
-        top: 0;
-        left: 0;
         width: 100%;
         max-width: 320px;
         height: 100vh;
-        background-color: #f5f5f5;
         display: flex;
         flex-direction: column;
         overflow-y: auto;
-        box-shadow: var(--shadow-navigation);
-    }
-
-    .navegacion-principal {
-        display: none;
     }
 
     .elemento-navegacion {
@@ -133,7 +124,7 @@ main {
         align-items: center;
         padding: 15px 20px;
         min-height: 50px;
-        background-color: #ffffff;
+        background-color: transparent;
         border-bottom: 1px solid #e0e0e0;
         cursor: pointer;
     }
@@ -144,7 +135,7 @@ main {
         padding: 12px 20px;
         font-size: 16px;
         font-weight: 500;
-        color: #333333;
+        color: #fff;
         text-decoration: none;
     }
 
@@ -180,6 +171,43 @@ main {
     #barra-busqueda-grande,
     #boton-idioma {
         display: none;
+    }
+
+    /*Menú hamburguesa*/
+    .navegacion-principal {
+        opacity: 0;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 80%;
+        max-width: 320px;
+        height: 100%;
+        background-color: #5D918F;
+        z-index: 50000;
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+    }
+
+    .navegacion-principal.visible {
+        transform: translateX(0);
+        opacity: 1;
+        box-shadow: 0 0 0 100vmax rgba(0, 0, 0, .5);
+    }
+
+    .navegacion-principal.cerrando {
+        transform: translateX(-100%);
+        opacity: 0;
+        transition: transform 0.3s ease, opacity 1s ease;
+    }
+
+    .cerrar-menu {
+        background: transparent;
+        border: none;
+        font-size: 2rem;
+        cursor: pointer;
+        z-index: 1000;
+        display: block;
+        padding: 10px 20px;
     }
 
     /* FIRST-MOBILE FOOTER */
@@ -411,7 +439,9 @@ main {
     }
 
     .menu-hamburguesa,
-    #boton-buscar {
+    #boton-buscar,
+    .abrir-menu,
+    .cerrar-menu {
         display: none;
     }
 
