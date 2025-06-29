@@ -322,12 +322,12 @@ hr {
 
 
 .realizar_pedido {
-    background-color: orange;
+    background-color: #F5A623;
     border: none;
     padding: 10px;
     width: 100%;
-    font-size: 16px;
-    color: white;
+    font-size: 20px;
+    color: black;
     cursor: pointer;
     border-radius: 5px;
     margin-top: 20px;
