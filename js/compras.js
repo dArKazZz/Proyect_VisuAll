@@ -1,31 +1,47 @@
-document.getElementById("recoger_tienda").addEventListener("change", function () {
-    let envioOpciones = document.querySelector(".envio_opciones");
-    if (this.checked) {
-        envioOpciones.style.display = "none";  // Oculta las opciones de entrega cuando se selecciona "Recoger en tienda"
-    } else {
-        envioOpciones.style.display = "block"; // Muestra las opciones de entrega cuando se selecciona "Envíamelo"
-    }
-});
-//=================================================
-document.querySelectorAll('input[name="metodo_pago"]').forEach(function (radio) {
-    radio.addEventListener("change", function () {
-        let tarjetaCampos = document.querySelector(".tarjeta");
-        let yapeCampos = document.querySelector(".yape");
-        let plinCampos = document.querySelector(".plin");
+/*
+    INICIO - OCULTAR DATOS DE DELIVERY
+*/
+const recogerBtn = document.querySelector('.recoger_btn');
+const envioBtn = document.querySelector('.envio_btn');
+const envioOpciones = document.querySelector('.envio_opciones');
 
-        // Ocultar todos los campos
-        tarjetaCampos.style.display = "none";
-        yapeCampos.style.display = "none";
-        plinCampos.style.display = "none";
+function ocultarEnvioOpciones() {
+    envioOpciones.style.display = 'none'; //hace que el elemento desaparezca 
+}
 
-        // Mostrar el campo correspondiente según la opción seleccionada
-        if (document.getElementById("tarjeta").checked) {
-            tarjetaCampos.style.display = "block";
-        } else if (document.getElementById("yape").checked) {
-            yapeCampos.style.display = "block";
-        } else if (document.getElementById("plin").checked) {
-            plinCampos.style.display = "block";
-        }
+function mostrarEnvioOpciones() {
+    envioOpciones.style.display = 'flex'; //lo hace visible
+}
+
+//Añadir "escuchadores de eventos" a los botones
+recogerBtn.addEventListener('click', ocultarEnvioOpciones);
+envioBtn.addEventListener('click', mostrarEnvioOpciones);
+
+// Diseño al momento de seleccionar
+const botones = document.querySelectorAll('.tipos_de_envio button');
+
+botones.forEach((btn) => {
+    btn.addEventListener('click', () => {
+        // Quitar la clase activa de todos los botones
+        botones.forEach((b) => b.classList.remove('activo'));
+
+        // Agregar la clase activa solo al que se hizo clic
+        btn.classList.add('activo');
     });
 });
+
+
+
+
+/*
+    FIN OCULTAR DATOS DE DELIVERY
+*/
+
+/*
+    INICIO OCULTAR DATOS DE PAGO
+*/
+
+/*
+    FIN  OCULTAR DATOS DE PAGO
+*/
 

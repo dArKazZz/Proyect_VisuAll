@@ -74,108 +74,156 @@
 
 
     <!-- Barra de navegación hacia atrás -->
-
     <main>
         <div class="barra-retroceso">
             <button class="boton-retroceso">
                 <span class="icono-retroceso">←</span>
                 Atrás
+
             </button>
         </div>
-        <h1 class="datos_de_pago">Datos de Pago</h1>
+
+        <h1 class="datos_de_pagoT">Datos de Pago</h1>
         <div class="contenedor">
             <div class="datos_de_pago">
+                <!-- DETALLE DE CLIENTE -->
                 <details class="detalle_cliente">
-                    <summary>Detalles del cliente</summary>
-                    <label for="correo_cliente">Correo electrónico:</label>
-                    <input type="email" id="correo_cliente" value="direccion@dominio.com">
-
-                    <label for="telefono_cliente">Número de teléfono:</label>
-                    <input type="tel" id="telefono_cliente" value="+51 95484523">
-
-                    <label>
-                        <input type="checkbox" id="ofertas_cliente">
-                        Permito que me envíen ofertas y promociones
-                    </label>
-                </details>
-
-                <details class="detalle_envio">
-                    <summary>Detalles de envío</summary>
-                    <div class="envio">
-                        <label for="opciones_envio">Envió</label>
-                        <div class="envio_opciones">
-                            <label for="envio_estandar">Estándar (3-5 días)</label>
-                            <input type="radio" name="envio" id="envio_estandar">
-                            <label for="envio_expres">Expres (2-3 días)</label>
-                            <input type="radio" name="envio" id="envio_expres" checked>
-                        </div>
-                    </div>
-                    <div class="recoger_tienda">
-                        <label for="recoger_tienda">Recoger en tienda</label>
-                        <input type="checkbox" id="recoger_tienda"> Gratis
-                    </div>
-
-
-                    <h3 class="datos_entrega">Datos Entrega</h3>
-                    <div class="datos_entrega">
-                        <label for="nombre_envio">Nombres:</label>
-                        <input type="text" id="nombre_envio" placeholder="Nombre de contacto">
-
-                        <label for="apellido_envio">Apellidos:</label>
-                        <input type="text" id="apellido_envio" placeholder="Apellidos de contacto">
-
-                        <label for="direccion_envio">Dirección:</label>
-                        <input type="text" id="direccion_envio" placeholder="Calle, avenida, etc.">
-
-                        <label for="departamento_envio">Departamento:</label>
-                        <input type="text" id="departamento_envio" placeholder="Lambayeque">
-
-                        <label for="provincia_envio">Provincia:</label>
-                        <input type="text" id="provincia_envio" placeholder="Chiclayo">
-
-                        <label for="codigo_postal">Código Postal:</label>
-                        <input type="text" id="codigo_postal" placeholder="14013">
-                    </div>
-                </details>
-
-
-                <details class="metodos_pago">
-                    <summary>Métodos de pago</summary>
-
-                    <div class="opciones_pago">
-                        <label for="tarjeta">Tarjeta</label>
-                        <input type="radio" name="metodo_pago" id="tarjeta" checked>
-
-                        <label for="yape">Yape</label>
-                        <input type="radio" name="metodo_pago" id="yape">
-
-                        <label for="plin">Plin</label>
-                        <input type="radio" name="metodo_pago" id="plin">
-                    </div>
-
-                    <div class="tarjeta">
-                        <label for="tarjeta_numero">Número de tarjeta:</label>
-                        <input type="text" id="tarjeta_numero" placeholder="1234 5678 9012 3456">
-
-                        <label for="fecha_expiracion">Fecha de expiración:</label>
-                        <input type="month" id="fecha_expiracion">
-
-                        <label for="cvv">CVV:</label>
-                        <input type="text" id="cvv" placeholder="123">
-
+                    <summary class="subtitulo_detalles_pago">Detalles del cliente</summary>
+                    <div class="contenido_detalles_especificos_pago">
+                        <label for="correo_cliente">Correo electrónico:</label>
+                        <input type="email" id="correo_cliente" value="zamorayj20@gmail.com">
+                        <br>
+                        <br>
+                        <label for="telefono_cliente">Número de teléfono:</label>
+                        <input type="tel" id="telefono_cliente" value="+51 95484523">
+                        <br>
+                        <br>
                         <label>
-                            <input type="checkbox" id="facturacion">
-                            Usar dirección de entrega como dirección de facturación
+                            <input type="checkbox" id="ofertas_cliente" class="check_cajita">
+                            Permito que me envíen ofertas y promociones
                         </label>
                     </div>
+                </details>
+                <hr>
+                <!-- DETALLE DE ENVÍO -->
+                <details class="detalle_envio">
+                    <summary class="subtitulo_detalles_pago">Detalles de envío</summary>
+                    <div class="contenido_detalles_especificos_pago">
 
-                    <div class="yape">
-                        <!-- Aquí puedes agregar el contenido de Yape -->
+                        <div class="tipos_de_envio">
+                            <div class="envio">
+                                <button class="envio_btn">
+                                    <p class="btn_texto1">Envíamelo</p>
+                                    <p class="btn_texto2">Costo adicional</p>
+                                </button>
+
+                            </div>
+                            <div class="recoger_tienda">
+                                <button class="recoger_btn">
+                                    <p class="btn_texto1">Recoger en tienda</p>
+                                    <p class="btn_texto2">Gratis</p>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="envio_opciones">
+                            <h3 class="datos_entrega">Opciones de Delivery</h3>
+                            <div>
+                                <div>
+                                    <input type="radio" name="envio" id="envio_estandar" class="check_evio" checked>
+                                    <label>Estándar</label>
+                                </div>
+                                <label class="texto_der">3-5 días laborables</label>
+                            </div>
+                            <div>
+                                <div>
+                                    <input type="radio" name="envio" id="envio_expres" class="check_evio" checked>
+                                    <label>Expres</label>
+                                </div>
+                                <label class="texto_der">2-3 días laborables</label>
+                            </div>
+                        </div>
+
+                        <h3 class="datos_entrega2">Datos Entrega</h3>
+                        <div class="datos_entrega">
+                            <div class="juntar">
+                                <div>
+                                    <label>Nombres*</label>
+                                    <input type="text" placeholder="Nombre de contacto">
+                                </div>
+                                <div>
+                                    <label>Apellidos*</label>
+                                    <input type="text" placeholder="Apellidos de contacto">
+                                </div>
+                            </div>
+                            <br>
+                            <label for="direccion_envio">Dirección*</label>
+                            <input type="text" id="direccion_envio" placeholder="Calle, avenida, etc.">
+                            <br>
+                            <br>
+                            <label for="departamento_envio">Departamento*</label>
+                            <input type="text" id="departamento_envio" placeholder="Lambayeque">
+                            <br>
+                            <br>
+                            <div class="juntar">
+                                <div>
+                                    <label for="provincia_envio">Provincia*</label>
+                                    <input type="text" id="provincia_envio" placeholder="Chiclayo">
+                                </div>
+                                <div>
+                                    <label for="codigo_postal">Código Postal*</label>
+                                    <input type="text" id="codigo_postal" placeholder="14013">
+                                </div>
+                            </div>
+                        </div>
                     </div>
 
-                    <div class="plin">
-                        <!-- Aquí puedes agregar el contenido de Plin -->
+                </details>
+                <hr>
+                <details class="metodos_pago">
+                    <summary class="subtitulo_detalles_pago">Métodos de pago</summary>
+                    <div class="contenido_detalles_especificos_pago">
+
+                        <div class="tipos_de_pago_z">
+                            <div class="envio">
+                                <button class="envio_btn">
+                                    <p class="btn_texto1">Envíamelo</p>
+                                    <p class="btn_texto2">Costo adicional</p>
+                                </button>
+
+                            </div>
+                            <div class="recoger_tienda">
+                                <button class="recoger_btn">
+                                    <p class="btn_texto1">Recoger en tienda</p>
+                                    <p class="btn_texto2">Gratis</p>
+                                </button>
+                            </div>
+                            <div class="recoger_tienda">
+                                <button class="recoger_btn">
+                                    <p class="btn_texto1">Recoger en tienda</p>
+                                    <p class="btn_texto2">Gratis</p>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="datos_tarjeta">
+                            <label for="">Tarjeta</label>
+                            <input type="text">
+
+                            <label for="fecha_expiracion">Fecha de expiración:</label>
+                            <input type="text" id="fecha_expiracion" placeholder="MM/AA">
+
+                            <label for="cvv">CVV:</label>
+                            <input type="text" id="cvv" placeholder="123">
+
+                            <label>
+                                <input type="checkbox" id="facturacion" class="check_cajita">
+                                Usar dirección de entrega como dirección de facturación
+                            </label>
+                        </div>
+
+
                     </div>
+
                 </details>
 
             </div>
