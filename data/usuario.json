@@ -1,0 +1,9 @@
+[
+    {
+        "idUsuario": 1,
+        "nombre": "Luis",
+        "correo": "aaaa@a.com",
+        "correoRespaldo": "",
+        "contraseña": "1234"
+    }
+]

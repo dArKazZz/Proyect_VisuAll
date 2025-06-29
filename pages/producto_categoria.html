@@ -73,82 +73,233 @@
     </header>
 
     <main>
-        <div class="contenedor-productos">
-            <div class="tarjeta-producto" data-id="1">
-                <div class="imagen-producto">
-                    <img src="" alt="producto-seq">
-                </div>
-                <div class="marca-producto">[marca]</div>
-                <div class="nombre-producto">[nombre]</div>
-                <div class="precio-producto">[precio]</div>
-                <div class="calificacion-producto">[calificacion]</div>
-                <button class="boton-agregar-carrito boton-m">Agregar al carrito</button>
+        <div class="contenedor-superior">
+            <div class="titulo-categoria">
+                <h1>BASTONES PARA PERSONAS CON DISCAPACIDAD VISUAL</h1>
             </div>
-
-            <div class="tarjeta-producto" data-id="2">
-                <div class="imagen-producto">
-                    <img src="" alt="producto-seq">
-                </div>
-                <div class="marca-producto">[marca]</div>
-                <div class="nombre-producto">[nombre]</div>
-                <div class="precio-producto">[precio]</div>
-                <div class="calificacion-producto">[calificacion]</div>
-                <button class="boton-agregar-carrito boton-m">Agregar al carrito</button>
+            <div class="banner-categoria">
+                <img src="../img/banner-baston.jpeg" alt="Banner categoría bastones">
             </div>
+        </div>
+        <div class="contenedor-central">
+            <div class="contenedor-izquierda">
+                <div class="contenedor-filtros-productos-desktop">
+                    <div class="panel-filtros">
+                        <div class="encabezado-filtros">
+                            <h2 class="titulo-filtros">Filtros</h2>
+                            <p class="contador-resultados"><span id="total-productos">300</span> resultados</p>
+                        </div>
 
-            <div class="tarjeta-producto" data-id="3">
-                <div class="imagen-producto">
-                    <img src="" alt="producto-seq">
+                        <div class="seccion-filtro">
+                            <div class="encabezado-seccion-filtro">
+                                <span class="titulo-seccion-filtro">Precio</span>
+                                <div class="icono-colapsar"></div>
+                            </div>
+                            <div class="opciones-filtro">
+                                <div class="opcion-filtro">
+                                    <input type="checkbox" class="checkbox-filtro">
+                                    <span class="etiqueta-filtro">Hasta s/ 20</span>
+                                </div>
+                                <div class="opcion-filtro">
+                                    <input type="checkbox" class="checkbox-filtro">
+                                    <span class="etiqueta-filtro">s/ 20 - s/ 40</span>
+                                </div>
+                                <div class="opcion-filtro">
+                                    <input type="checkbox" class="checkbox-filtro">
+                                    <span class="etiqueta-filtro">s/ 40 - s/ 80</span>
+                                </div>
+                                <div class="opcion-filtro">
+                                    <input type="checkbox" class="checkbox-filtro">
+                                    <span class="etiqueta-filtro">s/ 80 - s/ 100</span>
+                                </div>
+                                <div class="opcion-filtro">
+                                    <input type="checkbox" class="checkbox-filtro">
+                                    <span class="etiqueta-filtro">s/ 100 - s/ 120</span>
+                                </div>
+                                <div class="opcion-filtro">
+                                    <input type="checkbox" class="checkbox-filtro">
+                                    <span class="etiqueta-filtro">s/ 120 - s/ 140</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="seccion-filtro">
+                            <div class="encabezado-seccion-filtro">
+                                <span class="titulo-seccion-filtro">Marca</span>
+                                <div class="icono-colapsar"></div>
+                            </div>
+                            <div class="opciones-filtro">
+                                <div class="opcion-filtro">
+                                    <input type="checkbox" class="checkbox-filtro">
+                                    <span class="etiqueta-filtro">GoSense</span>
+                                </div>
+                                <div class="opcion-filtro">
+                                    <input type="checkbox" class="checkbox-filtro">
+                                    <span class="etiqueta-filtro">VISIONU</span>
+                                </div>
+                                <div class="opcion-filtro">
+                                    <input type="checkbox" class="checkbox-filtro">
+                                    <span class="etiqueta-filtro">DPOFIRS</span>
+                                </div>
+                                <div class="opcion-filtro">
+                                    <input type="checkbox" class="checkbox-filtro">
+                                    <span class="etiqueta-filtro">Mondo Medical</span>
+                                </div>
+                                <div class="opcion-filtro">
+                                    <input type="checkbox" class="checkbox-filtro">
+                                    <span class="etiqueta-filtro">Marsrut</span>
+                                </div>
+                                <div class="opcion-filtro">
+                                    <input type="checkbox" class="checkbox-filtro">
+                                    <span class="etiqueta-filtro">Baitaihem</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="seccion-filtro">
+                            <div class="encabezado-seccion-filtro">
+                                <span class="titulo-seccion-filtro">Color</span>
+                                <div class="icono-colapsar"></div>
+                            </div>
+                            <div class="opciones-filtro">
+                                <div class="opcion-filtro">
+                                    <input type="checkbox" class="checkbox-filtro">
+                                    <span class="etiqueta-filtro">Blanco</span>
+                                </div>
+                                <div class="opcion-filtro">
+                                    <input type="checkbox" class="checkbox-filtro">
+                                    <span class="etiqueta-filtro">Blanco/rojo</span>
+                                </div>
+                                <div class="opcion-filtro">
+                                    <input type="checkbox" class="checkbox-filtro">
+                                    <span class="etiqueta-filtro">Blanco/rojo/blanco</span>
+                                </div>
+                                <div class="opcion-filtro">
+                                    <input type="checkbox" class="checkbox-filtro">
+                                    <span class="etiqueta-filtro">Verde</span>
+                                </div>
+                                <div class="opcion-filtro">
+                                    <input type="checkbox" class="checkbox-filtro">
+                                    <span class="etiqueta-filtro">Amarillo</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="seccion-filtro">
+                            <div class="encabezado-seccion-filtro">
+                                <span class="titulo-seccion-filtro">Material</span>
+                                <div class="icono-colapsar"></div>
+                            </div>
+                            <div class="opciones-filtro">
+                                <div class="opcion-filtro">
+                                    <input type="checkbox" class="checkbox-filtro">
+                                    <span class="etiqueta-filtro">Aluminio</span>
+                                </div>
+                                <div class="opcion-filtro">
+                                    <input type="checkbox" class="checkbox-filtro">
+                                    <span class="etiqueta-filtro">Fibra de vidrio</span>
+                                </div>
+                                <div class="opcion-filtro">
+                                    <input type="checkbox" class="checkbox-filtro">
+                                    <span class="etiqueta-filtro">Fibra de carbono</span>
+                                </div>
+                                <div class="opcion-filtro">
+                                    <input type="checkbox" class="checkbox-filtro">
+                                    <span class="etiqueta-filtro">Plástico</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <div class="marca-producto">[marca]</div>
-                <div class="nombre-producto">[nombre]</div>
-                <div class="precio-producto">[precio]</div>
-                <div class="calificacion-producto">[calificacion]</div>
-                <button class="boton-agregar-carrito boton-m">Agregar al carrito</button>
+
+                <div class="contenedor-filtros-mobile">
+                    <select class="filtro-mobile" id="precio-filtro">
+                        <option value="">Precio</option>
+                        <option value="hasta-20">Hasta S/.20</option>
+                        <option value="20-40">S/.20 - S/.40</option>
+                        <option value="40-60">S/.40 - S/.60</option>
+                        <option value="60-80">S/.60 - S/.80</option>
+                        <option value="80-100">S/.80 - S/.100</option>
+                        <option value="100-120">S/.100 - S/.120</option>
+                    </select>
+                    <select class="filtro-mobile" id="marca-filtro">
+                        <option value="">Marca</option>
+                        <option value="GoSense">GoSense</option>
+                        <option value="visionu">VISIONU</option>
+                        <option value="dpofirs">DPOFIRS</option>
+                        <option value="mondo-medical">Mondo Medical</option>
+                        <option value="marsrut">MarsRut</option>
+                        <option value="baitaihem">Baitaihem</option>
+                    </select>
+                    <select class="filtro-mobile" id="color-filtro">
+                        <option value="">Color</option>
+                        <option value="Blanco">Blanco</option>
+                        <option value="Blanco/rojo">Blanco/rojo</option>
+                        <option value="Blanco/rojo/blanco">Blanco/rojo/blanco</option>
+                        <option value="Verde">Verde</option>
+                        <option value="Amarillo">Amarillo</option>
+                    </select>
+                    <select class="filtro-mobile" id="material-filtro">
+                        <option value="">Material</option>
+                        <option value="Aluminio">Aluminio</option>
+                        <option value="Fibra de vidrio">Fibra de vidrio</option>
+                        <option value="Fibra de carbono">Fibra de carbono</option>
+                        <option value="Plástico">Plástico</option>
+                    </select>
+                </div>
             </div>
-
-            <div class="tarjeta-producto" data-id="4">
-                <div class="imagen-producto">
-                    <img src="" alt="producto-seq">
+            <div class="contenedor-derecha">
+                <div class="barra-navegacion-productos" id="barra-navegacion-superior">
+                    <div class="ordenar-dropdown">
+                        <select class="select-ordenar" id="ordenar-productos">
+                            <option value="recomendados">Ordenar por: Recomendados</option>
+                            <option value="precio-menor">Precio: Menor a mayor</option>
+                            <option value="precio-mayor">Precio: Mayor a menor</option>
+                            <option value="mas-vendidos">Más vendidos</option>
+                            <option value="mejor-calificados">Mejor calificados</option>
+                            <option value="nuevos">Más nuevos</option>
+                        </select>
+                    </div>
+                    <div class="controles-navegacion">
+                        <button class="boton-navegacion" id="anterior" disabled>
+                            <span>&lt;</span>
+                        </button>
+                        <div class="numeros-pagina">
+                            <button class="numero-pagina activo">1</button>
+                            <button class="numero-pagina">2</button>
+                            <button class="numero-pagina">3</button>
+                            <span class="puntos-suspension">...</span>
+                            <button class="numero-pagina">10</button>
+                        </div>
+                        <button class="boton-navegacion" id="siguiente">
+                            <span>&gt;</span>
+                        </button>
+                    </div>
                 </div>
-                <div class="marca-producto">[marca]</div>
-                <div class="nombre-producto">[nombre]</div>
-                <div class="precio-producto">[precio]</div>
-                <div class="calificacion-producto">[calificacion]</div>
-                <button class="boton-agregar-carrito boton-m">Agregar al carrito</button>
-            </div>
 
-            <div class="tarjeta-producto" data-id="5">
-                <div class="imagen-producto">
-                    <img src="" alt="producto-seq">
+                <div class="contenedor-productos">
                 </div>
-                <div class="marca-producto">[marca]</div>
-                <div class="nombre-producto">[nombre]</div>
-                <div class="precio-producto">[precio]</div>
-                <div class="calificacion-producto">[calificacion]</div>
-                <button class="boton-agregar-carrito boton-m">Agregar al carrito</button>
-            </div>
 
-            <div class="tarjeta-producto" data-id="6">
-                <div class="imagen-producto">
-                    <img src="" alt="producto-seq">
+                <div class="barra-navegacion-productos barra-navegacion-inferior" id="barra-navegacion-inferior">
+                    <div class="info-resultados">
+                        <span class="total-resultados">1-9 de 300 resultados</span>
+                    </div>
+                    <div class="controles-navegacion">
+                        <button class="boton-navegacion" id="anterior-inferior" disabled>
+                            <span>&lt;</span>
+                        </button>
+                        <div class="numeros-pagina">
+                            <button class="numero-pagina activo">1</button>
+                            <button class="numero-pagina">2</button>
+                            <button class="numero-pagina">3</button>
+                            <span class="puntos-suspension">...</span>
+                            <button class="numero-pagina">10</button>
+                        </div>
+                        <button class="boton-navegacion" id="siguiente-inferior">
+                            <span>&gt;</span>
+                        </button>
+                    </div>
                 </div>
-                <div class="marca-producto">[marca]</div>
-                <div class="nombre-producto">[nombre]</div>
-                <div class="precio-producto">[precio]</div>
-                <div class="calificacion-producto">[calificacion]</div>
-                <button class="boton-agregar-carrito boton-m">Agregar al carrito</button>
-            </div>
-
-            <div class="tarjeta-producto" data-id="7">
-                <div class="imagen-producto">
-                    <img src="" alt="producto-seq">
-                </div>
-                <div class="marca-producto">[marca]</div>
-                <div class="nombre-producto">[nombre]</div>
-                <div class="precio-producto">[precio]</div>
-                <div class="calificacion-producto">[calificacion]</div>
-                <button class="boton-agregar-carrito boton-m">Agregar al carrito</button>
             </div>
         </div>
     </main>
@@ -173,7 +324,6 @@
             </div>
         </div>
         <div class="pie-pagina-contenido">
-
             <div class="barra-navegacion-footer">
                 <div class="enlaces-pagina-footer">
                     <div class="enlace-pagina-footer">
@@ -214,7 +364,6 @@
                         <a href="#" class="enlace-politicas-footer">Políticas de privacidad</a>
                     </div>
                 </div>
-                <!-- Redes sociales -->
                 <div class="seccion-redes-footer">
                     <div class="contenedor-redes">
                         <div class="red-social-footer">
@@ -237,7 +386,6 @@
                         </div>
                     </div>
                 </div>
-                <!-- Información de contacto -->
                 <div class="seccion-certificaciones-footer-desktop">
                     <div class="titulo-certificaciones-footer">
                         <div class="texto-certificaciones">Certificaciones y normativas</div>
@@ -258,7 +406,6 @@
                         <a href="#" class="enlace-politicas-footer">Políticas de privacidad</a>
                     </div>
                 </div>
-                <!-- Suscripción -->
                 <div class="seccion-suscripcion-footer">
                     <div class="marco-suscripcion">
                         <div class="contenedor-titulo-suscripcion">
@@ -279,14 +426,26 @@
             </div>
         </div>
 
-        <!-- Derechos reservados -->
         <div class="contenedor-derechos-footer">
             <p class="texto-derechos-footer">® Todos los derechos reservados</p>
             <p class="texto-empresa-footer">VisuAll S.A.C. - USAT, Chiclayo, Perú</p>
         </div>
     </footer>
-    <script src="../../js/carga_detalle_productos.js"></script>
-    <script src="../../js/funciones.js"></script>
+
+    <!-- -------------------- SCRIPTS -------------------- -->
+
+    <script src="../js/jquery-3.7.1.min.js"></script>
+    <script src="../js/gsap.min.js"></script>
+
+    <script src="../js/generador_productos.js"></script>
+    <script src="../js/contador_productos.js"></script>
+    <script src="../js/filtros_dinamicos.js"></script>
+    <script src="../js/paginacion_productos.js"></script>
+    <script src="../js/carrito_productos.js"></script>
+
+    <!-- <script src="../js/carga_detalle_productos.js"></script> -->
+    <!-- <script src="../js/producto_categoria.js"></script> -->
+
 </body>
 
 </html>

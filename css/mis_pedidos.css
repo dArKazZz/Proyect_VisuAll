@@ -2,474 +2,1734 @@
    PÁGINA MIS PEDIDOS
    ================================= */
 
-/* Contenedor principal */
-.contenedor-pedidos {
-    width: 1440px;
-    padding: 10px 48px 30px 48px;
-    background: white;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 15px;
+/* MOBILE - Responsive Design */
+@media (max-width: 768px) {
+    .contenedor-pedidos {
+        width: 100%;
+        padding: 22px 12px 12px 12px;
+        background: white;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        box-sizing: border-box;
+    }
+
+    /* Barra de navegación atrás - Mobile */
+    .barra-retroceso {
+        align-self: stretch;
+        height: 43px;
+        padding: 8px 0;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .boton-retroceso {
+        background: none;
+        border: none;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: black;
+        font-size: 14px;
+        font-weight: 300;
+    }
+
+    .icono-retroceso {
+        color: black;
+        font-size: 28px;
+        font-weight: 700;
+    }
+
+    /* Contenedor principal con sidebar y contenido - Mobile */
+    .contenedor-perfil-contenido {
+        align-self: stretch;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    /* Sidebar de perfil - Mobile */
+    .sidebar-perfil {
+        width: 100%;
+        padding: 16px;
+        background: #E0F0EF;
+        border-radius: 8px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 16px;
+        box-sizing: border-box;
+    }
+
+    .info-usuario {
+        align-self: stretch;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .foto-perfil {
+        width: 80px;
+        height: 80px;
+        border-radius: 50px;
+    }
+
+    .nombre-usuario {
+        align-self: stretch;
+        text-align: center;
+        color: black;
+        font-size: 18px;
+        font-weight: 700;
+        margin: 0;
+    }
+
+    /* Menú de perfil - Mobile */
+    .menu-perfil {
+        align-self: stretch;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .item-menu {
+        height: 32px;
+        padding: 0 12px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-decoration: none;
+        color: black;
+        font-size: 14px;
+        font-weight: 400;
+        border: 1px solid rgba(0, 0, 0, 0.1);
+        border-radius: 4px;
+        background: white;
+        box-sizing: border-box;
+        min-width: 80px;
+    }
+
+    .item-menu.activo {
+        font-weight: 700;
+        background: white;
+        border-color: #333;
+    }
+
+    /* Contenido principal de pedidos - Mobile */
+    .contenido-pedidos {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 12px;
+        align-self: stretch;
+    }
+
+    /* Sección de filtros - Mobile */
+    .seccion-filtros {
+        align-self: stretch;
+        padding: 16px;
+        box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+        border-radius: 8px;
+        border: 0.5px solid #AAAAAA;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 12px;
+        box-sizing: border-box;
+    }
+
+    /* Pestañas de estado - Mobile */
+    .pestanas-estado {
+        align-self: stretch;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .pestana {
+        height: 32px;
+        padding: 0 12px;
+        background: white;
+        border: 1px solid rgba(0, 0, 0, 0.1);
+        border-radius: 4px;
+        color: black;
+        font-size: 12px;
+        font-weight: 400;
+        text-align: center;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-width: 60px;
+        box-sizing: border-box;
+    }
+
+    .pestana.activa {
+        font-weight: 700;
+        border-color: #333;
+    }
+
+    /* Controles de búsqueda - Mobile */
+    .controles-busqueda {
+        align-self: stretch;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .campo-busqueda-pedidos {
+        align-self: stretch;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .busqueda-compuesta {
+        align-self: stretch;
+        height: 40px;
+        border-radius: 4px;
+        border: 0.5px solid #AAAAAA;
+        display: flex;
+        overflow: hidden;
+    }
+
+    .selector-tipo {
+        width: 80px;
+        height: 100%;
+        padding: 0 8px;
+        background: #EFEFEF;
+        border: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 12px;
+        font-weight: 400;
+        color: black;
+    }
+
+    .icono-flecha {
+        width: 12px;
+        height: 12px;
+    }
+
+    .input-busqueda {
+        flex: 1;
+        height: 100%;
+        padding: 0 8px;
+        border: none;
+        text-align: left;
+        color: black;
+        font-size: 14px;
+        font-weight: 400;
+        background: white;
+        outline: none;
+        box-sizing: border-box;
+        justify-content: start;
+    }
+
+    .input-busqueda::placeholder {
+        color: #C1BEBE;
+        text-align: left;
+    }
+
+    .boton-buscar-pedidos {
+        width: 40px;
+        height: 100%;
+        padding: 0;
+        background: #F5A623;
+        border: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+    }
+
+    .boton-buscar-pedidos img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .campo-tiempo {
+        align-self: stretch;
+        display: flex;
+        justify-content: center;
+    }
+
+    .selector-tiempo {
+        width: 100%;
+        height: 40px;
+        padding: 0 12px;
+        background: #EFEFEF;
+        border-radius: 4px;
+        border: 0.5px solid #AAAAAA;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 14px;
+        font-weight: 400;
+        color: black;
+        box-sizing: border-box;
+    }
+
+    /* Lista de pedidos - Mobile */
+    .lista-pedidos {
+        align-self: stretch;
+        background: white;
+        box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+        border-radius: 8px;
+        border: 0.5px solid #AAAAAA;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+    }
+
+    /* Encabezado de tabla - Mobile (oculto) */
+    .encabezado-tabla {
+        display: none;
+    }
+
+    /* Items de pedido - Mobile (estructura compacta y organizada) */
+    .item-pedido {
+        align-self: stretch;
+        padding: 12px;
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+        border-bottom: 1px solid #E0E0E0;
+        align-items: flex-start;
+        background: #FAFAFA;
+        margin-bottom: 1px;
+    }
+
+    .item-pedido:last-child {
+        border-bottom: none;
+    }
+
+    /* En mobile ocultamos las columnas de desktop y mostramos solo la imagen y info-mobile */
+    .columna-producto-info {
+        width: 70px;
+        height: 70px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        flex-shrink: 0;
+    }
+
+    .imagen-producto {
+        width: 100%;
+        height: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .imagen-producto img {
+        width: 65px;
+        height: 65px;
+        border-radius: 4px;
+        border: 0.5px solid #AAAAAA;
+        object-fit: cover;
+    }
+
+    /* Ocultamos el nombre de producto de desktop en mobile */
+    .columna-producto-info .nombre-producto {
+        display: none;
+    }
+
+    /* Ocultamos todas las columnas de desktop en mobile */
+    .columna-precio-unitario,
+    .columna-cantidad-info,
+    .columna-total-fechas,
+    .columna-acciones {
+        display: none;
+    }
+
+    /* Mostramos la información mobile */
+    .info-mobile {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        min-width: 0;
+    }
+
+    .info-principal {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .nombre-producto-mobile {
+        color: black;
+        font-size: 14px;
+        font-weight: 700;
+        margin: 0;
+        text-align: left;
+        line-height: 1.2;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        line-clamp: 2;
+        -webkit-box-orient: vertical;
+        flex: 1;
+        min-width: 0;
+    }
+
+    .precio-cantidad-mobile {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        align-items: flex-end;
+        flex-shrink: 0;
+    }
+
+    .precio-unitario-mobile {
+        color: #666;
+        font-size: 12px;
+        font-weight: 400;
+        margin: 0;
+        text-align: right;
+    }
+
+    .cantidad-producto-mobile {
+        color: #333;
+        font-size: 12px;
+        font-weight: 500;
+        text-align: right;
+    }
+
+    .info-secundaria {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .total-precio-mobile {
+        color: #2C2D2F;
+        font-size: 16px;
+        font-weight: 700;
+        text-align: left;
+        margin: 0;
+    }
+
+    .fechas-mobile {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        align-items: flex-end;
+        flex-shrink: 0;
+    }
+
+    .fecha-compra-mobile,
+    .fecha-entrega-mobile {
+        color: #666;
+        font-size: 9px;
+        font-weight: 300;
+        text-align: right;
+        margin: 0;
+        line-height: 1.1;
+    }
+
+    .acciones-mobile {
+        display: flex;
+        flex-direction: row;
+        gap: 6px;
+        margin-top: 4px;
+    }
+
+    .boton-recomprar {
+        flex: 1;
+        padding: 8px 10px;
+        background: #F5A623;
+        border: none;
+        border-radius: 4px;
+        color: black;
+        font-size: 12px;
+        font-weight: 500;
+        cursor: pointer;
+        box-sizing: border-box;
+    }
+
+    .boton-calificar {
+        flex: 1;
+        padding: 8px 10px;
+        background: #2C2D2F;
+        border: none;
+        border-radius: 4px;
+        color: white;
+        font-size: 12px;
+        font-weight: 500;
+        cursor: pointer;
+        box-sizing: border-box;
+    }
+
+    /* Estilos adicionales para funcionalidad de búsqueda */
+    .mensaje-no-resultados {
+        padding: 20px;
+        text-align: center;
+        background: #f9f9f9;
+        border-radius: 8px;
+        margin: 10px 0;
+        border: 1px solid #e0e0e0;
+    }
+
+    .mensaje-no-resultados p {
+        margin: 0;
+        color: #666;
+        font-size: 16px;
+    }
+
+    .mensaje-no-resultados p:last-child {
+        margin-top: 10px;
+        font-size: 14px;
+        color: #999;
+    }
+
+    /* Mejoras adicionales para el input en todos los breakpoints */
+    @media (max-width: 768px) {
+        .input-busqueda:focus {
+            background: #fff;
+            border: none;
+            outline: none;
+        }
+
+        .mensaje-no-resultados {
+            padding: 15px;
+            font-size: 14px;
+        }
+    }
+
+    @media (min-width: 769px) and (max-width: 1024px) {
+        .input-busqueda:focus {
+            background: #fff;
+            border: none;
+            outline: none;
+        }
+
+        .mensaje-no-resultados {
+            padding: 18px;
+            font-size: 15px;
+        }
+    }
+
+    @media (min-width: 1025px) {
+        .input-busqueda:focus {
+            background: #fff;
+            border: none;
+            outline: none;
+            box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        .mensaje-no-resultados {
+            padding: 25px;
+            font-size: 16px;
+        }
+    }
+
+    /* Estado visual cuando se está escribiendo en el input */
+    .input-busqueda.buscando {
+        border-left: 3px solid #F5A623;
+        background: #fffef8;
+    }
+
+    @media (max-width: 768px) {
+        .input-busqueda.buscando {
+            border-left: 2px solid #F5A623;
+        }
+    }
+
+    @media (min-width: 769px) and (max-width: 1024px) {
+        .input-busqueda.buscando {
+            border-left: 3px solid #F5A623;
+        }
+    }
+
+    @media (min-width: 1025px) {
+        .input-busqueda.buscando {
+            border-left: 3px solid #F5A623;
+            box-shadow: inset 0 1px 3px rgba(245, 166, 35, 0.2);
+        }
+    }
 }
 
-/* Barra de navegación atrás */
-.barra-retroceso {
-    align-self: stretch;
-    height: 43px;
-    padding: 10px 0;
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
-    gap: 10px;
+/* TABLET - Responsive Design */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .contenedor-pedidos {
+        width: 100%;
+        padding: 30px 20px 20px 20px;
+        background: white;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        box-sizing: border-box;
+    }
+
+    /* Barra de navegación atrás - Tablet */
+    .barra-retroceso {
+        align-self: stretch;
+        height: 50px;
+        padding: 12px 0;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .boton-retroceso {
+        background: none;
+        border: none;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        color: black;
+        font-size: 18px;
+        font-weight: 300;
+    }
+
+    .icono-retroceso {
+        color: black;
+        font-size: 36px;
+        font-weight: 700;
+    }
+
+    /* Contenedor principal con sidebar y contenido - Tablet (como mobile) */
+    .contenedor-perfil-contenido {
+        align-self: stretch;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    /* Sidebar de perfil - Tablet (como mobile pero más grande) */
+    .sidebar-perfil {
+        width: 100%;
+        padding: 24px;
+        background: #E0F0EF;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 20px;
+        box-sizing: border-box;
+    }
+
+    .info-usuario {
+        align-self: stretch;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .foto-perfil {
+        width: 100px;
+        height: 100px;
+        border-radius: 50px;
+    }
+
+    .nombre-usuario {
+        align-self: stretch;
+        text-align: center;
+        color: black;
+        font-size: 22px;
+        font-weight: 700;
+        margin: 0;
+    }
+
+    /* Menú de perfil - Tablet (como mobile) */
+    .menu-perfil {
+        align-self: stretch;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .item-menu {
+        height: 40px;
+        padding: 0 16px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-decoration: none;
+        color: black;
+        font-size: 16px;
+        font-weight: 400;
+        border: 1px solid rgba(0, 0, 0, 0.1);
+        border-radius: 6px;
+        background: white;
+        box-sizing: border-box;
+        min-width: 100px;
+    }
+
+    .item-menu.activo {
+        font-weight: 700;
+        background: white;
+        border-color: #333;
+    }
+
+    /* Contenido principal de pedidos - Tablet */
+    .contenido-pedidos {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 20px;
+        align-self: stretch;
+    }
+
+    /* Sección de filtros - Tablet */
+    .seccion-filtros {
+        align-self: stretch;
+        padding: 20px;
+        box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+        border-radius: 10px;
+        border: 0.5px solid #AAAAAA;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 16px;
+        box-sizing: border-box;
+    }
+
+    /* Pestañas de estado - Tablet */
+    .pestanas-estado {
+        align-self: stretch;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .pestana {
+        height: 40px;
+        padding: 0 16px;
+        background: white;
+        border: 1px solid rgba(0, 0, 0, 0.1);
+        border-radius: 6px;
+        color: black;
+        font-size: 16px;
+        font-weight: 400;
+        text-align: center;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-width: 80px;
+        box-sizing: border-box;
+    }
+
+    .pestana.activa {
+        font-weight: 700;
+        border-color: #333;
+    }
+
+    /* Controles de búsqueda - Tablet */
+    .controles-busqueda {
+        align-self: stretch;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .campo-busqueda-pedidos {
+        align-self: stretch;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .busqueda-compuesta {
+        align-self: stretch;
+        height: 48px;
+        border-radius: 6px;
+        border: 0.5px solid #AAAAAA;
+        display: flex;
+        overflow: hidden;
+    }
+
+    .selector-tipo {
+        width: 100px;
+        height: 100%;
+        padding: 0 12px;
+        background: #EFEFEF;
+        border: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 16px;
+        font-weight: 400;
+        color: black;
+    }
+
+    .icono-flecha {
+        width: 16px;
+        height: 16px;
+    }
+
+    .input-busqueda {
+        flex: 1;
+        height: 100%;
+        padding: 0 12px;
+        border: none;
+        text-align: left;
+        color: black;
+        font-size: 16px;
+        font-weight: 400;
+        background: white;
+        outline: none;
+        box-sizing: border-box;
+    }
+
+    .input-busqueda::placeholder {
+        color: #C1BEBE;
+        text-align: left;
+    }
+
+    .boton-buscar-pedidos {
+        width: 48px;
+        height: 100%;
+        padding: 0;
+        background: #F5A623;
+        border: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+    }
+
+    .boton-buscar-pedidos img {
+        width: 24px;
+        height: 24px;
+    }
+
+    .campo-tiempo {
+        align-self: stretch;
+        display: flex;
+        justify-content: center;
+    }
+
+    .selector-tiempo {
+        width: 100%;
+        height: 48px;
+        padding: 0 16px;
+        background: #EFEFEF;
+        border-radius: 6px;
+        border: 0.5px solid #AAAAAA;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 16px;
+        font-weight: 400;
+        color: black;
+        box-sizing: border-box;
+    }
+
+    /* Lista de pedidos - Tablet (como mobile pero más grande) */
+    .lista-pedidos {
+        align-self: stretch;
+        background: white;
+        box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+        border-radius: 10px;
+        border: 0.5px solid #AAAAAA;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+    }
+
+    /* Encabezado de tabla - Tablet (oculto como mobile) */
+    .encabezado-tabla {
+        display: none;
+    }
+
+    /* Items de pedido - Tablet (estructura compacta horizontal como mobile) */
+    .item-pedido {
+        align-self: stretch;
+        padding: 14px;
+        display: flex;
+        flex-direction: row;
+        gap: 12px;
+        border-bottom: 1px solid #E0E0E0;
+        align-items: flex-start;
+        background: #FAFAFA;
+        margin-bottom: 1px;
+    }
+
+    .item-pedido:last-child {
+        border-bottom: none;
+    }
+
+    /* En tablet ocultamos las columnas de desktop y mostramos solo la imagen y info-mobile */
+    .columna-producto-info {
+        width: 90px;
+        height: 90px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        flex-shrink: 0;
+    }
+
+    .imagen-producto {
+        width: 100%;
+        height: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .imagen-producto img {
+        width: 85px;
+        height: 85px;
+        border-radius: 6px;
+        border: 0.5px solid #AAAAAA;
+        object-fit: cover;
+    }
+
+    /* Ocultamos el nombre de producto de desktop en tablet */
+    .columna-producto-info .nombre-producto {
+        display: none;
+    }
+
+    /* Ocultamos todas las columnas de desktop en tablet */
+    .columna-precio-unitario,
+    .columna-cantidad-info,
+    .columna-total-fechas,
+    .columna-acciones {
+        display: none;
+    }
+
+    /* Mostramos la información mobile en tablet (pero con tamaños más grandes) */
+    .info-mobile {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        min-width: 0;
+    }
+
+    .info-principal {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .nombre-producto-mobile {
+        color: black;
+        font-size: 18px;
+        font-weight: 700;
+        margin: 0;
+        text-align: left;
+        line-height: 1.3;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        line-clamp: 2;
+        -webkit-box-orient: vertical;
+        flex: 1;
+        min-width: 0;
+    }
+
+    .precio-cantidad-mobile {
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+        align-items: flex-end;
+        flex-shrink: 0;
+    }
+
+    .precio-unitario-mobile {
+        color: #666;
+        font-size: 16px;
+        font-weight: 400;
+        margin: 0;
+        text-align: right;
+    }
+
+    .cantidad-producto-mobile {
+        color: #333;
+        font-size: 16px;
+        font-weight: 500;
+        text-align: right;
+    }
+
+    .info-secundaria {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .total-precio-mobile {
+        color: #2C2D2F;
+        font-size: 20px;
+        font-weight: 700;
+        text-align: left;
+        margin: 0;
+    }
+
+    .fechas-mobile {
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+        align-items: flex-end;
+        flex-shrink: 0;
+        min-width: 110px;
+    }
+
+    .fecha-compra-mobile,
+    .fecha-entrega-mobile {
+        color: #666;
+        font-size: 13px;
+        font-weight: 300;
+        text-align: right;
+        margin: 0;
+        line-height: 1.2;
+    }
+
+    .acciones-mobile {
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+        margin-top: 6px;
+    }
+
+    .boton-recomprar {
+        flex: 1;
+        padding: 10px 14px;
+        background: #F5A623;
+        border: none;
+        border-radius: 6px;
+        color: black;
+        font-size: 14px;
+        font-weight: 500;
+        cursor: pointer;
+        box-sizing: border-box;
+    }
+
+    .boton-calificar {
+        flex: 1;
+        padding: 10px 14px;
+        background: #2C2D2F;
+        border: none;
+        border-radius: 6px;
+        color: white;
+        font-size: 14px;
+        font-weight: 500;
+        cursor: pointer;
+        box-sizing: border-box;
+    }
+
+
 }
 
-.boton-retroceso {
-    background: none;
-    border: none;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    color: black;
-    font-size: 15px;
-    font-weight: 300;
+/* DESKTOP - Responsive Design */
+@media (min-width: 1025px) {
+    .contenedor-pedidos {
+        width: 100%;
+        max-width: 1440px;
+        padding: 20px 48px 30px 48px;
+        background: white;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        margin: 0 auto;
+        box-sizing: border-box;
+    }
+
+    * {
+        /* border: 1px solid red; */
+    }
+
+    /* Barra de navegación atrás - Desktop */
+    .barra-retroceso {
+        align-self: stretch;
+        height: 43px;
+        padding: 10px 0;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .boton-retroceso {
+        background: none;
+        border: none;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: black;
+        font-size: 15px;
+        font-weight: 300;
+        transition: color 0.3s ease;
+    }
+
+    .boton-retroceso:hover {
+        color: #333;
+    }
+
+    .icono-retroceso {
+        color: black;
+        font-size: 36px;
+        font-weight: 700;
+        transition: color 0.3s ease;
+    }
+
+    .boton-retroceso:hover .icono-retroceso {
+        color: #333;
+    }
+
+    /* Contenedor principal con sidebar y contenido - Desktop */
+    .contenedor-perfil-contenido {
+        align-self: stretch;
+        display: flex;
+        justify-content: flex-start;
+        align-items: stretch;
+        gap: 30px;
+        min-width: 0;
+        overflow-x: hidden;
+    }
+
+    /* Sidebar de perfil - Desktop */
+    .sidebar-perfil {
+        width: 293px;
+        padding: 30px;
+        background: #E0F0EF;
+        border-radius: 8px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 20px;
+        align-self: stretch;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        flex-shrink: 0;
+        box-sizing: border-box;
+    }
+
+    .sidebar-perfil:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .info-usuario {
+        align-self: stretch;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .foto-perfil {
+        width: 151px;
+        height: 150px;
+        border-radius: 100px;
+        transition: transform 0.3s ease;
+    }
+
+    .foto-perfil:hover {
+        transform: scale(1.05);
+    }
+
+    .nombre-usuario {
+        align-self: stretch;
+        text-align: center;
+        color: black;
+        font-size: 20px;
+        font-weight: 700;
+        margin: 0;
+    }
+
+    /* Menú de perfil - Desktop */
+    .menu-perfil {
+        align-self: stretch;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .item-menu {
+        align-self: stretch;
+        height: 35px;
+        padding: 0 8px;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        text-decoration: none;
+        color: black;
+        font-size: 16px;
+        font-weight: 400;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease;
+        border-radius: 4px;
+    }
+
+    .item-menu:hover {
+        background-color: rgba(255, 255, 255, 0.5);
+        transform: translateX(5px);
+    }
+
+    .item-menu.activo {
+        font-weight: 700;
+        background-color: rgba(255, 255, 255, 0.7);
+    }
+
+    /* Contenido principal de pedidos - Desktop */
+    .contenido-pedidos {
+        flex: 1;
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 15px;
+        align-self: stretch;
+        overflow-x: hidden;
+        max-width: 100%;
+    }
+
+    div.contenido-productos {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 20px;
+    }
+
+    /* Sección de filtros - Desktop */
+    .seccion-filtros {
+        align-self: stretch;
+        padding: 20px 30px;
+        background: white;
+        box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+        border-radius: 8px;
+        border: 0.5px solid #AAAAAA;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 10px;
+        /* transition: transform 0.3s ease, box-shadow 0.3s ease; */
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+
+
+    /* Pestañas de estado - Desktop */
+    .pestanas-estado {
+        align-self: stretch;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+    }
+
+    .pestana {
+        flex: 1;
+        align-self: stretch;
+        padding: 20px 0;
+        background: none;
+        border: none;
+        color: black;
+        font-size: 20px;
+        font-weight: 400;
+        text-align: center;
+        cursor: pointer;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        height: 1px;
+        transition: all 0.3s ease;
+    }
+
+    .pestana:hover {
+        color: #333;
+        transform: translateY(-2px);
+    }
+
+
+    .pestana.activa {
+        font-weight: 700;
+    }
+
+    /* Controles de búsqueda - Desktop */
+    .controles-busqueda {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        gap: 20px;
+        box-sizing: border-box;
+    }
+
+    .campo-busqueda-pedidos {
+        flex: 3;
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 10px;
+        max-width: 70%;
+        box-sizing: border-box;
+    }
+
+    .busqueda-compuesta {
+        width: 100%;
+        max-width: 100%;
+        border-radius: 8px;
+        border: 0.5px solid #AAAAAA;
+        display: flex;
+        overflow: hidden;
+        transition: border-color 0.3s ease;
+        box-sizing: border-box;
+        min-width: 0;
+    }
+
+    .busqueda-compuesta:hover {
+        border-color: #999;
+    }
+
+    .selector-tipo {
+        width: 100px;
+        min-width: 80px;
+        max-width: 120px;
+        height: 50px;
+        padding: 0 8px;
+        background: #EFEFEF;
+        border-top-left-radius: 8px;
+        border-bottom-left-radius: 8px;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        display: flex;
+        font-size: 14px;
+        font-weight: 400;
+        color: black;
+        border: none;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        flex-shrink: 0;
+        box-sizing: border-box;
+    }
+
+    .selector-tipo:hover {
+        background: #e0e0e0;
+    }
+
+    .icono-flecha {
+        width: 14px;
+        height: 14px;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        flex-shrink: 0;
+    }
+
+    .input-busqueda {
+        flex: 1;
+        min-width: 0;
+        height: 50px;
+        text-align: left;
+        color: black;
+        font-size: 14px;
+        font-weight: 400;
+        border: none;
+        padding: 0 8px;
+        box-sizing: border-box;
+        background: white;
+        outline: none;
+    }
+
+    .input-busqueda::placeholder {
+        color: #C1BEBE;
+        text-align: left;
+    }
+
+    .input-busqueda:focus {
+        outline: none;
+        color: black;
+    }
+
+    .input-busqueda:focus::placeholder {
+        color: #C1BEBE;
+        text-align: right;
+    }
+
+    .boton-buscar-pedidos {
+        width: 50px;
+        min-width: 45px;
+        max-width: 50px;
+        height: 50px;
+        padding: 0;
+        background: #F5A623;
+        border-top-right-radius: 8px;
+        border-bottom-right-radius: 8px;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        cursor: pointer;
+        border: none;
+        transition: all 0.3s ease;
+        flex-shrink: 0;
+        box-sizing: border-box;
+    }
+
+    .boton-buscar-pedidos:hover {
+        background: #e0941f;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 10px rgba(245, 166, 35, 0.3);
+    }
+
+    .boton-buscar-pedidos img {
+        width: 24px;
+        height: 24px;
+    }
+
+    .campo-tiempo {
+        flex: 1;
+        min-width: 180px;
+        max-width: 30%;
+        display: flex;
+        justify-content: flex-end;
+        align-items: flex-start;
+        box-sizing: border-box;
+    }
+
+    .selector-tiempo {
+        width: 100%;
+        min-width: 180px;
+        max-width: 250px;
+        align-self: stretch;
+        padding: 0 16px;
+        background: #EFEFEF;
+        border-radius: 8px;
+        border: 0.5px solid #AAAAAA;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 12px;
+        display: flex;
+        font-size: 16px;
+        font-weight: 400;
+        color: black;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-sizing: border-box;
+    }
+
+    .selector-tiempo:hover {
+        background: #e0e0e0;
+        border-color: #999;
+    }
+
+    /* Lista de pedidos - Desktop */
+    .lista-pedidos {
+        align-self: stretch;
+        background: white;
+        box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+        border-radius: 8px;
+        border: 0.5px solid #AAAAAA;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        overflow: hidden;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .lista-pedidos:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Encabezado de tabla - Desktop */
+    .encabezado-tabla {
+        align-self: stretch;
+        height: 32px;
+        padding: 0 16px;
+        display: grid;
+        grid-template-columns: 2.5fr 1fr 1fr 1.2fr 1.5fr;
+        grid-gap: 8px;
+        align-items: center;
+        background: white;
+        border-top-left-radius: 8px;
+        border-top-right-radius: 8px;
+        border-bottom: 1px solid #E0E0E0;
+    }
+
+    .columna-producto {
+        text-align: center;
+        color: black;
+        font-size: 14px;
+        font-weight: 400;
+    }
+
+    .columna-precio {
+        text-align: center;
+        color: black;
+        font-size: 14px;
+        font-weight: 400;
+    }
+
+    .columna-cantidad {
+        text-align: center;
+        color: black;
+        font-size: 14px;
+        font-weight: 400;
+    }
+
+    .columna-total {
+        text-align: center;
+        color: black;
+        font-size: 14px;
+        font-weight: 400;
+    }
+
+    .columna-acciones {
+        text-align: center;
+        color: black;
+        font-size: 14px;
+        font-weight: 400;
+    }
+
+    /* Items de pedido - Desktop */
+    .item-pedido {
+        align-self: stretch;
+        padding: 8px 16px;
+        display: grid;
+        grid-template-columns: 2.5fr 1fr 1fr 1.2fr 1.5fr;
+        grid-gap: 8px;
+        align-items: center;
+        border-bottom: 1px solid #E0E0E0;
+        transition: background-color 0.3s ease;
+        min-width: 0;
+    }
+
+    .item-pedido:hover {
+        background-color: rgba(224, 240, 239, 0.3);
+    }
+
+    .item-pedido:last-child {
+        border-bottom: 1px solid #E0E0E0;
+        border-bottom-left-radius: 8px;
+        border-bottom-right-radius: 8px;
+    }
+
+    /* En desktop ocultamos la info-mobile */
+    .info-mobile {
+        display: none;
+    }
+
+    /* Columna 1: Imagen y nombre del producto */
+    .columna-producto-info {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        min-width: 120px;
+    }
+
+    .imagen-producto {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .imagen-producto img {
+        width: 70px;
+        height: 70px;
+        border-radius: 4px;
+        border: 0.5px solid #AAAAAA;
+        transition: transform 0.3s ease;
+        object-fit: cover;
+    }
+
+    .imagen-producto img:hover {
+        transform: scale(1.05);
+    }
+
+    .nombre-producto {
+        text-align: center;
+        color: black;
+        font-size: 13px;
+        font-weight: 700;
+        margin: 0;
+        line-height: 1.2;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        line-clamp: 2;
+        -webkit-box-orient: vertical;
+        max-width: 120px;
+    }
+
+    /* Columna 2: Precio unitario */
+    .columna-precio-unitario {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 80px;
+    }
+
+    .precio-unitario {
+        text-align: center;
+        color: black;
+        font-size: 14px;
+        font-weight: 400;
+        margin: 0;
+    }
+
+    /* Columna 3: Cantidad */
+    .columna-cantidad-info {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 60px;
+    }
+
+    .cantidad-producto {
+        text-align: center;
+        color: black;
+        font-size: 14px;
+        font-weight: 400;
+    }
+
+    /* Columna 4: Total y fechas */
+    .columna-total-fechas {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 3px;
+        min-width: 90px;
+    }
+
+    .total-precio {
+        text-align: center;
+        color: black;
+        font-size: 14px;
+        font-weight: 400;
+    }
+
+    .fecha-compra,
+    .fecha-entrega {
+        text-align: center;
+        color: black;
+        font-size: 9px;
+        font-weight: 300;
+        line-height: 1.1;
+    }
+
+    /* Columna 5: Acciones */
+    .columna-acciones {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+        min-width: 100px;
+    }
+
+    .boton-recomprar {
+        width: 100%;
+        padding: 8px;
+        background: #F5A623;
+        border: none;
+        border-radius: 4px;
+        color: black;
+        font-size: 12px;
+        font-weight: 400;
+        text-align: center;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    .boton-recomprar:hover {
+        background: #e0941f;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 10px rgba(245, 166, 35, 0.3);
+    }
+
+    .boton-calificar {
+        width: 100%;
+        padding: 8px;
+        background: #2C2D2F;
+        border: none;
+        border-radius: 4px;
+        color: white;
+        font-size: 12px;
+        font-weight: 400;
+        text-align: center;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    .boton-calificar:hover {
+        background: #1e1f21;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 10px rgba(44, 45, 47, 0.3);
+    }
+
+    /* Estilos adicionales para funcionalidad de búsqueda */
+    .mensaje-no-resultados {
+        padding: 20px;
+        text-align: center;
+        background: #f9f9f9;
+        border-radius: 8px;
+        margin: 10px 0;
+        border: 1px solid #e0e0e0;
+    }
+
+    .mensaje-no-resultados p {
+        margin: 0;
+        color: #666;
+        font-size: 16px;
+    }
 }
 
-.icono-retroceso {
-    color: black;
-    font-size: 36px;
-    font-weight: 700;
-}
-
-/* Contenedor principal con sidebar y contenido */
-.contenedor-perfil-contenido {
-    align-self: stretch;
-    display: flex;
-    justify-content: flex-start;
-    align-items: flex-start;
-    gap: 30px;
-}
-
-/* Sidebar de perfil */
-.sidebar-perfil {
-    width: 293px;
-    padding: 30px;
-    background: #E0F0EF;
-    border-radius: 8px;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: center;
-    gap: 20px;
-    align-self: stretch;
-}
-
-.info-usuario {
-    align-self: stretch;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
-}
-
-.foto-perfil {
-    width: 151px;
-    height: 150px;
-    border-radius: 100px;
-}
-
-.nombre-usuario {
-    align-self: stretch;
-    text-align: center;
-    color: black;
-    font-size: 24px;
-    font-weight: 700;
-    margin: 0;
-}
-
-/* Menú de perfil */
-.menu-perfil {
-    align-self: stretch;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
-    gap: 10px;
-}
-
-.item-menu {
-    align-self: stretch;
-    height: 35px;
-    padding: 0 10px;
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
-    text-decoration: none;
-    color: black;
-    font-size: 20px;
-    font-weight: 400;
-    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
-}
-
-.item-menu.activo {
-    font-weight: 700;
-}
-
-/* Contenido principal de pedidos */
-.contenido-pedidos {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
-    gap: 15px;
-    align-self: stretch;
-}
-
-/* Sección de filtros */
-.seccion-filtros {
-    align-self: stretch;
-    padding: 20px 30px;
-    background: white;
-    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
-    border-radius: 8px;
-    border: 0.5px solid #AAAAAA;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: center;
-    gap: 10px;
-}
-
-/* Pestañas de estado */
-.pestanas-estado {
-    align-self: stretch;
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
-}
-
-.pestana {
-    flex: 1;
-    align-self: stretch;
-    padding: 20px 0;
-    background: none;
-    border: none;
-    color: black;
-    font-size: 20px;
-    font-weight: 400;
-    text-align: center;
-    cursor: pointer;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: center;
-    height: 1px;
-}
-
-.pestana.activa {
-    font-weight: 700;
-}
-
-/* Controles de búsqueda */
-.controles-busqueda {
-    align-self: stretch;
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
-}
-
-.campo-busqueda-pedidos {
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
-    gap: 10px;
-    display: flex;
-}
-
-.busqueda-compuesta {
-    border-radius: 8px;
-    border: 0.5px solid #AAAAAA;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
-    display: flex;
-}
-
-.selector-tipo {
-    width: 160px;
-    height: 50px;
-    padding: 0 10px;
-    background: #EFEFEF;
-    border-top-left-radius: 8px;
-    border-bottom-left-radius: 8px;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
-    display: flex;
-    font-size: 20px;
-    font-weight: 400;
-    color: black;
-}
-
-.icono-flecha {
-    width: 16px;
-    align-self: stretch;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-    display: flex;
-}
-
-.input-busqueda {
-    width: 282px;
-    height: 50px;
-    text-align: center;
-    justify-content: center;
-    display: flex;
-    flex-direction: column;
-    color: #C1BEBE;
-    font-size: 20px;
-    font-weight: 400;
-}
-
-.boton-buscar-pedidos {
-    width: 64px;
-    height: 50px;
-    padding: 0;
-    background: #F5A623;
-    border-top-right-radius: 8px;
-    border-bottom-right-radius: 8px;
-    justify-content: center;
-    align-items: center;
-    display: flex;
-    cursor: pointer;
-    border: none;
-}
-
-.boton-buscar-pedidos img {
-    width: 30px;
-    height: 30px;
-}
-
-.campo-tiempo {
-    flex: 1;
-    align-self: stretch;
-    justify-content: flex-end;
-    align-items: flex-start;
-    gap: 20px;
-    display: flex;
-}
-
-.selector-tiempo {
-    align-self: stretch;
-    padding: 0 20px;
-    background: #EFEFEF;
-    border-radius: 8px;
-    border: 0.5px solid #AAAAAA;
-    justify-content: flex-start;
-    align-items: center;
-    gap: 20px;
-    display: flex;
-    font-size: 20px;
-    font-weight: 400;
-    color: black;
-}
-
-/* Lista de pedidos */
-.lista-pedidos {
-    align-self: stretch;
-    background: white;
-    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
-    border-radius: 8px;
-    border: 0.5px solid #AAAAAA;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
-    overflow: hidden;
-}
-
-/* Encabezado de tabla */
-.encabezado-tabla {
-    align-self: stretch;
-    height: 32px;
-    padding: 0 30px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background: white;
-    border-top-left-radius: 8px;
-    border-top-right-radius: 8px;
-    border-bottom: 1px solid #E0E0E0;
-}
-
-.columna-producto {
-    width: 206px;
-    text-align: center;
-    color: black;
-    font-size: 20px;
-    font-weight: 400;
-}
-
-.columna-precio {
-    width: 150px;
-    text-align: center;
-    color: black;
-    font-size: 20px;
-    font-weight: 400;
-}
-
-.columna-cantidad {
-    flex: 1;
-    text-align: center;
-    color: black;
-    font-size: 20px;
-    font-weight: 400;
-}
-
-.columna-total {
-    width: 206px;
-    text-align: center;
-    color: black;
-    font-size: 20px;
-    font-weight: 400;
-}
-
-.columna-acciones {
-    flex: 1;
-    text-align: center;
-    color: black;
-    font-size: 20px;
-    font-weight: 400;
-}
-
-/* Items de pedido */
-.item-pedido {
-    align-self: stretch;
-    padding: 10px 30px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 1px solid #E0E0E0;
-    gap: 10px;
-}
-
-.item-pedido:last-child {
-    border-bottom: 1px solid #E0E0E0;
-    border-bottom-left-radius: 8px;
-    border-bottom-right-radius: 8px;
-}
-
-.imagen-producto {
-    width: 208px;
-    height: 150px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.imagen-producto img {
-    width: 140px;
-    height: 140px;
-    border-radius: 4px;
-    border: 0.5px solid #AAAAAA;
-}
-
-.info-producto {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-}
-
-.nombre-producto {
-    align-self: stretch;
-    text-align: center;
-    color: black;
-    font-size: 20px;
-    font-weight: 700;
-    margin: 0;
-}
-
-.precio-unitario {
-    align-self: stretch;
-    text-align: center;
-    color: black;
-    font-size: 20px;
-    font-weight: 400;
-    margin: 0;
-}
-
-.cantidad-producto {
-    flex: 1;
-    text-align: center;
-    color: black;
-    font-size: 20px;
-    font-weight: 400;
-}
-
-.info-total {
-    width: 203px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-}
-
-.total-precio {
-    align-self: stretch;
-    text-align: center;
-    color: black;
-    font-size: 20px;
-    font-weight: 400;
-}
-
-.fecha-compra,
-.fecha-entrega {
-    align-self: stretch;
-    text-align: center;
-    color: black;
-    font-size: 12px;
-    font-weight: 300;
-}
-
-.acciones-producto {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-}
-
-.boton-recomprar {
-    align-self: stretch;
-    padding: 10px;
-    background: #F5A623;
-    border: none;
-    border-radius: 4px;
-    color: black;
-    font-size: 15px;
-    font-weight: 400;
-    text-align: center;
-    cursor: pointer;
-}
-
-.boton-calificar {
-    align-self: stretch;
-    padding: 10px;
-    background: #2C2D2F;
-    border: none;
-    border-radius: 4px;
-    color: white;
-    font-size: 15px;
-    font-weight: 400;
-    text-align: center;
-    cursor: pointer;
+.mensaje-no-resultados p:last-child {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #999;
 }

@@ -1,52 +1,61 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/globalcopy.css">
     <link rel="stylesheet" href="../css/mis_pedidos.css">
     <title>Mis pedidos | VisuAll</title>
 </head>
+
 <body>
-    
+
     <header id="encabezado-sitio">
         <div class="encabezado-principal">
+            <img src="../img/ico-menu-hamburguesa.png" alt="Menú" class="menu-hamburguesa">
             <div class="contenedor-logo">
-                <img id="logo-imagen" src="../img/logo.png" alt="Logo de VisuAll">
-            </div>
-            <div class="barra-busqueda">
-                <div class="contenedor-busqueda">
-                    <input id="campo-busqueda" type="text" placeholder="Buscar productos...">
-                    <button type="submit" class="boton-principal" id="boton-buscar">
-                        <img class="icono" id="icono-busqueda" src="../img/ico-lupa.png" alt="Buscar">
-                    </button>
-                </div>
+                <img src="../img/logo.png" alt="Logo VisuAll" id="logo-imagen">
             </div>
             <div class="acciones-encabezado">
-                <button class="boton-accion" id="boton-idioma">
-                    <img class="icono" src="../img/ico-idioma.png" alt="Cambiar idioma">
-                    <span class="texto-boton">Idioma</span>
-                </button>
-                <button class="boton-accion" id="boton-carrito">
-                    <img class="icono" src="../img/ico-carrito.png" alt="Carrito de compras">
-                    <span class="texto-boton">Carrito</span>
-                </button>
-                <button class="boton-accion activo" id="boton-cuenta">
-                    <img class="icono" src="../img/ico-perfil.png" alt="Cuenta de usuario">
-                    <span class="texto-boton">Cuenta</span>
-                </button>
+                <div class="barra-busqueda" id="barra-busqueda-grande">
+                    <div class="contenedor-busqueda">
+                        <input type="text" id="campo-busqueda" placeholder="Buscar productos...">
+                        <button type="submit" id="boton-buscar-search-grande">
+                            <img src="../img/ico-lupa.png" alt="Buscar" class="icono">
+                        </button>
+                    </div>
+                </div>
+                <div class="botones-accion">
+                    <button id="boton-buscar" class="boton-accion">
+                        <img src="../img/ico-lupa.png" alt="Buscar" class="icono">
+                    </button>
+                    <button id="boton-idioma" class="boton-accion">
+                        <img src="../img/ico-idioma.png" alt="Idioma" class="icono">
+                        <span class="texto-boton">Idioma</span>
+                    </button>
+                    <button id="boton-carrito" class="boton-accion">
+                        <img src="../img/ico-carrito.png" alt="Carrito" class="icono">
+                        <span class="texto-boton">Carrito</span>
+                        <span id="cantidad-carrito">0</span>
+                    </button>
+                    <button id="boton-cuenta" class="boton-accion">
+                        <img src="../img/ico-perfil.png" alt="Cuenta" class="icono">
+                        <span class="texto-boton">Cuenta</span>
+                    </button>
+                </div>
             </div>
         </div>
         <nav class="navegacion-principal">
             <ul class="lista-navegacion">
                 <li class="elemento-navegacion">
-                    <a href="#" class="enlace-navegacion">Todas las categorías</a>
+                    <a href="#" id="todas-categorias" class="enlace-navegacion">Todas las categorías</a>
                 </li>
                 <li class="elemento-navegacion">
                     <a href="home.html" class="enlace-navegacion">Inicio</a>
                 </li>
                 <li class="elemento-navegacion">
-                    <a href="#" class="enlace-navegacion">Nosotros</a>
+                    <a href="nosotros.html" class="enlace-navegacion">Nosotros</a>
                 </li>
                 <li class="elemento-navegacion">
                     <a href="servicios.html" class="enlace-navegacion">Servicios</a>
@@ -101,7 +110,7 @@
                             <button class="pestana">Entregados</button>
                             <button class="pestana">Cancelados</button>
                         </div>
-                        
+
                         <!-- Controles de búsqueda -->
                         <div class="controles-busqueda">
                             <div class="campo-busqueda-pedidos">
@@ -109,20 +118,25 @@
                                     <div class="selector-tipo">
                                         <div>Pedidos</div>
                                         <div class="icono-flecha">
-                                            <div style="width: 18px; height: 6.50px; outline: 1px #797575 solid; outline-offset: -0.50px"></div>
+                                            <div
+                                                style="width: 18px; height: 6.50px; outline: 1px #797575 solid; outline-offset: -0.50px">
+                                            </div>
                                         </div>
                                     </div>
-                                    <div class="input-busqueda">Nº de pedido o artículo</div>
-                                    <div class="boton-buscar-pedidos">
-                                        <img src="https://placehold.co/30x30" alt="Buscar">
-                                    </div>
+                                    <input type="text" class="input-busqueda" placeholder="Nº de pedido o artículo"
+                                        id="buscar-pedidos">
+                                    <button type="button" class="boton-buscar-pedidos" id="boton-buscar-pedidos">
+                                        <img src="../img/ico-lupa.png" alt="Buscar">
+                                    </button>
                                 </div>
                             </div>
                             <div class="campo-tiempo">
                                 <div class="selector-tiempo">
                                     <div>Tiempo</div>
                                     <div class="icono-flecha">
-                                        <div style="width: 18px; height: 6.50px; outline: 1px #797575 solid; outline-offset: -0.50px"></div>
+                                        <div
+                                            style="width: 18px; height: 6.50px; outline: 1px #797575 solid; outline-offset: -0.50px">
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -142,20 +156,55 @@
 
                         <!-- Pedido 1 -->
                         <div class="item-pedido">
-                            <div class="imagen-producto">
-                                <img src="https://placehold.co/140x140" alt="Bastón cuádruple apoyo">
-                            </div>
-                            <div class="info-producto">
+                            <!-- Columna 1: Imagen y nombre del producto -->
+                            <div class="columna-producto-info">
+                                <div class="imagen-producto">
+                                    <img src="https://placehold.co/140x140" alt="Bastón cuádruple apoyo">
+                                </div>
                                 <h3 class="nombre-producto">Bastón cuádruple apoyo</h3>
+                            </div>
+
+                            <!-- Información del producto para mobile/tablet -->
+                            <div class="info-mobile">
+                                <div class="info-principal">
+                                    <h3 class="nombre-producto-mobile">Bastón cuádruple apoyo</h3>
+                                    <div class="precio-cantidad-mobile">
+                                        <p class="precio-unitario-mobile">S/. 32.00</p>
+                                        <div class="cantidad-producto-mobile">2 und.</div>
+                                    </div>
+                                </div>
+                                <div class="info-secundaria">
+                                    <div class="total-precio-mobile">S/. 64.00</div>
+                                    <div class="fechas-mobile">
+                                        <div class="fecha-compra-mobile">Fecha de compra: 02/02/2025</div>
+                                        <div class="fecha-entrega-mobile">Fecha de entrega: 06/02/2025</div>
+                                    </div>
+                                </div>
+                                <div class="acciones-mobile">
+                                    <button class="boton-recomprar">Volver a comprar</button>
+                                    <button class="boton-calificar">Calificar</button>
+                                </div>
+                            </div>
+
+                            <!-- Columna 2: Precio unitario -->
+                            <div class="columna-precio-unitario">
                                 <p class="precio-unitario">S/. 32.00</p>
                             </div>
-                            <div class="cantidad-producto">2 und.</div>
-                            <div class="info-total">
+
+                            <!-- Columna 3: Cantidad -->
+                            <div class="columna-cantidad-info">
+                                <div class="cantidad-producto">2 und.</div>
+                            </div>
+
+                            <!-- Columna 4: Total y fechas -->
+                            <div class="columna-total-fechas">
                                 <div class="total-precio">S/. 64.00</div>
                                 <div class="fecha-compra">Fecha de compra: 02/02/2025</div>
                                 <div class="fecha-entrega">Fecha de entrega: 06/02/2025</div>
                             </div>
-                            <div class="acciones-producto">
+
+                            <!-- Columna 5: Acciones -->
+                            <div class="columna-acciones">
                                 <button class="boton-recomprar">Volver a comprar</button>
                                 <button class="boton-calificar">Calificar</button>
                             </div>
@@ -163,20 +212,55 @@
 
                         <!-- Pedido 2 -->
                         <div class="item-pedido">
-                            <div class="imagen-producto">
-                                <img src="https://placehold.co/140x140" alt="Bastón inteligente">
-                            </div>
-                            <div class="info-producto">
+                            <!-- Columna 1: Imagen y nombre del producto -->
+                            <div class="columna-producto-info">
+                                <div class="imagen-producto">
+                                    <img src="https://placehold.co/140x140" alt="Bastón inteligente">
+                                </div>
                                 <h3 class="nombre-producto">Bastón inteligente</h3>
+                            </div>
+
+                            <!-- Información del producto para mobile/tablet -->
+                            <div class="info-mobile">
+                                <div class="info-principal">
+                                    <h3 class="nombre-producto-mobile">Bastón inteligente</h3>
+                                    <div class="precio-cantidad-mobile">
+                                        <p class="precio-unitario-mobile">S/. 82.00</p>
+                                        <div class="cantidad-producto-mobile">1 und.</div>
+                                    </div>
+                                </div>
+                                <div class="info-secundaria">
+                                    <div class="total-precio-mobile">S/. 82.00</div>
+                                    <div class="fechas-mobile">
+                                        <div class="fecha-compra-mobile">Fecha de compra: 17/01/2025</div>
+                                        <div class="fecha-entrega-mobile">Fecha de entrega: 21/01/2025</div>
+                                    </div>
+                                </div>
+                                <div class="acciones-mobile">
+                                    <button class="boton-recomprar">Volver a comprar</button>
+                                    <button class="boton-calificar">Calificar</button>
+                                </div>
+                            </div>
+
+                            <!-- Columna 2: Precio unitario -->
+                            <div class="columna-precio-unitario">
                                 <p class="precio-unitario">S/. 82.00</p>
                             </div>
-                            <div class="cantidad-producto">1 und.</div>
-                            <div class="info-total">
+
+                            <!-- Columna 3: Cantidad -->
+                            <div class="columna-cantidad-info">
+                                <div class="cantidad-producto">1 und.</div>
+                            </div>
+
+                            <!-- Columna 4: Total y fechas -->
+                            <div class="columna-total-fechas">
                                 <div class="total-precio">S/. 82.00</div>
                                 <div class="fecha-compra">Fecha de compra: 17/01/2025</div>
                                 <div class="fecha-entrega">Fecha de entrega: 21/01/2025</div>
                             </div>
-                            <div class="acciones-producto">
+
+                            <!-- Columna 5: Acciones -->
+                            <div class="columna-acciones">
                                 <button class="boton-recomprar">Volver a comprar</button>
                                 <button class="boton-calificar">Calificar</button>
                             </div>
@@ -184,20 +268,55 @@
 
                         <!-- Pedido 3 -->
                         <div class="item-pedido">
-                            <div class="imagen-producto">
-                                <img src="https://placehold.co/140x140" alt="Bastón inteligente GoSense">
+                            <!-- Columna 1: Imagen y nombre del producto -->
+                            <div class="columna-producto-info">
+                                <div class="imagen-producto">
+                                    <img src="https://placehold.co/140x140" alt="Bastón inteligente GoSense">
+                                </div>
+                                <h3 class="nombre-producto">Bastón inteligente GoSense</h3>
                             </div>
-                            <div class="info-producto">
-                                <h3 class="nombre-producto">Bastón inteligente<br>GoSense</h3>
+
+                            <!-- Información del producto para mobile/tablet -->
+                            <div class="info-mobile">
+                                <div class="info-principal">
+                                    <h3 class="nombre-producto-mobile">Bastón inteligente GoSense</h3>
+                                    <div class="precio-cantidad-mobile">
+                                        <p class="precio-unitario-mobile">S/. 120.00</p>
+                                        <div class="cantidad-producto-mobile">1 und.</div>
+                                    </div>
+                                </div>
+                                <div class="info-secundaria">
+                                    <div class="total-precio-mobile">S/. 120.00</div>
+                                    <div class="fechas-mobile">
+                                        <div class="fecha-compra-mobile">Fecha de compra: 10/12/2024</div>
+                                        <div class="fecha-entrega-mobile">Fecha de entrega: 14/12/2024</div>
+                                    </div>
+                                </div>
+                                <div class="acciones-mobile">
+                                    <button class="boton-recomprar">Volver a comprar</button>
+                                    <button class="boton-calificar">Calificar</button>
+                                </div>
+                            </div>
+
+                            <!-- Columna 2: Precio unitario -->
+                            <div class="columna-precio-unitario">
                                 <p class="precio-unitario">S/. 120.00</p>
                             </div>
-                            <div class="cantidad-producto">1 und.</div>
-                            <div class="info-total">
-                                <div class="total-precio">S/. 120.00</div>
-                                <div class="fecha-compra">Fecha de compra: 18/11/2024</div>
-                                <div class="fecha-entrega">Fecha de entrega: 22/11/2024</div>
+
+                            <!-- Columna 3: Cantidad -->
+                            <div class="columna-cantidad-info">
+                                <div class="cantidad-producto">1 und.</div>
                             </div>
-                            <div class="acciones-producto">
+
+                            <!-- Columna 4: Total y fechas -->
+                            <div class="columna-total-fechas">
+                                <div class="total-precio">S/. 120.00</div>
+                                <div class="fecha-compra">Fecha de compra: 10/12/2024</div>
+                                <div class="fecha-entrega">Fecha de entrega: 14/12/2024</div>
+                            </div>
+
+                            <!-- Columna 5: Acciones -->
+                            <div class="columna-acciones">
                                 <button class="boton-recomprar">Volver a comprar</button>
                                 <button class="boton-calificar">Calificar</button>
                             </div>
@@ -209,115 +328,135 @@
     </main>
 
     <footer class="pie-pagina" id="pie-pagina">
-        <div class="barra-navegacion-footer">
-            <div class="enlaces-pagina-footer">
-                <div class="enlace-pagina-footer">
-                    <a href="#" class="texto-enlace-footer">Inicio</a>
+        <div class="seccion-suscripcion-footer-mobile">
+            <div class="marco-suscripcion">
+                <div class="contenedor-titulo-suscripcion">
+                    <div class="titulo-suscripcion-footer">¡Suscríbete a las notificaciones!</div>
+                    <p class="descripcion-suscripcion-footer">¿Quieres estar al tanto de todas nuestras ultimas
+                        noticias,
+                        ofertas exclusivas y descuentos? </p>
                 </div>
-                <div class="enlace-pagina-footer">
-                    <a href="#" class="texto-enlace-footer">Nosotros</a>
-                </div>
-                <div class="enlace-pagina-footer">
-                    <a href="#" class="texto-enlace-footer">Servicios</a>
-                </div>
-                <div class="enlace-pagina-footer">
-                    <a href="#" class="texto-enlace-footer">Productos</a>
-                </div>
-                <div class="enlace-pagina-footer">
-                    <a href="#" class="texto-enlace-footer">Contáctanos</a>
-                </div>
-                <div class="enlace-pagina-footer">
-                    <a href="#" class="texto-enlace-footer">Preguntas frecuentes</a>
+                <div class="contenedor-formulario-suscripcion">
+                    <div class="campo-email-footer">
+                        <input type="email" class="placeholder-email" placeholder="Correo electrónico">
+                    </div>
+                    <button class="boton-suscribirse-footer">
+                        <div class="texto-suscribirse">Suscribirse</div>
+                    </button>
                 </div>
             </div>
         </div>
-
-        <div class="contenido-footer">
-            <!-- Logo del footer -->
-            <div class="marco-logo-footer">
-                <div class="logo-footer logo-footer-placeholder">
-                    LOGO<br>VisuAll<br>200x200px
-                </div>
-            </div>
-
-            <!-- Información de contacto -->
-            <div class="seccion-contacto-footer">
-                <div class="contenedor-contacto">
-                    <div class="titulo-contacto-footer">Contáctanos</div>
-                    <div class="texto-contacto-footer">+51 954584523</div>
-                    <div class="texto-contacto-footer">+51 954584302</div>
-                    <div class="texto-contacto-footer">at.clienteCix@visuall.com</div>
-                    <div class="texto-contacto-footer">at.clienteJLO@visuall.com</div>
-                </div>
-                <div class="input-standard-wrapper">
-                    <a href="#" class="enlace-politicas-footer">Políticas de privacidad</a>
-                </div>
-            </div>
-
-            <!-- Redes sociales -->
-            <div class="seccion-redes-footer">
-                <div class="contenedor-redes">
-                    <div class="red-social-footer">
-                        <div class="icono-red-footer icono-facebook">FB</div>
-                        <div class="texto-red-footer texto-facebook">Facebook</div>
+        <div class="pie-pagina-contenido">
+            <div class="barra-navegacion-footer">
+                <div class="enlaces-pagina-footer">
+                    <div class="enlace-pagina-footer">
+                        <a href="#" class="texto-enlace-footer">Inicio</a>
                     </div>
-                    <div class="red-social-footer">
-                        <div class="icono-red-footer icono-instagram">IG</div>
-                        <div class="texto-red-footer texto-instagram">Instagram</div>
+                    <div class="enlace-pagina-footer">
+                        <a href="#" class="texto-enlace-footer">Nosotros</a>
                     </div>
-                    <div class="red-social-youtube">
-                        <div class="icono-red-footer icono-youtube">YT</div>
-                        <div class="texto-red-footer texto-youtube">Youtube</div>
+                    <div class="enlace-pagina-footer">
+                        <a href="#" class="texto-enlace-footer">Servicios</a>
                     </div>
-                    <div class="red-social-footer">
-                        <div class="icono-red-footer icono-twitter">TW</div>
-                        <div class="texto-red-footer texto-twitter">Twitter</div>
+                    <div class="enlace-pagina-footer">
+                        <a href="#" class="texto-enlace-footer">Productos</a>
+                    </div>
+                    <div class="enlace-pagina-footer">
+                        <a href="#" class="texto-enlace-footer">Contáctanos</a>
+                    </div>
+                    <div class="enlace-pagina-footer">
+                        <a href="#" class="texto-enlace-footer">Preguntas frecuentes</a>
                     </div>
                 </div>
             </div>
 
-            <!-- Certificaciones -->
-            <div class="seccion-certificaciones-footer">
-                <div class="titulo-certificaciones-footer">
-                    <div class="texto-certificaciones">Certificaciones y normativas</div>
+            <div class="contenido-footer">
+                <div class="logo-footer">
+                    <img id="logo-footer" src="../img/logo.png">
+                    <img id="logo-footer-desktop" src="../img/Logo500px.png">
                 </div>
-                <div class="marco-certificaciones">
-                    <div class="contenedor-certificaciones-footer">
-                        <div class="imagen-certificacion imagen-certificacion-placeholder">UNCP<br>Logo</div>
-                        <div class="imagen-certificacion imagen-certificacion-placeholder">CIDESI<br>Logo</div>
+                <div class="seccion-contacto-footer-desktop">
+                    <div class="contenedor-contacto">
+                        <div class="titulo-contacto-footer">Contáctanos</div>
+                        <div class="texto-contacto-footer">+51 954584523</div>
+                        <div class="texto-contacto-footer">+51 954584302</div>
+                        <div class="texto-contacto-footer">at.clienteCix@visuall.com</div>
+                        <div class="texto-contacto-footer">at.clienteJLO@visuall.com</div>
                     </div>
-                    <div class="contenedor-certificaciones-footer">
-                        <div class="imagen-certificacion imagen-certificacion-placeholder">INACAL<br>Logo</div>
-                        <div class="imagen-certificacion imagen-certificacion-placeholder">AIS<br>Logo</div>
+                    <div class="input-standard-wrapper">
+                        <a href="#" class="enlace-politicas-footer">Políticas de privacidad</a>
                     </div>
                 </div>
-            </div>
-
-            <!-- Suscripción -->
-            <div class="seccion-suscripcion-footer">
-                <div class="marco-suscripcion">
-                    <div class="contenedor-titulo-suscripcion">
-                        <div class="titulo-suscripcion-footer">Suscríbete a las notificaciones</div>
-                        <p class="descripcion-suscripcion-footer">Mantente actualizado con nuestras nuevas ofertas</p>
-                    </div>
-                    <div class="contenedor-formulario-suscripcion">
-                        <div class="campo-email-footer">
-                            <input type="email" class="placeholder-email" placeholder="Correo electrónico">
+                <div class="seccion-redes-footer">
+                    <div class="contenedor-redes">
+                        <div class="red-social-footer">
+                            <img class="texto-red-footer texto-facebook" src="../img/facebook-brands.svg"
+                                alt="Facebook">
+                            <span class="texto-social-footer">Facebook</span>
                         </div>
-                        <button class="boton-suscribirse-footer">
-                            <div class="texto-suscribirse">Suscribirse</div>
-                        </button>
+                        <div class="red-social-footer">
+                            <img class="icono-red-footer icono-instagram" src="../img/instagram-brands.svg"
+                                alt="Instagram">
+                            <span class="texto-social-footer">Instagram</span>
+                        </div>
+                        <div class="red-social-footer">
+                            <img class="icono-red-footer icono-youtube" src="../img/youtube-brands.svg" alt="Youtube">
+                            <span class="texto-social-footer">Youtube</span>
+                        </div>
+                        <div class="red-social-footer">
+                            <img class="icono-red-footer icono-x" src="../img/square-x-twitter-brands.svg" alt="X">
+                            <span class="texto-social-footer">X</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="seccion-certificaciones-footer-desktop">
+                    <div class="titulo-certificaciones-footer">
+                        <div class="texto-certificaciones">Certificaciones y normativas</div>
+                    </div>
+                    <div class="marco-certificaciones">
+                        <div class="contenedor-certificaciones-footer">
+                            <div class="imagen-certificacion imagen-certificacion-placeholder"></div>
+                            <div class="imagen-certificacion imagen-certificacion-placeholder"></div>
+                        </div>
+                        <div class="contenedor-certificaciones-footer">
+                            <div class="imagen-certificacion imagen-certificacion-placeholder"></div>
+                            <div class="imagen-certificacion imagen-certificacion-placeholder"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="seccion-contacto-footer">
+                    <div class="input-standard-wrapper">
+                        <a href="#" class="enlace-politicas-footer">Políticas de privacidad</a>
+                    </div>
+                </div>
+                <div class="seccion-suscripcion-footer">
+                    <div class="marco-suscripcion">
+                        <div class="contenedor-titulo-suscripcion">
+                            <div class="titulo-suscripcion-footer">Suscríbete a las notificaciones</div>
+                            <p class="descripcion-suscripcion-footer">Mantente actualizado con nuestras nuevas ofertas
+                            </p>
+                        </div>
+                        <div class="contenedor-formulario-suscripcion">
+                            <div class="campo-email-footer">
+                                <input type="email" class="placeholder-email" placeholder="Correo electrónico">
+                            </div>
+                            <button class="boton-suscribirse-footer">
+                                <div class="texto-suscribirse">Suscribirse</div>
+                            </button>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
 
-        <!-- Derechos reservados -->
         <div class="contenedor-derechos-footer">
             <p class="texto-derechos-footer">® Todos los derechos reservados</p>
             <p class="texto-empresa-footer">VisuAll S.A.C. - USAT, Chiclayo, Perú</p>
         </div>
     </footer>
 
+    <!-- Scripts -->
+    <script src="../js/mis_pedidos.js"></script>
 </body>
+
 </html>
