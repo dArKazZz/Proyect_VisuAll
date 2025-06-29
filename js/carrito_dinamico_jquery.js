@@ -301,6 +301,11 @@ class CarritoDinamico {
             // Animación de eliminación
             $fila.addClass('producto-eliminando');
 
+            gsap.fromTo($fila,
+                { scale: 1 },
+                { scale: 0.5, duration: 0.5, repeat: 1, ease: 'power1.inOut' }
+            );
+
             setTimeout(() => {
                 localStorage.removeItem(id.toString());
                 this.cargarCarrito();

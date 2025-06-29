@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../../css/globalcopy.css">
-    <link rel="stylesheet" href="../../css/ex1_simulador.css">
+    <link rel="stylesheet" href="../css/globalcopy.css">
+    <link rel="stylesheet" href="../css/ex1_simulador.css">
 
     <title>Carrito | VisuAll</title>
 </head>
@@ -37,58 +37,63 @@
 
     <header id="encabezado-sitio">
         <div class="encabezado-principal">
-            <img src="../../img/ico-menu-hamburguesa.png" alt="Menú" class="menu-hamburguesa">
+            <button id="abrir" class="abrir-menu">
+                <img src="../img/ico-menu-hamburguesa.png" alt="Menú" class="menu-hamburguesa">
+            </button>
             <div class="contenedor-logo">
-                <img src="../../img/logo.png" alt="Logo VisuAll" id="logo-imagen">
+                <img src="../img/logo.png" alt="Logo VisuAll" id="logo-imagen">
             </div>
             <div class="acciones-encabezado">
                 <div class="barra-busqueda" id="barra-busqueda-grande">
                     <div class="contenedor-busqueda">
                         <input type="text" id="campo-busqueda" placeholder="Buscar productos...">
                         <button type="submit" id="boton-buscar-search-grande">
-                            <img src="../../img/ico-lupa.png" alt="Buscar" class="icono">
+                            <img src="../img/ico-lupa.png" alt="Buscar" class="icono">
                         </button>
                     </div>
                 </div>
                 <div class="botones-accion">
                     <button id="boton-buscar" class="boton-accion">
-                        <img src="../../img/ico-lupa.png" alt="Buscar" class="icono">
+                        <img src="../img/ico-lupa.png" alt="Buscar" class="icono">
                     </button>
                     <button id="boton-idioma" class="boton-accion">
-                        <img src="../../img/ico-idioma.png" alt="Idioma" class="icono">
+                        <img src="../img/ico-idioma.png" alt="Idioma" class="icono">
                         <span class="texto-boton">Idioma</span>
                     </button>
                     <button id="boton-carrito" class="boton-accion">
-                        <img src="../../img/ico-carrito.png" alt="Carrito" class="icono">
+                        <img src="../img/ico-carrito.png" alt="Carrito" class="icono">
                         <span class="texto-boton">Carrito</span>
                         <span id="cantidad-carrito">0</span>
                     </button>
                     <button id="boton-cuenta" class="boton-accion">
-                        <img src="../../img/ico-perfil.png" alt="Cuenta" class="icono">
+                        <img src="../img/ico-perfil.png" alt="Cuenta" class="icono">
                         <span class="texto-boton">Cuenta</span>
                     </button>
                 </div>
             </div>
         </div>
-        <nav class="navegacion-principal">
-            <ul class="lista-navegacion">
+        <nav class="navegacion-principal nav" id="nav">
+            <button class="cerrar-menu" id="cerrar">
+                <img src="../img/ico-menu-hamburguesa-cerrar.png" alt="Icono de cerrar menú">
+            </button>
+            <ul class="lista-navegacion nav-list">
                 <li class="elemento-navegacion">
                     <a href="#" id="todas-categorias" class="enlace-navegacion">Todas las categorías</a>
                 </li>
                 <li class="elemento-navegacion">
-                    <a href="../home.html" class="enlace-navegacion">Inicio</a>
+                    <a href="home.html" class="enlace-navegacion">Inicio</a>
                 </li>
                 <li class="elemento-navegacion">
-                    <a href="../nosotros.html" class="enlace-navegacion">Nosotros</a>
+                    <a href="nosotros.html" class="enlace-navegacion">Nosotros</a>
                 </li>
                 <li class="elemento-navegacion">
-                    <a href="../servicios.html" class="enlace-navegacion">Servicios</a>
+                    <a href="servicios.html" class="enlace-navegacion">Servicios</a>
                 </li>
                 <li class="elemento-navegacion">
-                    <a href="../productos.html" class="enlace-navegacion">Productos</a>
+                    <a href="productos.html" class="enlace-navegacion">Productos</a>
                 </li>
                 <li class="elemento-navegacion">
-                    <a href="../contactanos.html" class="enlace-navegacion">Contáctanos</a>
+                    <a href="contactanos.html" class="enlace-navegacion">Contáctanos</a>
                 </li>
                 <li class="elemento-navegacion">
                     <a href="#" class="enlace-navegacion">Preguntas frecuentes</a>
@@ -119,10 +124,10 @@
                 <!-- ÁREA: imágenes -->
                 <div class="simulador-imagenes">
                     <div class="imagen-box img-c-original">
-                        <img id="img-original" src="../../img/flor.jpg" alt="Original">
+                        <img id="img-original" src="../img/flor.jpg" alt="Original">
                     </div>
                     <div class="imagen-box img-c-simulada">
-                        <img id="img-simulada" src="../../img/flor.jpg" alt="Simulada">
+                        <img id="img-simulada" src="../img/flor.jpg" alt="Simulada">
                     </div>
                 </div>
 
@@ -213,8 +218,8 @@
 
             <div class="contenido-footer">
                 <div class="logo-footer">
-                    <img id="logo-footer" src="../../img/logo.png">
-                    <img id="logo-footer-desktop" src="../../img/Logo500px.png">
+                    <img id="logo-footer" src="../img/logo.png">
+                    <img id="logo-footer-desktop" src="../img/Logo500px.png">
                 </div>
                 <div class="seccion-contacto-footer-desktop">
                     <div class="contenedor-contacto">
@@ -232,22 +237,21 @@
                 <div class="seccion-redes-footer">
                     <div class="contenedor-redes">
                         <div class="red-social-footer">
-                            <img class="texto-red-footer texto-facebook" src="../../img/facebook-brands.svg"
+                            <img class="texto-red-footer texto-facebook" src="../img/facebook-brands.svg"
                                 alt="Facebook">
                             <span class="texto-social-footer">Facebook</span>
                         </div>
                         <div class="red-social-footer">
-                            <img class="icono-red-footer icono-instagram" src="../../img/instagram-brands.svg"
+                            <img class="icono-red-footer icono-instagram" src="../img/instagram-brands.svg"
                                 alt="Instagram">
                             <span class="texto-social-footer">Instagram</span>
                         </div>
                         <div class="red-social-footer">
-                            <img class="icono-red-footer icono-youtube" src="../../img/youtube-brands.svg"
-                                alt="Youtube">
+                            <img class="icono-red-footer icono-youtube" src="../img/youtube-brands.svg" alt="Youtube">
                             <span class="texto-social-footer">Youtube</span>
                         </div>
                         <div class="red-social-footer">
-                            <img class="icono-red-footer icono-x" src="../../img/square-x-twitter-brands.svg" alt="X">
+                            <img class="icono-red-footer icono-x" src="../img/square-x-twitter-brands.svg" alt="X">
                             <span class="texto-social-footer">X</span>
                         </div>
                     </div>
@@ -304,13 +308,17 @@
 
     <!-- -------------------- SCRIPTS -------------------- -->
 
-    <script src="../../js/jquery-3.7.1.min.js"></script>
-    <script src="../../js/gsap.min.js"></script>
+    <script src="../js/jquery-3.7.1.min.js"></script>
+    <script src="../js/gsap.min.js"></script>
+    <script src="../js/animaciones_generales.js"></script>
+    
+    <script src="../js/navegacion_comun.js"></script>
+    <script src="../js/menu_hamburguesa.js"></script>
+    
+    <script src="../js/cargar_cantidad_carrito.js"></script>
 
-    <script src="../../js/animaciones_generales.js"></script>
-
-    <script src="../../js/ex1_simulador.js"></script>
-    <script src="../../js/navegacion_comun.js"></script>
+    <script src="../js/ex1_simulador.js"></script>
+    <script src="../js/navegacion_comun.js"></script>
 
 
 </body>
