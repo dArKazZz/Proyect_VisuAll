@@ -77,7 +77,8 @@ $(function () {
         animarViajeProducto($img);
     });
 
-    $('.boton-agregar-carrito').on('click', function () {
+    $('.boton-agregar-carrito').on('click', function (e) {
+        e.stopPropagation();
         const $producto = $(this).closest('.tarjeta-producto');
         const idSeq = $producto.attr('data-id');
         agregarProducto(idSeq, 1);
@@ -100,5 +101,19 @@ $(function () {
             if (cantidad > 1) $cantidad.text(cantidad - 1);
         });
     });
+
+
+    $('.tarjeta-producto').on('click', function () {
+        const id = $(this).data('id');
+        console.log(id);
+        const src = $(this).data('src');
+        console.log(src);
+        if (src) {
+            window.location.href = src;
+        } else {
+            console.warn('Esta tarjeta no tiene data-src');
+        }
+    });
+
 
 });

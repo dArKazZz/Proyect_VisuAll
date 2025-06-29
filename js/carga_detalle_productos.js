@@ -58,6 +58,8 @@ $(function () {
                 const prodSeq = productos.find(p => p.id === idSeq);
                 if (!prodSeq) return console.error(`Producto id=${id} no existe`);
 
+                $(this).attr('data-src', prodSeq.src);
+
                 $(this).find('.nombre-producto').text(prodSeq.nombre);
                 $(this).find('.precio-producto').text(`S/. ${prodSeq.precio}`);
                 $(this).find('.calificacion-producto').text(prodSeq.calificacion);
