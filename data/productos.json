@@ -253,7 +253,7 @@
     "color": "Negro",
     "material": "Fibra de carbono",
     "imagenes": [
-      "/Proyect_VisuAll/img/productos/producto_b_baston1_a.avif"
+      "/Proyect_VisuAll/img/productos/producto_b_baston1_b.avif"
     ],
     "descripcion": "Bastón de última generación con tecnología infrarroja para detección temprana de obstáculos.",
     "comentarios": []
@@ -301,7 +301,7 @@
     "color": "Blanco/rojo/blanco",
     "material": "Aluminio",
     "imagenes": [
-      "/Proyect_VisuAll/img/productos/producto_b_baston1_a.avif"
+      "/Proyect_VisuAll/img/productos/producto_b_baston1_c.avif"
     ],
     "descripcion": "Bastón telescópico con altura ajustable mediante sistema de resorte y punta de goma antideslizante.",
     "comentarios": []
