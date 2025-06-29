@@ -345,7 +345,7 @@
     padding: 0 30px;
 }
 
-button{
+button {
     cursor: pointer;
 }
 
@@ -460,7 +460,7 @@ main {
 
 
 
-.imagen-producto img{
+.imagen-producto img {
     width: 100%;
     /* border: 1px solid #333; */
 }
