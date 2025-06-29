@@ -56,7 +56,7 @@ body{
     align-self: stretch;
     /* Sombra y borde redondo */
     /* Le quito de momento porque con el swiper se ve raro*/
-    /*box-shadow: 0 0 10px rgba(0, 0, 0, .25);*/
+    /*box-shadow: var(--shadow-modal);*/
     border-radius: 9px;
     border: 0.5px solid #AAAAAA;
     /* Altura del carrusel */

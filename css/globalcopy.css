@@ -1,4 +1,31 @@
 /* globalcopy.css */
+
+/* Unified Box Shadow System */
+:root {
+    /* Standard box shadows */
+    --shadow-light: 0 1px 3px rgba(0, 0, 0, 0.1);
+    --shadow-medium: 0 2px 4px rgba(0, 0, 0, 0.1);
+    --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.1);
+    --shadow-elevated: 0 4px 15px rgba(0, 0, 0, 0.1);
+    --shadow-modal: 0 0 10px rgba(0, 0, 0, 0.25);
+    --shadow-navigation: 2px 0 5px rgba(0, 0, 0, 0.1);
+
+    /* Hover states */
+    --shadow-hover: 0 4px 15px rgba(0, 0, 0, 0.15);
+
+    /* Inset shadows */
+    --shadow-inset: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+    --shadow-inset-brand: inset 0 1px 3px rgba(245, 166, 35, 0.2);
+
+    /* Button shadows */
+    --shadow-button-primary: 0 4px 10px rgba(245, 166, 35, 0.3);
+    --shadow-button-secondary: 0 4px 10px rgba(44, 45, 47, 0.3);
+    --shadow-button-danger: 0 4px 10px rgba(160, 45, 34, 0.3);
+
+    /* Focus state */
+    --shadow-focus: 0 0 0 2px rgba(255, 255, 255, 0.1);
+}
+
 *,
 *::before,
 *::after {
@@ -93,7 +120,7 @@ main {
         display: flex;
         flex-direction: column;
         overflow-y: auto;
-        box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+        box-shadow: var(--shadow-navigation);
     }
 
     .navegacion-principal {

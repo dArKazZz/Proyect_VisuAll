@@ -141,7 +141,7 @@
     .seccion-configuracion {
         align-self: stretch;
         padding: 16px;
-        box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+        box-shadow: var(--shadow-medium);
         border-radius: 8px;
         border: 0.5px solid #AAAAAA;
         display: flex;
@@ -440,7 +440,7 @@
     .seccion-configuracion {
         align-self: stretch;
         padding: 20px;
-        box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+        box-shadow: var(--shadow-medium);
         border-radius: 10px;
         border: 0.5px solid #AAAAAA;
         display: flex;
@@ -583,7 +583,7 @@
     .boton-cerrar-cuenta:hover {
         background: #E63939;
         transform: translateY(-2px);
-        box-shadow: 0 4px 10px rgba(255, 68, 68, 0.3);
+        box-shadow: var(--shadow-button-danger);
     }
 }
 
@@ -669,7 +669,7 @@
 
     .sidebar-perfil:hover {
         transform: translateY(-2px);
-        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        box-shadow: var(--shadow-elevated);
     }
 
     .info-usuario {
@@ -752,7 +752,7 @@
     .seccion-configuracion {
         align-self: stretch;
         padding: 30px;
-        box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+        box-shadow: var(--shadow-medium);
         border-radius: 8px;
         border: 0.5px solid #AAAAAA;
         display: flex;
@@ -764,7 +764,7 @@
 
     .seccion-configuracion:hover {
         transform: translateY(-2px);
-        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+        box-shadow: var(--shadow-hover);
     }
 
     .titulo-seccion {
@@ -944,7 +944,7 @@
     .boton-cerrar-cuenta:hover {
         background: #8a2419;
         transform: translateY(-2px);
-        box-shadow: 0 4px 10px rgba(160, 45, 34, 0.3);
+        box-shadow: var(--shadow-button-danger);
     }
 }
 

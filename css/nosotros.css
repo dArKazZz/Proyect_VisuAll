@@ -63,7 +63,7 @@ main {
 .nosotros-info {
     border: .5px solid #aaa;
     border-radius: 8px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, .25);
+    box-shadow: var(--shadow-modal);
     display: flex;
     flex-direction: column;
     overflow: hidden;
@@ -137,7 +137,7 @@ main {
     border: .5px solid #aaa;
     border-radius: 8px;
     /* box-shadow: 0 2px 8px rgba(0,0,0,0.1); */
-    box-shadow: 0 0 10px rgba(0, 0, 0, .25);
+    box-shadow: var(--shadow-modal);
     border-radius: 8px;
     
     padding: 20px;
@@ -157,7 +157,7 @@ main {
   margin-bottom: 16px;
   /* opcional: un ligero borde blanco */
   border: 3px solid #fff;
-  box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+  box-shadow: var(--shadow-light);
 }
 
 /* Nombre */
