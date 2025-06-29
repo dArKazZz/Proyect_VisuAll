@@ -310,19 +310,19 @@
         display: flex;
         flex-direction: column;
         align-items: flex-start;
-        gap: 15px;
+        gap: 20px;
         box-sizing: border-box;
     }
 
     /* Barra de navegación atrás - Tablet */
     .barra-retroceso {
         align-self: stretch;
-        height: 43px;
-        padding: 10px 0;
+        height: 50px;
+        padding: 12px 0;
         display: flex;
         justify-content: flex-start;
         align-items: center;
-        gap: 10px;
+        gap: 12px;
     }
 
     .boton-retroceso {
@@ -331,39 +331,39 @@
         cursor: pointer;
         display: flex;
         align-items: center;
-        gap: 10px;
+        gap: 12px;
         color: black;
-        font-size: 15px;
+        font-size: 18px;
         font-weight: 300;
     }
 
     .icono-retroceso {
         color: black;
-        font-size: 32px;
+        font-size: 36px;
         font-weight: 700;
     }
 
-    /* Contenedor principal con sidebar y contenido - Tablet */
+    /* Contenedor principal con sidebar y contenido - Tablet (como mobile) */
     .contenedor-perfil-contenido {
         align-self: stretch;
         display: flex;
+        flex-direction: column;
         justify-content: flex-start;
         align-items: stretch;
         gap: 20px;
     }
 
-    /* Sidebar de perfil - Tablet */
+    /* Sidebar de perfil - Tablet (como mobile pero más grande) */
     .sidebar-perfil {
-        width: 280px;
+        width: 100%;
         padding: 24px;
         background: #E0F0EF;
-        border-radius: 8px;
+        border-radius: 10px;
         display: flex;
         flex-direction: column;
         justify-content: flex-start;
         align-items: center;
-        gap: 18px;
-        align-self: stretch;
+        gap: 20px;
         box-sizing: border-box;
     }
 
@@ -377,46 +377,52 @@
     }
 
     .foto-perfil {
-        width: 120px;
-        height: 120px;
-        border-radius: 80px;
+        width: 100px;
+        height: 100px;
+        border-radius: 50px;
     }
 
     .nombre-usuario {
         align-self: stretch;
         text-align: center;
         color: black;
-        font-size: 20px;
+        font-size: 22px;
         font-weight: 700;
         margin: 0;
     }
 
-    /* Menú de perfil - Tablet */
+    /* Menú de perfil - Tablet (como mobile) */
     .menu-perfil {
         align-self: stretch;
         display: flex;
-        flex-direction: column;
-        justify-content: flex-start;
-        align-items: flex-start;
-        gap: 8px;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
     }
 
     .item-menu {
-        align-self: stretch;
-        height: 35px;
-        padding: 0 10px;
+        height: 40px;
+        padding: 0 16px;
         display: flex;
-        justify-content: flex-start;
+        justify-content: center;
         align-items: center;
         text-decoration: none;
         color: black;
-        font-size: 18px;
+        font-size: 16px;
         font-weight: 400;
-        border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+        border: 1px solid rgba(0, 0, 0, 0.1);
+        border-radius: 6px;
+        background: white;
+        box-sizing: border-box;
+        min-width: 100px;
     }
 
     .item-menu.activo {
         font-weight: 700;
+        background: white;
+        border-color: #333;
     }
 
     /* Contenido principal de privacidad - Tablet */
@@ -426,16 +432,16 @@
         flex-direction: column;
         justify-content: flex-start;
         align-items: flex-start;
-        gap: 15px;
+        gap: 20px;
         align-self: stretch;
     }
 
     /* Secciones de configuración - Tablet */
     .seccion-configuracion {
         align-self: stretch;
-        padding: 24px;
+        padding: 20px;
         box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
-        border-radius: 8px;
+        border-radius: 10px;
         border: 0.5px solid #AAAAAA;
         display: flex;
         flex-direction: column;
@@ -448,7 +454,7 @@
         align-self: stretch;
         padding: 16px 0;
         color: black;
-        font-size: 20px;
+        font-size: 22px;
         font-weight: 700;
         margin: 0;
         display: flex;
@@ -465,24 +471,25 @@
         flex-direction: column;
         justify-content: center;
         align-items: flex-start;
-        gap: 18px;
+        gap: 20px;
     }
 
     .item-permiso {
         align-self: stretch;
         display: flex;
         justify-content: space-between;
-        align-items: center;
+        align-items: flex-start;
         gap: 16px;
     }
 
     .toggle-permiso {
-        width: 22px;
-        height: 22px;
+        width: 24px;
+        height: 24px;
         background: white;
         border: 2px solid #ccc;
         border-radius: 4px;
         flex-shrink: 0;
+        margin-top: 4px;
         position: relative;
         cursor: pointer;
         transition: all 0.3s ease;
@@ -500,20 +507,18 @@
     .toggle-permiso::before {
         content: '';
         position: absolute;
-        width: 9px;
-        height: 5px;
-        border: 2px solid white;
-        border-top: none;
-        border-right: none;
         top: 50%;
         left: 50%;
-        transform: translate(-50%, -60%) rotate(-45deg);
-        opacity: 0;
-        transition: opacity 0.3s ease;
+        transform: translate(-50%, -50%) scale(0);
+        width: 8px;
+        height: 8px;
+        background: white;
+        border-radius: 2px;
+        transition: transform 0.3s ease;
     }
 
     .toggle-permiso:checked::before {
-        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
     }
 
     .info-permiso {
@@ -527,28 +532,20 @@
 
     .titulo-permiso {
         align-self: stretch;
-        padding: 0 16px;
         color: black;
         font-size: 18px;
         font-weight: 600;
-        margin: 0;
         line-height: 1.3;
         cursor: pointer;
-        transition: color 0.3s ease;
-    }
-
-    .titulo-permiso:hover {
-        color: #333;
     }
 
     .descripcion-permiso {
         align-self: stretch;
-        padding: 0 16px;
-        color: black;
-        font-size: 14px;
-        font-weight: 300;
-        margin: 0;
+        color: #666;
+        font-size: 16px;
+        font-weight: 400;
         line-height: 1.4;
+        margin: 0;
     }
 
     /* Sección de cerrar cuenta - Tablet */
@@ -558,40 +555,35 @@
         display: flex;
         flex-direction: column;
         justify-content: flex-start;
-        align-items: flex-end;
-        gap: 18px;
+        align-items: flex-start;
+        gap: 16px;
     }
 
     .advertencia-cuenta {
         align-self: stretch;
-        padding: 0 16px;
-        color: black;
+        color: #666;
         font-size: 16px;
-        font-weight: 300;
-        margin: 0;
+        font-weight: 400;
         line-height: 1.4;
-    }
-
-    .advertencia-cuenta strong {
-        font-weight: 600;
+        margin: 0;
     }
 
     .boton-cerrar-cuenta {
-        width: 160px;
-        height: 40px;
-        padding: 10px 20px;
-        background: #A02D22;
+        padding: 12px 24px;
+        background: #FF4444;
         border: none;
-        border-radius: 4px;
+        border-radius: 6px;
         color: white;
-        font-size: 15px;
+        font-size: 16px;
         font-weight: 600;
         cursor: pointer;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        white-space: nowrap;
-        box-sizing: border-box;
+        transition: all 0.3s ease;
+    }
+
+    .boton-cerrar-cuenta:hover {
+        background: #E63939;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 10px rgba(255, 68, 68, 0.3);
     }
 }
 
