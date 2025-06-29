@@ -184,43 +184,45 @@
                     <div class="contenido_detalles_especificos_pago">
 
                         <div class="tipos_de_pago_z">
-                            <div class="envio">
-                                <button class="envio_btn">
-                                    <p class="btn_texto1">Envíamelo</p>
-                                    <p class="btn_texto2">Costo adicional</p>
+                            <div class="met_pag_cont">
+                                <button class="tarjeta_btn">
+                                    <img src="../img/mp1.png" alt="" class="img_pago">
                                 </button>
 
                             </div>
-                            <div class="recoger_tienda">
-                                <button class="recoger_btn">
-                                    <p class="btn_texto1">Recoger en tienda</p>
-                                    <p class="btn_texto2">Gratis</p>
+                            <div class="met_pag_cont">
+                                <button class="yape_plin_btn">
+                                    <img src="../img/mp2.png" alt="" class="img_pago">
                                 </button>
                             </div>
-                            <div class="recoger_tienda">
-                                <button class="recoger_btn">
-                                    <p class="btn_texto1">Recoger en tienda</p>
-                                    <p class="btn_texto2">Gratis</p>
+                            <div class="met_pag_cont">
+                                <button class="apple_pay_btn">
+                                    <img src="../img/mp3.png" alt="" class="img_pago">
                                 </button>
                             </div>
                         </div>
 
                         <div class="datos_tarjeta">
-                            <label for="">Tarjeta</label>
-                            <input type="text">
+                            <div class="juntar">
+                                <div>
+                                    <label for="">Tarjeta</label>
+                                    <input type="text">
+                                </div>
+                                <div>
+                                    <label for="fecha_expiracion">Fecha de expiración:</label>
+                                    <input type="text" id="fecha_expiracion" placeholder="MM/AA">
+                                </div>
+                                <div>
+                                    <label for="cvv">CVV:</label>
+                                    <input type="text" id="cvv" placeholder="123">
+                                </div>
+                            </div>
 
-                            <label for="fecha_expiracion">Fecha de expiración:</label>
-                            <input type="text" id="fecha_expiracion" placeholder="MM/AA">
-
-                            <label for="cvv">CVV:</label>
-                            <input type="text" id="cvv" placeholder="123">
-
-                            <label>
-                                <input type="checkbox" id="facturacion" class="check_cajita">
-                                Usar dirección de entrega como dirección de facturación
-                            </label>
                         </div>
-
+                        <label>
+                            <input type="checkbox" id="facturacion" class="check_cajita">
+                            Usar dirección de entrega como dirección de facturación
+                        </label>
 
                     </div>
 

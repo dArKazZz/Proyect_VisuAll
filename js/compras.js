@@ -18,7 +18,8 @@ recogerBtn.addEventListener('click', ocultarEnvioOpciones);
 envioBtn.addEventListener('click', mostrarEnvioOpciones);
 
 // Diseño al momento de seleccionar
-const botones = document.querySelectorAll('.tipos_de_envio button');
+//======================================================
+const botones = document.querySelectorAll('.tipos_de_envio button, .tipos_de_pago_z button');
 
 botones.forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -30,9 +31,6 @@ botones.forEach((btn) => {
     });
 });
 
-
-
-
 /*
     FIN OCULTAR DATOS DE DELIVERY
 */
@@ -40,7 +38,39 @@ botones.forEach((btn) => {
 /*
     INICIO OCULTAR DATOS DE PAGO
 */
+document.addEventListener('DOMContentLoaded', function () {
 
+    // 1. Obtener referencias a los elementos HTML
+    //    Usamos 'const' porque estas referencias no cambiarán.
+    const tarjetaBtn = document.querySelector('.tarjeta_btn');
+    const yapePlinBtn = document.querySelector('.yape_plin_btn');
+    const applePayBtn = document.querySelector('.apple_pay_btn');
+    const datosTarjeta = document.querySelector('.datos_tarjeta');
+
+    function mostrarDatosTarjeta() {
+        datosTarjeta.style.display = 'block'; // O 'flex' si usas flexbox
+    }
+
+    function ocultarDatosTarjeta() {
+        datosTarjeta.style.display = 'none';
+    }
+
+    if (tarjetaBtn) { // Verificamos que el botón exista antes de añadir el evento
+        tarjetaBtn.addEventListener('click', mostrarDatosTarjeta);
+    }
+
+    if (yapePlinBtn) {
+        yapePlinBtn.addEventListener('click', ocultarDatosTarjeta);
+    }
+
+    if (applePayBtn) {
+        applePayBtn.addEventListener('click', ocultarDatosTarjeta);
+    }
+
+    if (tarjetaBtn && datosTarjeta) {
+        mostrarDatosTarjeta();
+    }
+});
 /*
     FIN  OCULTAR DATOS DE PAGO
 */
