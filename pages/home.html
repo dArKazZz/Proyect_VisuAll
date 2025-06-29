@@ -232,16 +232,16 @@
 
         </div>
 
-        <!--Contenido del home / Servicios
+        <!--Contenido del home / Página interactivas
             =============================================== 
         -->
-        <div class="contenedor-productos-destacados">
+        <div class="contenedor-productos-destacados contenedor_pag_interactivas">
             <p class="productos-destacados-titulo subtitle">PRUEBA ESTAS PÁGINAS INTERACTIVAS</p>
-            <div class="contenedor-productos-destacados-interno contenedor">
-                <div class="productos-destacados swiper-wrapper">
+            <div class="contenedor-productos-destacados-interno contenedor contenedor_pag_interactivas_interno">
+                <div class="productos-destacados2 swiper-wrapper">
 
                     <div class="producto-destacado swiper-slide">
-                        <div class="producto-destacado-img image">
+                        <div class="producto-destacado-img image pag_interactiva_img">
                             <img src="../img/recursos/ex1_simulador.avif" alt="">
                         </div>
                         <button class="producto-destacado-boton" onclick="location.href='ex1_simulador.html'"
@@ -406,6 +406,35 @@
             <p class="texto-empresa-footer">VisuAll S.A.C. - USAT, Chiclayo, Perú</p>
         </div>
     </footer>
+
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="call_to_action" id="callToActionModal">
+            <img src="../img/cta1.png" alt="Imagen superior" class="top_overlay_image">
+            <div class="contenido_call_to_action">
+                <div class="header_cta">
+                    <h1>¡REGÍSTRATE EN VISUALL!</h1>
+                    <button class="close_btn" id="closeModalBtn">X</button>
+                </div>
+                <div class="content_cta">
+                    <div class="discount_section">
+                        <p>Regístrate en VisuAll y obtén un descuento por tu primera compra</p>
+                        <div class="discount_circle">
+                            -50%
+                        </div>
+                    </div>
+                    <div class="text_section">
+                        <img src="../img/cta2.png" alt="oferta de producto" class="img_cta1">
+                    </div>
+                </div>
+                <div class="footer_cta">
+                    <p>50% de descuento en tu primera compra</p>
+                    <button class="register_btn">Registrarse</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
     <!-- 
     FIN - FOOTER
     ===========================================================================================

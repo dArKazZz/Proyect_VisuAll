@@ -1,49 +1,81 @@
-/* Inicializando Swiper (lo uso para el Carrusel) */
-var swiper = new Swiper(".swiper", {
-    slidesPerView: 1,
-    loop: true,
-    autoplay: {
-        delay: 5000, // Cambia de slide cada 3 segundos (3000 ms)
-        disableOnInteraction: false, // Para que siga deslizando después de una interacción del usuario
-    },
-    pagination: {
-        el: ".swiper-pagination",
-        clickable: true,
-    },
-    navigation: {
-        nextEl: ".swiper-button-next",
-        prevEl: ".swiper-button-prev",
-    },
-});
+// Espera a que el DOM esté completamente cargado antes de ejecutar el script
+document.addEventListener('DOMContentLoaded', function () {
 
-//CATEGORÍAS DE PRODUCTOS DESTACADOS
-const swiper2 = new Swiper('.contenedor-productos-destacados-interno', {
-    loop: true,
-    //Pagination
-    pagination: {
-        el: '.swiper-pagination',
-        clickable: true,
-        dynamicBullets: true,
-    },
+    // --- Lógica para el Modal Call to Action ---
+    const modalOverlay = document.getElementById('modalOverlay');
+    const closeModalBtn = document.getElementById('closeModalBtn');
 
-    // Navigation arrows
-    navigation: {
-        nextEl: '.swiper-button-next',
-        prevEl: '.swiper-button-prev',
-    },
+    // Muestra el modal y deshabilita el scroll del body
+    function showModal() {
+        modalOverlay.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+    }
 
-    breakpoints: {
-        0: {
-            slidesPerView: 1,
+    // Oculta el modal y restaura el scroll del body
+    function hideModal() {
+        modalOverlay.classList.add('hidden');
+        document.body.style.overflow = '';
+    }
+
+    // Muestra el modal al cargar la página
+    showModal();
+
+    // Cierra el modal al hacer clic en el botón 'X'
+    closeModalBtn.addEventListener('click', hideModal);
+
+    // Cierra el modal con la tecla 'Escape'
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && !modalOverlay.classList.contains('hidden')) {
+            hideModal();
+        }
+    });
+
+    // --- Inicialización de Swiper para Carruseles ---
+
+    // Carrusel Principal (contenido_home)
+    const swiperHome = new Swiper(".mySwiper", { 
+        slidesPerView: 1,
+        loop: true,
+        autoplay: {
+            delay: 5000,
+            disableOnInteraction: false,
         },
-        768: {
-            slidesPerView: 2,
+        pagination: {
+            el: ".swiper-pagination",
+            clickable: true,
         },
-        1024: {
-            slidesPerView: 3,
+        navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
         },
-    },
+    });
 
-    spaceBetween: 60,
+    // Carrusel de Categorías de Productos Destacados
+    const swiperCategories = new Swiper('.contenedor-productos-destacados-interno', {
+        loop: true,
+        pagination: {
+            el: '.swiper-pagination',
+            clickable: true,
+            dynamicBullets: true,
+        },
+        navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+        },
+        breakpoints: {
+            0: {
+                slidesPerView: 1,
+            },
+            768: {
+                slidesPerView: 2,
+            },
+            1024: {
+                slidesPerView: 3,
+            },
+        },
+        spaceBetween: 60,
+    });
+
+    
 
 });
