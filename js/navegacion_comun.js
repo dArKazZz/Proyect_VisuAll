@@ -22,15 +22,61 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    // Configurar botón atrás
-    const botonRetroceso = document.querySelector('.boton-retroceso');
-    if (botonRetroceso) {
-        botonRetroceso.addEventListener('click', function () {
-            if (window.history.length > 1) {
-                window.history.back();
-            } else {
-                window.location.href = homePath;
+    // Función universal para manejar el botón atrás
+    function manejarBotonAtras() {
+        if (window.history.length > 1) {
+            window.history.back();
+        } else {
+            window.location.href = homePath;
+        }
+    }
+
+    // Configurar todos los botones atrás posibles con selectores más específicos
+    const selectoresBotonesAtras = [
+        '.boton-retroceso',
+        '.btn-atras', 
+        '.boton-atras',
+        'button[onclick*="history.back"]',
+        'button[onclick*="home.html"]',
+        'a[onclick*="history.back"]',
+        'a[onclick*="home.html"]'
+    ];
+    
+    selectoresBotonesAtras.forEach(selector => {
+        const botones = document.querySelectorAll(selector);
+        botones.forEach(boton => {
+            // Remover cualquier onclick existente
+            boton.removeAttribute('onclick');
+            
+            // Remover listeners previos si existen
+            boton.replaceWith(boton.cloneNode(true));
+            
+            // Obtener el botón actualizado después del clonado
+            const botonActualizado = document.querySelector(selector);
+            if (botonActualizado) {
+                botonActualizado.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    manejarBotonAtras();
+                });
             }
         });
-    }
+    });
+
+    // También manejar cualquier elemento que contenga texto "Atrás" o "←"
+    const posiblesBotonesAtras = document.querySelectorAll('button, a');
+    posiblesBotonesAtras.forEach(elemento => {
+        const texto = elemento.textContent.trim();
+        if ((texto.includes('Atrás') || texto.includes('←') || texto.includes('Volver')) && 
+            !elemento.hasAttribute('data-navigation-configured')) {
+            
+            // Remover onclick si existe
+            elemento.removeAttribute('onclick');
+            
+            elemento.addEventListener('click', function(e) {
+                e.preventDefault();
+                manejarBotonAtras();
+            });
+            elemento.setAttribute('data-navigation-configured', 'true');
+        }
+    });
 });
