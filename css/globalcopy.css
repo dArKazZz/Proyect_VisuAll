@@ -471,12 +471,12 @@ main {
             background: linear-gradient(135deg, rgba(245, 166, 35, 0.15), rgba(245, 166, 35, 0.25));
             transform: translateY(-1px);
         }
-        
+
         #boton-carrito:hover #cantidad-carrito {
             background-color: #FFB84D;
             transform: scale(1.05);
         }
-        
+
         #boton-carrito:active {
             transform: translateY(0);
         }
