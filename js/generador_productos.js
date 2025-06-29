@@ -25,41 +25,41 @@ document.addEventListener('DOMContentLoaded', function () {
 
     categoriaFiltro = obtenerCategoriaActual();
 
-    // Función para crear una tarjeta de producto
-    function crearTarjetaProducto(producto) {
-        const tarjeta = document.createElement('div');
-        tarjeta.className = 'tarjeta-producto';
-        tarjeta.setAttribute('data-id', producto.id);
-        tarjeta.setAttribute('data-marca', producto.marca.toLowerCase());
-        tarjeta.setAttribute('data-precio', producto.precio);
-        tarjeta.setAttribute('data-color', producto.color || '');
-        tarjeta.setAttribute('data-material', producto.material || '');
+    // // Función para crear una tarjeta de producto
+    // function crearTarjetaProducto(producto) {
+    //     const tarjeta = document.createElement('div');
+    //     tarjeta.className = 'tarjeta-producto';
+    //     tarjeta.setAttribute('data-id', producto.id);
+    //     tarjeta.setAttribute('data-marca', producto.marca.toLowerCase());
+    //     tarjeta.setAttribute('data-precio', producto.precio);
+    //     tarjeta.setAttribute('data-color', producto.color || '');
+    //     tarjeta.setAttribute('data-material', producto.material || '');
 
-        // Determinar la imagen principal (primera imagen del array)
-        const imagenPrincipal = producto.imagenes && producto.imagenes.length > 0 && producto.imagenes[0] !== ""
-            ? producto.imagenes[0]
-            : 'https://placehold.co/300x200/e5e5e5/999999?text=Sin+Imagen';
+    //     // Determinar la imagen principal (primera imagen del array)
+    //     const imagenPrincipal = producto.imagenes && producto.imagenes.length > 0 && producto.imagenes[0] !== ""
+    //         ? producto.imagenes[0]
+    //         : 'https://placehold.co/300x200/e5e5e5/999999?text=Sin+Imagen';
 
-        // Formatear precio
-        const precioFormateado = producto.precio === 0
-            ? 'Gratuito'
-            : `S/ ${producto.precio.toFixed(2)}`;
+    //     // Formatear precio
+    //     const precioFormateado = producto.precio === 0
+    //         ? 'Gratuito'
+    //         : `S/ ${producto.precio.toFixed(2)}`;
 
-        tarjeta.innerHTML = `
-            <div class="contenido-producto">
-                <div class="imagen-producto">
-                    <img src="${imagenPrincipal}" alt="${producto.nombre}" onerror="this.src='https://placehold.co/300x200/e5e5e5/999999?text=Sin+Imagen'">
-                </div>
-                <div class="marca-producto">${producto.marca}</div>
-                <div class="nombre-producto">${producto.nombre}</div>
-                <div class="precio-producto">${precioFormateado}</div>
-                <div class="calificacion-producto">${producto.calificacion}</div>
-            </div>
-            <button class="boton-agregar-carrito boton-m" onclick="agregarAlCarrito(${producto.id})">Agregar al carrito</button>
-        `;
+    //     tarjeta.innerHTML = `
+    //         <div class="contenido-producto">
+    //             <div class="imagen-producto">
+    //                 <img src="${imagenPrincipal}" alt="${producto.nombre}" onerror="this.src='https://placehold.co/300x200/e5e5e5/999999?text=Sin+Imagen'">
+    //             </div>
+    //             <div class="marca-producto">${producto.marca}</div>
+    //             <div class="nombre-producto">${producto.nombre}</div>
+    //             <div class="precio-producto">${precioFormateado}</div>
+    //             <div class="calificacion-producto">${producto.calificacion}</div>
+    //         </div>
+    //         <button class="boton-agregar-carrito boton-m">Agregar al carrito</button>
+    //     `;
 
-        return tarjeta;
-    }
+    //     return tarjeta;
+    // }
 
     // Función para cargar productos desde el JSON
     async function cargarProductos() {
@@ -167,11 +167,11 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     // Función global para agregar al carrito (placeholder)
-    window.agregarAlCarrito = function (id) {
-        console.log(`Producto ${id} agregado al carrito`);
-        // Aquí puedes implementar la lógica real del carrito
-        alert(`Producto agregado al carrito (ID: ${id})`);
-    };
+    // window.agregarAlCarrito = function (id) {
+    //     console.log(`Producto ${id} agregado al carrito`);
+    //     // Aquí puedes implementar la lógica real del carrito
+    //     alert(`Producto agregado al carrito (ID: ${id})`);
+    // };
 
     // Exponer funciones globalmente
     window.cargarProductos = cargarProductos;

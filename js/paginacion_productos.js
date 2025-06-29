@@ -122,7 +122,7 @@ class PaginacionProductos {
     }
 
     ordenarProductos(tipoOrden) {
-        console.log('Ordenando productos por:', tipoOrden);
+        // console.log('Ordenando productos por:', tipoOrden);
 
         // Guardar el tipo de ordenamiento actual
         this.ordenamientoActual = tipoOrden;
@@ -209,15 +209,15 @@ class PaginacionProductos {
         const estrellas = this.generarEstrellas(producto.calificacion);
 
         tarjeta.innerHTML = `
-            <div class="contenido-producto">
+            <a class="contenido-producto" style="text-decoration:none;" href="${producto.src}">
                 <div class="imagen-producto">
                     <img src="${imagenPrincipal}" alt="${producto.nombre}" loading="lazy" onerror="this.src='https://placehold.co/300x200/e5e5e5/999999?text=Sin+Imagen'">
                 </div>
                 <div class="marca-producto">${producto.marca}</div>
-                <div class="nombre-producto">${producto.nombre}</div>
+                <div class="nombre-producto" style="color:black">${producto.nombre}</div>
                 <div class="precio-producto">S/ ${producto.precio.toFixed(2)}</div>
                 <div class="calificacion-producto">${estrellas}</div>
-            </div>
+            </a>
             <button class="boton-agregar-carrito" onclick="agregarAlCarrito('${producto.id}')">
                 Agregar al carrito
             </button>
@@ -411,7 +411,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 // Escuchar el evento de productos cargados
 window.addEventListener('productosCarrgados', (event) => {
-    console.log('Paginación: Productos cargados recibidos', event.detail);
+    // console.log('Paginación: Productos cargados recibidos', event.detail);
     if (window.paginacionProductos) {
         window.paginacionProductos.productos = event.detail.productos;
         window.paginacionProductos.totalProductos = event.detail.productos.length;
@@ -427,29 +427,29 @@ function agregarAlCarrito(productoId) {
     if (typeof window.agregarProductoAlCarrito === 'function') {
         window.agregarProductoAlCarrito(productoId);
     } else {
-        console.log('Producto agregado al carrito:', productoId);
+        // console.log('Producto agregado al carrito:', productoId);
         // Aquí puedes agregar la lógica del carrito si existe
     }
 }
 
 // Script de depuración para la paginación
-console.log('=== DEPURACIÓN PAGINACIÓN ===');
+// console.log('=== DEPURACIÓN PAGINACIÓN ===');
 
 // Verificar que los scripts se carguen en orden
-console.log('1. Script de paginación cargado');
+// console.log('1. Script de paginación cargado');
 
 // Monitorear eventos
 window.addEventListener('productosCarrgados', (event) => {
-    console.log('2. Evento productosCarrgados recibido:', event.detail);
+    // console.log('2. Evento productosCarrgados recibido:', event.detail);
 });
 
 // Verificar estado cada 2 segundos
 setInterval(() => {
     if (window.paginacionProductos) {
-        console.log('3. Estado paginación:', {
-            productos: window.paginacionProductos.productos.length,
-            paginaActual: window.paginacionProductos.paginaActual,
-            totalPaginas: window.paginacionProductos.totalPaginas
-        });
+        // console.log('3. Estado paginación:', {
+        //     productos: window.paginacionProductos.productos.length,
+        //     paginaActual: window.paginacionProductos.paginaActual,
+        //     totalPaginas: window.paginacionProductos.totalPaginas
+        // });
     }
 }, 2000);
