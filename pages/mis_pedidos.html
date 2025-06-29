@@ -94,7 +94,7 @@
                     <nav class="menu-perfil">
                         <a href="#" class="item-menu">Mi perfil</a>
                         <a href="#" class="item-menu">Seguridad</a>
-                        <a href="#" class="item-menu">Privacidad</a>
+                        <a href="privacidad.html" class="item-menu">Privacidad</a>
                         <a href="#" class="item-menu activo">Mis pedidos</a>
                     </nav>
                 </div>
@@ -105,24 +105,21 @@
                     <div class="seccion-filtros">
                         <!-- Pestañas de estado -->
                         <div class="pestanas-estado">
-                            <button class="pestana activa">Todos</button>
-                            <button class="pestana">En curso</button>
-                            <button class="pestana">Entregados</button>
-                            <button class="pestana">Cancelados</button>
+                            <button class="pestana activa" data-estado="todos">Todos</button>
+                            <button class="pestana" data-estado="en_curso">En curso</button>
+                            <button class="pestana" data-estado="entregado">Entregados</button>
+                            <button class="pestana" data-estado="cancelado">Cancelados</button>
                         </div>
 
                         <!-- Controles de búsqueda -->
                         <div class="controles-busqueda">
                             <div class="campo-busqueda-pedidos">
                                 <div class="busqueda-compuesta">
-                                    <div class="selector-tipo">
-                                        <div>Pedidos</div>
-                                        <div class="icono-flecha">
-                                            <div
-                                                style="width: 18px; height: 6.50px; outline: 1px #797575 solid; outline-offset: -0.50px">
-                                            </div>
-                                        </div>
-                                    </div>
+                                    <select class="selector-tipo" id="selector-tipo-compra">
+                                        <option value="todos">Todos</option>
+                                        <option value="producto">Productos</option>
+                                        <option value="servicio">Servicios</option>
+                                    </select>
                                     <input type="text" class="input-busqueda" placeholder="Nº de pedido o artículo"
                                         id="buscar-pedidos">
                                     <button type="button" class="boton-buscar-pedidos" id="boton-buscar-pedidos">
@@ -131,14 +128,13 @@
                                 </div>
                             </div>
                             <div class="campo-tiempo">
-                                <div class="selector-tiempo">
-                                    <div>Tiempo</div>
-                                    <div class="icono-flecha">
-                                        <div
-                                            style="width: 18px; height: 6.50px; outline: 1px #797575 solid; outline-offset: -0.50px">
-                                        </div>
-                                    </div>
-                                </div>
+                                <select class="selector-tiempo" id="selector-tiempo">
+                                    <option value="todos">Todos los tiempos</option>
+                                    <option value="ultimo_mes">Último mes</option>
+                                    <option value="ultimos_3_meses">Últimos 3 meses</option>
+                                    <option value="ultimo_ano">Último año</option>
+                                    <option value="mas_de_un_ano">Más de un año</option>
+                                </select>
                             </div>
                         </div>
                     </div>
@@ -154,173 +150,7 @@
                             <div class="columna-acciones">Acciones</div>
                         </div>
 
-                        <!-- Pedido 1 -->
-                        <div class="item-pedido">
-                            <!-- Columna 1: Imagen y nombre del producto -->
-                            <div class="columna-producto-info">
-                                <div class="imagen-producto">
-                                    <img src="https://placehold.co/140x140" alt="Bastón cuádruple apoyo">
-                                </div>
-                                <h3 class="nombre-producto">Bastón cuádruple apoyo</h3>
-                            </div>
-
-                            <!-- Información del producto para mobile/tablet -->
-                            <div class="info-mobile">
-                                <div class="info-principal">
-                                    <h3 class="nombre-producto-mobile">Bastón cuádruple apoyo</h3>
-                                    <div class="precio-cantidad-mobile">
-                                        <p class="precio-unitario-mobile">S/. 32.00</p>
-                                        <div class="cantidad-producto-mobile">2 und.</div>
-                                    </div>
-                                </div>
-                                <div class="info-secundaria">
-                                    <div class="total-precio-mobile">S/. 64.00</div>
-                                    <div class="fechas-mobile">
-                                        <div class="fecha-compra-mobile">Fecha de compra: 02/02/2025</div>
-                                        <div class="fecha-entrega-mobile">Fecha de entrega: 06/02/2025</div>
-                                    </div>
-                                </div>
-                                <div class="acciones-mobile">
-                                    <button class="boton-recomprar">Volver a comprar</button>
-                                    <button class="boton-calificar">Calificar</button>
-                                </div>
-                            </div>
-
-                            <!-- Columna 2: Precio unitario -->
-                            <div class="columna-precio-unitario">
-                                <p class="precio-unitario">S/. 32.00</p>
-                            </div>
-
-                            <!-- Columna 3: Cantidad -->
-                            <div class="columna-cantidad-info">
-                                <div class="cantidad-producto">2 und.</div>
-                            </div>
-
-                            <!-- Columna 4: Total y fechas -->
-                            <div class="columna-total-fechas">
-                                <div class="total-precio">S/. 64.00</div>
-                                <div class="fecha-compra">Fecha de compra: 02/02/2025</div>
-                                <div class="fecha-entrega">Fecha de entrega: 06/02/2025</div>
-                            </div>
-
-                            <!-- Columna 5: Acciones -->
-                            <div class="columna-acciones">
-                                <button class="boton-recomprar">Volver a comprar</button>
-                                <button class="boton-calificar">Calificar</button>
-                            </div>
-                        </div>
-
-                        <!-- Pedido 2 -->
-                        <div class="item-pedido">
-                            <!-- Columna 1: Imagen y nombre del producto -->
-                            <div class="columna-producto-info">
-                                <div class="imagen-producto">
-                                    <img src="https://placehold.co/140x140" alt="Bastón inteligente">
-                                </div>
-                                <h3 class="nombre-producto">Bastón inteligente</h3>
-                            </div>
-
-                            <!-- Información del producto para mobile/tablet -->
-                            <div class="info-mobile">
-                                <div class="info-principal">
-                                    <h3 class="nombre-producto-mobile">Bastón inteligente</h3>
-                                    <div class="precio-cantidad-mobile">
-                                        <p class="precio-unitario-mobile">S/. 82.00</p>
-                                        <div class="cantidad-producto-mobile">1 und.</div>
-                                    </div>
-                                </div>
-                                <div class="info-secundaria">
-                                    <div class="total-precio-mobile">S/. 82.00</div>
-                                    <div class="fechas-mobile">
-                                        <div class="fecha-compra-mobile">Fecha de compra: 17/01/2025</div>
-                                        <div class="fecha-entrega-mobile">Fecha de entrega: 21/01/2025</div>
-                                    </div>
-                                </div>
-                                <div class="acciones-mobile">
-                                    <button class="boton-recomprar">Volver a comprar</button>
-                                    <button class="boton-calificar">Calificar</button>
-                                </div>
-                            </div>
-
-                            <!-- Columna 2: Precio unitario -->
-                            <div class="columna-precio-unitario">
-                                <p class="precio-unitario">S/. 82.00</p>
-                            </div>
-
-                            <!-- Columna 3: Cantidad -->
-                            <div class="columna-cantidad-info">
-                                <div class="cantidad-producto">1 und.</div>
-                            </div>
-
-                            <!-- Columna 4: Total y fechas -->
-                            <div class="columna-total-fechas">
-                                <div class="total-precio">S/. 82.00</div>
-                                <div class="fecha-compra">Fecha de compra: 17/01/2025</div>
-                                <div class="fecha-entrega">Fecha de entrega: 21/01/2025</div>
-                            </div>
-
-                            <!-- Columna 5: Acciones -->
-                            <div class="columna-acciones">
-                                <button class="boton-recomprar">Volver a comprar</button>
-                                <button class="boton-calificar">Calificar</button>
-                            </div>
-                        </div>
-
-                        <!-- Pedido 3 -->
-                        <div class="item-pedido">
-                            <!-- Columna 1: Imagen y nombre del producto -->
-                            <div class="columna-producto-info">
-                                <div class="imagen-producto">
-                                    <img src="https://placehold.co/140x140" alt="Bastón inteligente GoSense">
-                                </div>
-                                <h3 class="nombre-producto">Bastón inteligente GoSense</h3>
-                            </div>
-
-                            <!-- Información del producto para mobile/tablet -->
-                            <div class="info-mobile">
-                                <div class="info-principal">
-                                    <h3 class="nombre-producto-mobile">Bastón inteligente GoSense</h3>
-                                    <div class="precio-cantidad-mobile">
-                                        <p class="precio-unitario-mobile">S/. 120.00</p>
-                                        <div class="cantidad-producto-mobile">1 und.</div>
-                                    </div>
-                                </div>
-                                <div class="info-secundaria">
-                                    <div class="total-precio-mobile">S/. 120.00</div>
-                                    <div class="fechas-mobile">
-                                        <div class="fecha-compra-mobile">Fecha de compra: 10/12/2024</div>
-                                        <div class="fecha-entrega-mobile">Fecha de entrega: 14/12/2024</div>
-                                    </div>
-                                </div>
-                                <div class="acciones-mobile">
-                                    <button class="boton-recomprar">Volver a comprar</button>
-                                    <button class="boton-calificar">Calificar</button>
-                                </div>
-                            </div>
-
-                            <!-- Columna 2: Precio unitario -->
-                            <div class="columna-precio-unitario">
-                                <p class="precio-unitario">S/. 120.00</p>
-                            </div>
-
-                            <!-- Columna 3: Cantidad -->
-                            <div class="columna-cantidad-info">
-                                <div class="cantidad-producto">1 und.</div>
-                            </div>
-
-                            <!-- Columna 4: Total y fechas -->
-                            <div class="columna-total-fechas">
-                                <div class="total-precio">S/. 120.00</div>
-                                <div class="fecha-compra">Fecha de compra: 10/12/2024</div>
-                                <div class="fecha-entrega">Fecha de entrega: 14/12/2024</div>
-                            </div>
-
-                            <!-- Columna 5: Acciones -->
-                            <div class="columna-acciones">
-                                <button class="boton-recomprar">Volver a comprar</button>
-                                <button class="boton-calificar">Calificar</button>
-                            </div>
-                        </div>
+                        <!-- Los pedidos se cargarán dinámicamente desde compras.json -->
                     </div>
                 </div>
             </div>
@@ -456,7 +286,15 @@
     </footer>
 
     <!-- Scripts -->
+    <script src="../js/jquery-3.7.1.min.js"></script>
+    <script src="../js/gsap.min.js"></script>
+    <script src="../js/generador_productos.js"></script>
+    <script src="../js/contador_productos.js"></script>
+    <script src="../js/filtros_dinamicos.js"></script>
+    <script src="../js/paginacion_productos.js"></script>
+    <script src="../js/carrito_productos.js"></script>
     <script src="../js/mis_pedidos.js"></script>
+    <script src="../js/navegacion_comun.js"></script>
 </body>
 
 </html>

@@ -137,7 +137,7 @@
 .seccion-configuracion {
     align-self: stretch;
     padding: 30px;
-    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+    box-shadow: var(--shadow-medium);
     border-radius: 8px;
     border: 0.5px solid #AAAAAA;
     display: flex;
@@ -228,7 +228,7 @@
   border-radius: 4px;
   font-size: 0.9rem;
   cursor: pointer;
-  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  box-shadow: var(--shadow-light);
 }
 
 /* botón editar (outline) */

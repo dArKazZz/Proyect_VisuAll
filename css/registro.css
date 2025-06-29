@@ -10,6 +10,7 @@
 main {
     display: flex;
     flex-wrap: wrap;
+    flex-direction: row;
     background-color: #E0F0EF;
     min-height: 80vh;
 }
@@ -38,7 +39,7 @@ main {
     border: 1px solid #AAAAAA;
     border-radius: 8px;
     padding: 30px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    box-shadow: var(--shadow-elevated);
 }
 
 .grupo-doble {

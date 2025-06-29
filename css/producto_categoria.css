@@ -1,3 +1,117 @@
+/* =================================
+   ESTILOS PARA BOTÓN ATRÁS
+   ================================= */
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .barra-retroceso {
+        align-self: stretch;
+        height: 43px;
+        padding: 8px 12px;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 8px;
+        background: white;
+    }
+
+    .boton-retroceso {
+        background: none;
+        border: none;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: black;
+        font-size: 14px;
+        font-weight: 300;
+    }
+
+    .icono-retroceso {
+        color: black;
+        font-size: 28px;
+        font-weight: 700;
+    }
+}
+
+/* TABLET */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .barra-retroceso {
+        align-self: stretch;
+        height: 50px;
+        padding: 12px 24px;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 12px;
+        background: white;
+    }
+
+    .boton-retroceso {
+        background: none;
+        border: none;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        color: black;
+        font-size: 18px;
+        font-weight: 300;
+    }
+
+    .icono-retroceso {
+        color: black;
+        font-size: 36px;
+        font-weight: 700;
+    }
+}
+
+/* DESKTOP */
+@media (min-width: 1025px) {
+    .barra-retroceso {
+        align-self: stretch;
+        height: 43px;
+        padding: 10px 48px;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 10px;
+        background: white;
+    }
+
+    .boton-retroceso {
+        background: none;
+        border: none;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: black;
+        font-size: 15px;
+        font-weight: 300;
+        transition: color 0.3s ease;
+    }
+
+    .boton-retroceso:hover {
+        color: #333;
+    }
+
+    .icono-retroceso {
+        color: black;
+        font-size: 36px;
+        font-weight: 700;
+        transition: color 0.3s ease;
+    }
+
+    .boton-retroceso:hover .icono-retroceso {
+        color: #333;
+    }
+}
+
+/* =================================
+   ESTILOS PRODUCTOS CATEGORÍA
+   ================================= */
+
 /* MOBILE - 2 productos por fila */
 @media (max-width: 768px) {
     .contenedor-productos {
@@ -425,7 +539,7 @@
 
     .tarjeta-producto:hover {
         transform: translateY(-5px);
-        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        box-shadow: var(--shadow-elevated);
     }
 
     .imagen-producto {
@@ -705,7 +819,7 @@
     border-radius: 8px;
     padding: 10px 20px;
     border: none;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    box-shadow: var(--shadow-card);
 }
 
 .barra-navegacion-productos:last-of-type {
@@ -847,7 +961,7 @@
     padding: 10px 20px;
     margin: 30px 0 60px 0;
     border: none;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    box-shadow: var(--shadow-card);
 }
 
 .barra-navegacion-inferior .info-resultados {
@@ -965,7 +1079,7 @@
 
 .select-ordenar:focus {
     border-color: #888;
-    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1);
+    box-shadow: var(--shadow-focus);
 }
 
 .select-ordenar option {

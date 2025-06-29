@@ -1,3 +1,214 @@
-[
-    
-]
+{
+    "pedidos": [
+        {
+            "id": "PED-001",
+            "numeroOrden": "ORD-20250202-001",
+            "fechaCompra": "2025-02-02",
+            "fechaEntrega": "2025-02-06",
+            "estado": "entregado",
+            "tipoCompra": "producto",
+            "productos": [
+                {
+                    "id": "PROD-001",
+                    "nombre": "Bastón cuádruple apoyo",
+                    "imagen": "https://placehold.co/140x140",
+                    "precioUnitario": 32.00,
+                    "cantidad": 2,
+                    "total": 64.00
+                }
+            ],
+            "totalPedido": 64.00,
+            "moneda": "PEN"
+        },
+        {
+            "id": "PED-002",
+            "numeroOrden": "ORD-20250117-002",
+            "fechaCompra": "2025-01-17",
+            "fechaEntrega": "2025-01-21",
+            "estado": "entregado",
+            "tipoCompra": "producto",
+            "productos": [
+                {
+                    "id": "PROD-002",
+                    "nombre": "Bastón inteligente",
+                    "imagen": "https://placehold.co/140x140",
+                    "precioUnitario": 82.00,
+                    "cantidad": 1,
+                    "total": 82.00
+                }
+            ],
+            "totalPedido": 82.00,
+            "moneda": "PEN"
+        },
+        {
+            "id": "PED-003",
+            "numeroOrden": "ORD-20241210-003",
+            "fechaCompra": "2024-12-10",
+            "fechaEntrega": "2024-12-14",
+            "estado": "entregado",
+            "tipoCompra": "producto",
+            "productos": [
+                {
+                    "id": "PROD-003",
+                    "nombre": "Bastón inteligente GoSense",
+                    "imagen": "https://placehold.co/140x140",
+                    "precioUnitario": 120.00,
+                    "cantidad": 1,
+                    "total": 120.00
+                }
+            ],
+            "totalPedido": 120.00,
+            "moneda": "PEN"
+        },
+        {
+            "id": "PED-004",
+            "numeroOrden": "ORD-20250215-004",
+            "fechaCompra": "2025-02-15",
+            "fechaEntregaAproximada": "2025-02-20",
+            "estado": "en_curso",
+            "tipoCompra": "producto",
+            "productos": [
+                {
+                    "id": "PROD-004",
+                    "nombre": "Lentes con lupas ajustables",
+                    "imagen": "https://placehold.co/140x140",
+                    "precioUnitario": 75.00,
+                    "cantidad": 1,
+                    "total": 75.00
+                }
+            ],
+            "totalPedido": 75.00,
+            "moneda": "PEN"
+        },
+        {
+            "id": "PED-005",
+            "numeroOrden": "SRV-20250210-001",
+            "fechaCompra": "2025-02-10",
+            "fechaEntregaAproximada": "2025-02-18",
+            "estado": "en_curso",
+            "tipoCompra": "servicio",
+            "productos": [
+                {
+                    "id": "SRV-001",
+                    "nombre": "Impresión de tarjetas en Braille",
+                    "imagen": "https://placehold.co/140x140",
+                    "precioUnitario": 25.00,
+                    "cantidad": 10,
+                    "total": 250.00
+                }
+            ],
+            "totalPedido": 250.00,
+            "moneda": "PEN"
+        },
+        {
+            "id": "PED-010",
+            "numeroOrden": "ORD-20241125-005",
+            "fechaCompra": "2024-11-25",
+            "fechaCancelacion": "2024-11-26",
+            "estado": "cancelado",
+            "motivoCancelacion": "Producto agotado",
+            "tipoCompra": "producto",
+            "productos": [
+                {
+                    "id": "PROD-005",
+                    "nombre": "Software lector de pantalla JAWS",
+                    "imagen": "https://placehold.co/140x140",
+                    "precioUnitario": 450.00,
+                    "cantidad": 1,
+                    "total": 450.00
+                }
+            ],
+            "totalPedido": 450.00,
+            "moneda": "PEN"
+        },
+        {
+            "id": "PED-006",
+            "numeroOrden": "SRV-20250105-002",
+            "fechaCompra": "2025-01-05",
+            "fechaEntrega": "2025-01-12",
+            "estado": "entregado",
+            "tipoCompra": "servicio",
+            "productos": [
+                {
+                    "id": "SRV-002",
+                    "nombre": "Instalación de señales táctiles",
+                    "imagen": "https://placehold.co/140x140",
+                    "precioUnitario": 150.00,
+                    "cantidad": 3,
+                    "total": 450.00
+                }
+            ],
+            "totalPedido": 450.00,
+            "moneda": "PEN"
+        },
+        {
+            "id": "PED-007",
+            "numeroOrden": "ORD-20250218-006",
+            "fechaCompra": "2025-02-18",
+            "fechaEntregaAproximada": "2025-03-05",
+            "estado": "en_curso",
+            "tipoCompra": "producto",
+            "productos": [
+                {
+                    "id": "PROD-006",
+                    "nombre": "Libro en Braille - Don Quijote",
+                    "imagen": "https://placehold.co/140x140",
+                    "precioUnitario": 35.00,
+                    "cantidad": 2,
+                    "total": 70.00
+                },
+                {
+                    "id": "PROD-007",
+                    "nombre": "Juego de mesa táctil - Ajedrez",
+                    "imagen": "https://placehold.co/140x140",
+                    "precioUnitario": 45.00,
+                    "cantidad": 1,
+                    "total": 45.00
+                }
+            ],
+            "totalPedido": 115.00,
+            "moneda": "PEN"
+        },
+        {
+            "id": "PED-008",
+            "numeroOrden": "ORD-20250620-007",
+            "fechaCompra": "2025-06-20",
+            "fechaEntregaAproximada": "2025-07-02",
+            "estado": "en_curso",
+            "tipoCompra": "producto",
+            "productos": [
+                {
+                    "id": "PROD-008",
+                    "nombre": "Teclado Braille conectado",
+                    "imagen": "https://placehold.co/140x140",
+                    "precioUnitario": 280.00,
+                    "cantidad": 1,
+                    "total": 280.00
+                }
+            ],
+            "totalPedido": 280.00,
+            "moneda": "PEN"
+        },
+        {
+            "id": "PED-009",
+            "numeroOrden": "ORD-20250110-008",
+            "fechaCompra": "2025-01-10",
+            "fechaCancelacion": "2025-01-11",
+            "estado": "cancelado",
+            "motivoCancelacion": "Cancelado por el cliente",
+            "tipoCompra": "producto",
+            "productos": [
+                {
+                    "id": "PROD-009",
+                    "nombre": "Reloj parlante con voz",
+                    "imagen": "https://placehold.co/140x140",
+                    "precioUnitario": 65.00,
+                    "cantidad": 2,
+                    "total": 130.00
+                }
+            ],
+            "totalPedido": 130.00,
+            "moneda": "PEN"
+        }
+    ]
+}

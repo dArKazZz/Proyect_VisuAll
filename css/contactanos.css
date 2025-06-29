@@ -116,7 +116,7 @@ main {
     background-color: #fff;
     border: .5px solid #aaa;
     border-radius: 8px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, .25);
+    box-shadow: var(--shadow-modal);
     display: flex;
     flex-direction: column;
     overflow: hidden;
@@ -207,7 +207,7 @@ textarea::placeholder {
     text-align: center;
     opacity: 0;
     transform: scale(0.8);
-    box-shadow: 0 0 10px rgba(0, 0, 0, .25);
+    box-shadow: var(--shadow-modal);
     display: flex;
     flex-direction: column;
     align-items: center;
