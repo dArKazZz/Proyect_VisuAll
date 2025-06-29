@@ -9,7 +9,9 @@ main {
     padding: 10px 48px 30px 48px;
     background: white;
 }
-
+body{
+    display: block;
+}
 /* Barra de navegación hacia atrás 
    ============================================================ 
 */
@@ -69,7 +71,7 @@ main {
     /* La imagen ocupará el 100% del ancho de su contenedor (.carrusel) */
     width: 100%;
     /* La imagen ocupará el 100% de la altura de su contenedor (.carrusel) */
-    height: 100%;
+    height: 600px;
     /* Ajusta la imagen para que cubra todo el espacio, recortando si es necesario */
     object-fit: cover;
     /* Redondeado al igual que el contenedor (.carrusel) */
@@ -260,5 +262,5 @@ span.texto_carrusel {
     padding-top: 50px;
 }
 
-/**/
+/*displey: block en el media*/
 

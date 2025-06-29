@@ -94,7 +94,7 @@ $(document).ready(function () {
                     actualizarCantidadCarrito();
                     gsap.fromTo($cantidadCarrito,
                         { scale: 1 },
-                        { scale: 1.5, duration: 0.3, yoyo: true, repeat: 1, ease: 'back.out(1.7)' }
+                        { scale: 1.4, duration: 0.3, yoyo: true, repeat: 1, ease: 'back.out(1.7)' }
                     );
                 }
             });
@@ -102,6 +102,8 @@ $(document).ready(function () {
             console.error('Error en la animación:', error);
             actualizarCantidadCarrito();
         }
+
+
     }
 
     // Función global para agregar al carrito (reemplaza la del generador_productos.js)

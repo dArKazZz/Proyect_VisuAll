@@ -208,22 +208,40 @@ class PaginacionProductos {
         // Generar estrellas
         const estrellas = this.generarEstrellas(producto.calificacion);
 
+        // ==============================================================================================
+        // ==============================================================================================
+        // CREANDO LA TARJETA
+        // ==============================================================================================
+        // ==============================================================================================
         tarjeta.innerHTML = `
-            <a class="contenido-producto" style="text-decoration:none;" href="${producto.src}">
-                <div class="imagen-producto">
-                    <img src="${imagenPrincipal}" alt="${producto.nombre}" loading="lazy" onerror="this.src='https://placehold.co/300x200/e5e5e5/999999?text=Sin+Imagen'">
-                </div>
-                <div class="marca-producto">${producto.marca}</div>
-                <div class="nombre-producto" style="color:black">${producto.nombre}</div>
-                <div class="precio-producto">S/ ${producto.precio.toFixed(2)}</div>
-                <div class="calificacion-producto">${estrellas}</div>
-            </a>
-            <button class="boton-agregar-carrito" onclick="agregarAlCarrito('${producto.id}')">
-                Agregar al carrito
-            </button>
+        <a class="contenido-producto" href="#" data-id="${producto.id}" style="cursor:pointer; text-decoration:none;">
+        <div class="imagen-producto">
+        <img src="${imagenPrincipal}" alt="${producto.nombre}" loading="lazy"
+        onerror="this.src='https://placehold.co/300x200/e5e5e5/999999?text=Sin+Imagen'">
+        </div>
+        <div class="marca-producto">${producto.marca}</div>
+        <div class="nombre-producto" style="color:black">${producto.nombre}</div>
+        <div class="precio-producto">S/ ${producto.precio.toFixed(2)}</div>
+        <div class="calificacion-producto">${estrellas}</div>
+        </a>
+        <button class="boton-agregar-carrito" onclick="agregarAlCarrito('${producto.id}')">
+        Agregar al carrito
+        </button>
         `;
-
+        
+        // --- Empieza cambio ---
+        const enlace = tarjeta.querySelector('a.contenido-producto');
+        enlace.addEventListener('click', function (e) {
+            e.preventDefault();
+            e.stopPropagation();
+            const id = this.dataset.id;
+            // redirige a la página detalle con el id
+            window.location.href = `productos/detalle_producto.html?id=${id}`;
+        });
+        
         return tarjeta;
+        // ==============================================================================================
+        // ==============================================================================================
     }
 
     generarEstrellas(calificacion) {
