@@ -131,25 +131,34 @@ span.texto_carrusel {
 .swiper-slide {
     height: 100%;
     /* Muy importante: asegura que la diapositiva ocupe el 100% de la altura del .swiper-wrapper */
-    /* Si tienes más estilos para swiper-slide, ponlos aquí */
 }
 
 /* swiper button css */
 /* Para el botón de "Siguiente" */
 .swiper-button-next {
-    right: 35px;
+    border-radius: 50%;
+    border: 0px;
+    background-color: #cecece;
+    width: 30px;
+    height: 30px;
+    font-size: 60px;
     /* Separar 20px del borde derecho. Ajusta este valor. */
 }
 
 /* Para el botón de "Anterior" */
 .swiper-button-prev {
-    left: 35px;
+    border-radius: 50%;
+    border: 0px;
+    background-color: #cecece;
+    width: 30px;
+    height: 30px;
+    font-size: 20px;
     /* Separar 20px del borde izquierdo. Ajusta este valor. */
 }
 
 .nav-btn::before,
 .nav-btn::after {
-    font-size: 30px;
+    font-size: 19px;
     color: #fff;
 }
 
@@ -157,12 +166,12 @@ span.texto_carrusel {
     opacity: 1;
     height: 12px;
     width: 12px;
-    background-color: #fff;
+    background-color: #2B2C2E;
 }
 
 .swiper-pagination-bullet-active {
-    border: 2px solid #fff;
-    background-color: #2B2C2E;
+    border: 2px solid #F5A623;
+    background-color: #F5A623;
 }
 
 .contenido_home {
@@ -174,43 +183,82 @@ span.texto_carrusel {
 /* Categoría de Productos destacados
    ============================================================
 */
-.subtitulo_home h1 {
-    margin-top: 70px;
-    margin-bottom: 20px;
+.subtitle {
     font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
 }
 
-/* Contenedor rectángulo bordeado*/
-.contenido_categorias_main {
-    /* Ocupar todo el espacio disponible (limitado por las características del main) */
-    align-self: stretch;
-    /* Sombra y borde redondo */
-    /* Le quito de momento porque con el swiper se ve raro*/
-    /*box-shadow: 0 0 10px rgba(0, 0, 0, .25);*/
-    border-radius: 9px;
-    border: 0.5px solid #AAAAAA;
-    /* Altura del carrusel */
-    height: 600px;
-    /*Importante para que la imágen no se salga*/
-    overflow: hidden;
-    /* Esto permite que los elementos hijos con 'position: absolute' se posicionen en relación a este contenedor. */
+.contenedor {
+    width: 100%;
+    border: .5px solid #aaa;
+    border-radius: 8px;
+    padding: 30px;
+    /*box-shadow: 0 0 10px rgba(0, 0, 0, 0.25);*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* gap: 30px; */
+    box-sizing: border-box;
+}
+
+.contenedor>button {
+    border-radius: 50%;
+    border: 0px;
+    background-color: var(--color-gray);
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+}
+
+.contenedor-productos-destacados-interno {
     position: relative;
-    padding: 20px;
+    overflow: hidden;
+    padding: 30px 60px;
+    display: flex; /* Añadido */
+    justify-content: center; /* Centrado horizontal */
+    align-items: center; /* Centrado vertical */
+    gap: 20px; /* Ajusta el espacio entre los productos */
+    flex-wrap: wrap; /* Permite que los productos se acomoden en varias filas */
 }
 
-.carrusel_categorias {
-    /* Ocupar todo el espacio disponible (limitado por las características del main) */
-    align-self: stretch;
-    /* Sombra y borde redondo */
-    /* Le quito de momento porque con el swiper se ve raro*/
-    /*box-shadow: 0 0 10px rgba(0, 0, 0, .25);*/
-    border-radius: 9px;
-    border: 0.5px solid #AAAAAA;
-    /* Altura del carrusel */
+.producto-destacado {
+    width: 346px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.producto-destacado-img {
+    width: 100%;
+    height: 290px;
+    overflow: hidden;
+}
+
+.producto-destacado-img img {
+    width: 100%;
     height: 100%;
-    /*Importante para que la imágen no se salga*/
-    overflow: hidden;
-    /* Esto permite que los elementos hijos con 'position: absolute' se posicionen en relación a este contenedor. */
-    position: relative;
-    padding: 20px;
+    object-fit: cover;
 }
+
+.image {
+    border: .5px solid #aaa;
+    border-radius: 4px;
+    /*box-shadow: 0 0 10px rgba(0, 0, 0, 0.25);*/
+}
+
+.producto-destacado-boton {
+    background-color: #F5A623;
+    border: 0px;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 5px;
+}
+
+.productos-destacados-titulo{
+    padding-top: 50px;
+}
+
+/**/
+
