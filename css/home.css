@@ -9,9 +9,11 @@ main {
     padding: 10px 48px 30px 48px;
     background: white;
 }
-body{
+
+body {
     display: block;
 }
+
 /* Barra de navegación hacia atrás 
    ============================================================ 
 */
@@ -71,7 +73,7 @@ body{
     /* La imagen ocupará el 100% del ancho de su contenedor (.carrusel) */
     width: 100%;
     /* La imagen ocupará el 100% de la altura de su contenedor (.carrusel) */
-    height: 600px;
+    height: 750px;
     /* Ajusta la imagen para que cubra todo el espacio, recortando si es necesario */
     object-fit: cover;
     /* Redondeado al igual que el contenedor (.carrusel) */
@@ -217,11 +219,16 @@ span.texto_carrusel {
     position: relative;
     overflow: hidden;
     padding: 30px 60px;
-    display: flex; /* Añadido */
-    justify-content: center; /* Centrado horizontal */
-    align-items: center; /* Centrado vertical */
-    gap: 20px; /* Ajusta el espacio entre los productos */
-    flex-wrap: wrap; /* Permite que los productos se acomoden en varias filas */
+    display: flex;
+    /* Añadido */
+    justify-content: center;
+    /* Centrado horizontal */
+    align-items: center;
+    /* Centrado vertical */
+    gap: 20px;
+    /* Ajusta el espacio entre los productos */
+    flex-wrap: wrap;
+    /* Permite que los productos se acomoden en varias filas */
 }
 
 .producto-destacado {
@@ -233,7 +240,7 @@ span.texto_carrusel {
 
 .producto-destacado-img {
     width: 100%;
-    height: 290px;
+    height: 380px;
     overflow: hidden;
 }
 
@@ -250,17 +257,309 @@ span.texto_carrusel {
 }
 
 .producto-destacado-boton {
+    height: 40px;
     background-color: #F5A623;
     border: 0px;
     border-radius: 4px;
-    font-size: 15px;
+    font-size: 20px;
+    color: black;
     font-weight: 500;
     padding: 5px;
 }
 
-.productos-destacados-titulo{
+.productos-destacados-titulo {
     padding-top: 50px;
 }
 
-/*displey: block en el media*/
+/**/
+.productos-destacados2 {
+    display: flex;
+    justify-content: center;
+}
 
+/*
+Call to action
+======================
+*/
+/* Estilos generales (reseteo básico y fuente) */
+
+/* Contenedor principal del "Call to Action" */
+.call_to_action {
+    height: 720px;
+    width: 1200px;
+    /* Ancho fijo para el ejemplo, puedes usar 'auto' con max-width */
+    max-width: 90%;
+    /* Para que sea responsivo en pantallas más pequeñas */
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+    /* Para contener los bordes redondeados */
+}
+
+/* Sección superior: Título y botón de cierre */
+.header_cta {
+    background-color: #ffffff;
+    /* Rojo oscuro */
+    color: rgb(0, 0, 0);
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    /* Para posicionar el botón de cierre */
+}
+
+.header_cta h1 {
+    margin: 0;
+    font-size: 50px;
+    font-weight: bold;
+    flex-grow: 1;
+    /* Permite que el título ocupe el espacio */
+    text-align: center;
+    /* Centra el texto del título */
+    padding-right: 30px;
+    /* Para que el texto no se superponga al botón X */
+}
+
+.close_btn {
+    background-color: #D34141;
+    /* Rojo un poco más claro para el botón */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    width: 30px;
+    height: 30px;
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s ease;
+    position: absolute;
+    /* Posicionamiento absoluto */
+    top: 15px;
+    /* Ajusta la posición desde arriba */
+    right: 15px;
+    /* Ajusta la posición desde la derecha */
+}
+
+.close_btn:hover {
+    background-color: #B83535;
+}
+
+/* Sección de contenido principal: Descuento y texto */
+.content_cta {
+    display: flex;
+    flex-grow: 1;
+    /* Permite que esta sección ocupe el espacio restante */
+    padding: 30px;
+    padding-top: 0px;
+    gap: 30px;
+    /* Espacio entre las dos columnas */
+}
+
+.discount_section {
+    flex: 1;
+    /* Ocupa la mitad del espacio */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-right: 20px;
+    /* Espacio para el texto de la derecha */
+}
+
+.discount_section p {
+    font-size: 20px;
+    color: #555;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+.discount_circle {
+    width: 250px;
+    /* Tamaño del círculo */
+    height: 250px;
+    background-color: #A32E2E;
+    /* Rojo oscuro similar al de la imagen */
+    color: white;
+    border-radius: 50%;
+    /* Hace que sea un círculo perfecto */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 4em;
+    /* Tamaño del texto "-50%" */
+    font-weight: bold;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-left: auto;
+    margin-right: 10px;
+
+}
+
+.text_section {
+    flex: 1;
+    
+    background-color: #f5f5f5;
+    /* Fondo gris claro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #777;
+    font-size: 1.1em;
+    
+    border-radius: 8px;
+    /* Bordes ligeramente redondeados */
+}
+
+.img_cta1 {
+    width: 100%;
+    /* La imagen ocupa el 100% del ancho del div padre */
+    height: 100%;
+    /* La imagen ocupa el 100% del alto del div padre */
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+    /* Elimina cualquier espacio extra que algunos navegadores añaden a las imágenes */
+}
+
+/* Sección inferior: Mensaje y botón de registro */
+.footer_cta {
+    background-color: #333;
+    /* Gris oscuro */
+    color: white;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    font-size: 1.1em;
+}
+
+.footer_cta p {
+    margin-left: auto;
+    padding-right: 20px;
+}
+
+.register_btn {
+    background-color: #F8B400;
+    /* Naranja/amarillo */
+    color: #333;
+    /* Texto oscuro */
+    border: none;
+    border-radius: 5px;
+    padding: 12px 25px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.register_btn:hover {
+    background-color: #e0a300;
+    /* Naranja/amarillo más oscuro al pasar el mouse */
+}
+
+/*
+img
+*/
+/* Estilos para la imagen que va por encima */
+.top_overlay_image {
+    position: absolute; /* Saca la imagen del flujo normal del documento */
+    bottom: 0; /* Pégala al borde superior del .call_to_action */
+    left: 0; /* Pégala al borde izquierdo del .call_to_action */
+    width: 400px; /* Ocupa el 100% del ancho del .call_to_action */
+    height: 450px; /* Define una altura para la imagen superior. Ajusta según sea necesario */
+    object-fit: cover; /* Asegura que la imagen cubra el espacio sin distorsión */
+    z-index: 10; /* ¡CLAVE! Asegura que esté por encima de otros elementos */
+    border-top-left-radius: 8px; /* Coincide con el border-radius del padre */
+    border-top-right-radius: 8px; /* Coincide con el border-radius del padre */
+    
+}
+/*
+    INICIO - CALL TO ACTION AL INICIAR PANTALLA
+*/
+.modal-overlay {
+    position: fixed; /* Fija el overlay a la ventana del navegador */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Fondo negro con 70% de opacidad */
+    display: flex; /* Usamos flexbox para centrar el modal */
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+    z-index: 9999; /* Asegura que esté por encima de todo lo demás */
+    opacity: 1; /* Inicialmente visible */
+    visibility: visible; /* Inicialmente visible */
+    transition: opacity 0.3s ease, visibility 0.3s ease; /* Transición para fade-out */
+}
+
+/* Estilos para cuando el modal está oculto */
+.modal-overlay.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+/*
+    FINAL - CALL TO ACTION AL INICIAR PANTALLA
+*/
+
+/* Responsividad básica para pantallas más pequeñas */
+@media (max-width: 768px) {
+    .content_cta {
+        flex-direction: column;
+        /* Apila las columnas en pantallas pequeñas */
+        align-items: center;
+    }
+
+    .discount_section,
+    .text_section {
+        width: 100%;
+        /* Ocupa todo el ancho */
+        padding-right: 0;
+        /* Elimina el padding extra */
+    }
+
+    .discount_circle {
+        width: 200px;
+        height: 200px;
+        font-size: 3em;
+    }
+
+    .footer_cta {
+        flex-direction: column;
+        /* Apila el texto y el botón en el footer */
+        gap: 10px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .header_cta h1 {
+        font-size: 1.8em;
+    }
+
+    .call_to_action {
+        height: auto;
+        /* Permite que la altura se ajuste al contenido */
+        max-height: 95vh;
+        /* Evita que sea demasiado alto en móviles */
+    }
+
+    .content_cta {
+        padding: 20px;
+    }
+
+    .footer_cta {
+        padding: 15px;
+    }
+}
+
+
+
+/*displey: block en el media*/
