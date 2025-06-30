@@ -128,6 +128,54 @@ label {
     object-fit: cover;
 }
 
+.boton-header-inicio {
+    line-height: 1;
+}
+
+.dialog-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.dialog-box {
+    background: #fff;
+    padding: 2rem 3rem;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    transform: scale(0);
+    max-width: 450px;
+    width: 90%;
+}
+
+
+#close-dialog {
+    margin-top: 20px;
+    background-color: #8a2419;
+    color: white;
+}
+
+.dialog-box h2 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.dialog-box p {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    color: #555;
+    margin-bottom: 1rem;
+}
+
 /* Para móviles */
 @media (max-width: 599px) {
     main {
