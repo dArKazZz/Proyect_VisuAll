@@ -145,7 +145,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const modalBotonAceptar = document.getElementById('modalBotonAceptar');
 
     if (realizarPedidoBtn && nombresInput && apellidosInput && modalAgradecimiento && modalTitulo && modalMensaje && modalBotonAceptar) {
-        realizarPedidoBtn.addEventListener('click', function() {
+        realizarPedidoBtn.addEventListener('click', function () {
             const nombres = nombresInput.value.trim();
             const apellidos = apellidosInput.value.trim();
 
@@ -175,7 +175,17 @@ document.addEventListener('DOMContentLoaded', function () {
             // 2. Mostrar mensaje de agradecimiento en la modal
             modalTitulo.textContent = `¡Muchas gracias por tu compra, ${nombres} ${apellidos}!`;
             modalMensaje.innerHTML = `Tu pedido ha sido procesado con éxito y en breve recibirás una confirmación en tu correo electrónico.<br>Esperamos verte de nuevo pronto en VisuAll.`;
-            modalAgradecimiento.classList.add('activo'); // Mostrar la modal
+
+            gsap.fromTo(modalAgradecimiento,
+                { scale: 1.8 },
+                {
+                    scale: 1.1, duration: 0.3, repeat: 0, ease: "back.out(1.2)",
+                    oncComplete: () => {
+                        modalAgradecimiento.classList.add('activo'); // Mostrar la modal
+                    }
+                }
+            );
+
 
             // Opcional: Desactivar el botón para evitar múltiples clics
             realizarPedidoBtn.disabled = true;
@@ -185,17 +195,20 @@ document.addEventListener('DOMContentLoaded', function () {
             if (typeof actualizarCantidadCarrito === 'function') {
                 actualizarCantidadCarrito(); // Llama a la función global para actualizar el contador
             } else {
-                 const cantidadCarritoElement = document.getElementById('cantidad-carrito');
-                 if (cantidadCarritoElement) {
-                     cantidadCarritoElement.textContent = '0';
-                 }
+                const cantidadCarritoElement = document.getElementById('cantidad-carrito');
+                if (cantidadCarritoElement) {
+                    cantidadCarritoElement.textContent = '0';
+                }
             }
         });
 
         // Manejar el clic en el botón "Aceptar" de la modal
-        modalBotonAceptar.addEventListener('click', function() {
+        modalBotonAceptar.addEventListener('click', function () {
+
             modalAgradecimiento.classList.remove('activo'); // Ocultar la modal
             window.location.href = 'home.html'; // Redirigir al home
+
+
         });
 
     } else {

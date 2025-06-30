@@ -11,6 +11,7 @@ $(function () {
     const $cantidadCarrito = $('#cantidad-carrito');
     const $cantidadProducto = $('#cantidad-producto');
     const $btnAgregarPrincipal = $('#btnAgregarPrincipal');
+    const $btnCarrito = $('#boton-carrito');
 
     ////////// ---------- FUNCIONES ---------- //////////
 
@@ -104,6 +105,10 @@ $(function () {
         const url = new URL(window.location.href);
         url.searchParams.set('id', idSeq);
         window.location.href = url.toString();
+    });
+
+    $btnCarrito.on('click', function () {
+        window.location.href = "../carrito.html";
     });
 
 });

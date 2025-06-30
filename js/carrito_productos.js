@@ -23,8 +23,7 @@ $(document).ready(function () {
         if (localStorage.length !== 0) {
             for (let i = 0; i < localStorage.length; i++) {
                 const keyId = localStorage.key(i);
-                const cantidadItem = parseInt(localStorage.getItem(keyId));
-                cantidad += cantidadItem;
+                if (Number(keyId)) cantidad += parseInt(localStorage.getItem(keyId));
             }
         }
         $('#cantidad-carrito').text(cantidad);
