@@ -108,7 +108,7 @@ $(function () {
     });
 
     $btnCarrito.on('click', function () {
-        window.location.href = "../carrito.html";
+        window.location.href = "carrito.html";
     });
 
 });

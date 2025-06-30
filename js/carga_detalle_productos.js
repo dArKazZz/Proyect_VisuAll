@@ -18,7 +18,7 @@ $(function () {
     const $descripcionProducto = $('#descripcionProducto');
 
     // 3) Cargar JSON y renderizar
-    $.getJSON('../../data/productos.json', function (productos) {
+    $.getJSON('../data/productos.json', function (productos) {
         const prod = productos.find(p => p.id === id);
         if (!prod) return console.error(`Producto id=${id} no existe`);
 

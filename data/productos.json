@@ -24,9 +24,9 @@
     "calificacion": "★★★★☆",
     "precio": 1480.00,
     "imagenes": [
-      "/Proyect_VisuAll/img/productos/producto_b_baston1_a.avif",
-      "/Proyect_VisuAll/img/productos/producto_b_baston1_b.avif",
-      "/Proyect_VisuAll/img/productos/producto_b_baston1_c.avif"
+      "../img/productos/producto_b_baston1_a.avif",
+      "../img/productos/producto_b_baston1_b.avif",
+      "../img/productos/producto_b_baston1_c.avif"
     ],
     "descripcion": "El bastón inteligente es una ayuda teconológica de viaje que se adapta al pliegue superior del bastón blanco. Sirve como una mejora al mismo y supera sus limitaciones por la detección de obstáculos por encima de la rodilla evitándolos más fácilmente.",
     "comentarios": [
@@ -44,8 +44,7 @@
         "fecha": "28/02/2025",
         "contenido": "Como padre de un niño con baja visión, agradezco muchísimo este producto."
       }
-    ],
-    "src": "/Proyect_VisuAll/pages/productos/detalle_producto.html"
+    ]
   },
   {
     "id": 2,
@@ -58,11 +57,10 @@
     "calificacion": "★★★★☆",
     "precio": 240.00,
     "imagenes": [
-      "/Proyect_VisuAll/img/productos/producto_j_ajedrez1_a.avif"
+      "../img/productos/producto_j_ajedrez1_a.avif"
     ],
     "descripcion": "Este tablero de ajedrez ha sido diseñado especialmente para jugadores ciegos y con baja visión, ofreciendo una experiencia de juego accesible e inclusiva. El casillero de las piezas negras cuenta con relieve para facilitar su identificación al tacto.",
-    "comentarios": [],
-    "src": "/Proyect_VisuAll/pages/productos/detalle_producto2.html"
+    "comentarios": []
   },
   {
     "id": 3,
@@ -75,7 +73,7 @@
     "calificacion": "★★★★☆",
     "precio": 250.00,
     "imagenes": [
-      "/Proyect_VisuAll/img/productos/producto_j_domino1_a.avif"
+      "../img/productos/producto_j_domino1_a.avif"
     ],
     "descripcion": "Juego de mesa, Dominó de plástico en relieve que contiene fichas hasta el chancho 6. viene en una caja de color negra.",
     "comentarios": [],
@@ -92,7 +90,7 @@
     "calificacion": "★★★★☆",
     "precio": 100.00,
     "imagenes": [
-      "/Proyect_VisuAll/img/productos/producto_j_uno1_a.avif"
+      "../img/productos/producto_j_uno1_a.avif"
     ],
     "descripcion": "El clásico juego de cartas UNO , favorito de la familia, ahora es totalmente accesible para personas con discapacidad visual.",
     "comentarios": []
@@ -108,7 +106,7 @@
     "calificacion": "★★★☆☆",
     "precio": 15.00,
     "imagenes": [
-      "/Proyect_VisuAll/img/productos/producto_l_lupa1_a.avif"
+      "../img/productos/producto_l_lupa1_a.avif"
     ],
     "descripcion": "Esta lupa monocular de mano proporciona un aumento de 4X con un objetivo de 12 mm de diámetro, lo que ofrece una imagen clara y nítida para facilitar la lectura y visualización de objetos pequeños.",
     "comentarios": []
@@ -124,7 +122,7 @@
     "calificacion": "★★★★★",
     "precio": 85.00,
     "imagenes": [
-      "/Proyect_VisuAll/img/productos/producto_b_baston6_a.avif"
+      "../img/productos/producto_b_baston6_a.avif"
     ],
     "descripcion": "Bastón de movilidad plegable de aluminio con segmentos blancos y rojos alternados. Ligero y resistente, ideal para uso diario.",
     "comentarios": [],
@@ -141,7 +139,7 @@
     "calificacion": "★★★★☆",
     "precio": 125.50,
     "imagenes": [
-      "/Proyect_VisuAll/img/productos/producto_b_baston7_a.avif"
+      "../img/productos/producto_b_baston7_a.avif"
     ],
     "descripcion": "Bastón telescópico ajustable con mango ergonómico antideslizante. Fácil de transportar y usar.",
     "comentarios": []
@@ -157,7 +155,7 @@
     "calificacion": "★★★★★",
     "precio": 200.00,
     "imagenes": [
-      "/Proyect_VisuAll/img/productos/producto_b_baston8_a.avif"
+      "../img/productos/producto_b_baston8_a.avif"
     ],
     "descripcion": "Bastón fabricado en fibra de carbono, extremadamente ligero y resistente. Perfecto para uso prolongado.",
     "comentarios": []
@@ -173,7 +171,7 @@
     "calificacion": "★★★★☆",
     "precio": 95.00,
     "imagenes": [
-      "/Proyect_VisuAll/img/productos/producto_b_baston9_a.avif"
+      "../img/productos/producto_b_baston9_a.avif"
     ],
     "descripcion": "Bastón de aluminio tradicional con segmentos alternados blancos y rojos. Incluye punta de goma antideslizante.",
     "comentarios": []
@@ -189,7 +187,7 @@
     "calificacion": "★★★★★",
     "precio": 150.00,
     "imagenes": [
-      "/Proyect_VisuAll/img/productos/producto_b_baston10_a.avif"
+      "../img/productos/producto_b_baston10_a.avif"
     ],
     "descripcion": "Bastón plegable de fibra de vidrio de alta resistencia. Diseño compacto para fácil transporte.",
     "comentarios": []
@@ -205,7 +203,7 @@
     "calificacion": "★★★★☆",
     "precio": 320.00,
     "imagenes": [
-      "/Proyect_VisuAll/img/productos/producto_b_baston11_a.avif"
+      "../img/productos/producto_b_baston11_a.avif"
     ],
     "descripcion": "Bastón inteligente con conectividad Bluetooth y notificaciones por vibración. Tecnología avanzada para navegación.",
     "comentarios": []
@@ -221,7 +219,7 @@
     "calificacion": "★★★★☆",
     "precio": 75.00,
     "imagenes": [
-      "/Proyect_VisuAll/img/productos/producto_l_lupa1_b.avif"
+      "../img/productos/producto_l_lupa1_b.avif"
     ],
     "descripcion": "Lentes de aumento con magnificación 2.5X para lectura y actividades de precisión.",
     "comentarios": []
@@ -237,7 +235,7 @@
     "calificacion": "★★★★★",
     "precio": 280.00,
     "imagenes": [
-      "/Proyect_VisuAll/img/productos/producto_l_lupa1_c.avif"
+      "../img/productos/producto_l_lupa1_c.avif"
     ],
     "descripcion": "Lupa digital con pantalla LED y múltiples niveles de zoom. Ideal para lectura prolongada.",
     "comentarios": []
@@ -253,7 +251,7 @@
     "color": "Negro",
     "material": "Fibra de carbono",
     "imagenes": [
-      "/Proyect_VisuAll/img/productos/producto_b_baston1_b.avif"
+      "../img/productos/producto_b_baston1_b.avif"
     ],
     "descripcion": "Bastón de última generación con tecnología infrarroja para detección temprana de obstáculos.",
     "comentarios": []
@@ -269,7 +267,7 @@
     "color": "Blanco/rojo",
     "material": "Aluminio",
     "imagenes": [
-      "/Proyect_VisuAll/img/productos/producto_b_baston15_a.avif"
+      "../img/productos/producto_b_baston15_a.avif"
     ],
     "descripcion": "Bastón plegable de aluminio ultra ligero con segmentos de fácil montaje y desmontaje.",
     "comentarios": []
@@ -285,7 +283,7 @@
     "color": "Blanco",
     "material": "Fibra de vidrio",
     "imagenes": [
-      "/Proyect_VisuAll/img/productos/producto_b_baston1_a.avif"
+      "../img/productos/producto_b_baston1_a.avif"
     ],
     "descripcion": "Bastón rígido con empuñadura ergonómica antideslizante para mayor comodidad de uso.",
     "comentarios": []
@@ -301,7 +299,7 @@
     "color": "Blanco/rojo/blanco",
     "material": "Aluminio",
     "imagenes": [
-      "/Proyect_VisuAll/img/productos/producto_b_baston1_c.avif"
+      "..//img/productos/producto_b_baston1_c.avif"
     ],
     "descripcion": "Bastón telescópico con altura ajustable mediante sistema de resorte y punta de goma antideslizante.",
     "comentarios": []

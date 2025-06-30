@@ -228,7 +228,7 @@ class PaginacionProductos {
         Agregar al carrito
         </button>
         `;
-        
+
         // --- Empieza cambio ---
         const enlace = tarjeta.querySelector('a.contenido-producto');
         enlace.addEventListener('click', function (e) {
@@ -236,9 +236,9 @@ class PaginacionProductos {
             e.stopPropagation();
             const id = this.dataset.id;
             // redirige a la página detalle con el id
-            window.location.href = `productos/detalle_producto.html?id=${id}`;
+            window.location.href = `detalle_producto.html?id=${id}`;
         });
-        
+
         return tarjeta;
         // ==============================================================================================
         // ==============================================================================================
