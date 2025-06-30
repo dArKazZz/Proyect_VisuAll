@@ -153,11 +153,11 @@
                             <div class="juntar">
                                 <div>
                                     <label>Nombres*</label>
-                                    <input type="text" placeholder="Nombre de contacto">
+                                    <input type="text" placeholder="Nombre de contacto" id="nombres_compra">
                                 </div>
                                 <div>
                                     <label>Apellidos*</label>
-                                    <input type="text" placeholder="Apellidos de contacto">
+                                    <input type="text" placeholder="Apellidos de contacto" id="apellidos_compra">
                                 </div>
                             </div>
                             <br>
@@ -237,7 +237,10 @@
 
             <div class="resumen_compra">
                 <h2 class="titulo-resumen">Resumen de compra</h2>
-                <!--
+
+                <div class="productos-resumen" id="productos-resumen-compra">
+                </div>
+
                 <div class="detalles-resumen">
                     <div class="linea-resumen">
                         <span class="etiqueta-resumen">Subtotal</span>
@@ -245,7 +248,7 @@
                     </div>
                     <div class="linea-resumen">
                         <span class="etiqueta-resumen">Envío</span>
-                        <span class="valor-resumen" id="envio-valor">S/. 20.00</span>
+                        <span class="valor-resumen" id="envio-valor">S/. 0.00</span>
                     </div>
                     <div class="linea-resumen">
                         <span class="etiqueta-resumen">IGV (18%)</span>
@@ -256,8 +259,6 @@
                         <span class="valor-resumen" id="total-valor">S/. 0.00</span>
                     </div>
                 </div>
-                -->
-
 
                 <button class="realizar_pedido">Realizar compra</button>
             </div>
@@ -398,10 +399,20 @@
             <p class="texto-empresa-footer">VisuAll S.A.C. - USAT, Chiclayo, Perú</p>
         </div>
     </footer>
+
+    <div id="modalAgradecimiento" class="modal">
+        <div class="modal-contenido">
+            <h2 id="modalTitulo"></h2>
+            <p id="modalMensaje"></p>
+            <button id="modalBotonAceptar" class="boton-modal-aceptar">Aceptar</button>
+        </div>
+    </div>
+
     <script src="../js/compras.js"></script>
 
     <!--INICIO scripts lógica compra-->
-    <script src="../"></script>
+    <script src="../js/jquery-3.7.1.min.js"></script>
+    <script src="../js/cargar_cantidad_carrito.js"></script>
 
     <!--FIN scripts lógica compra-->
     <script src="../js/navegacion_comun.js"></script>
