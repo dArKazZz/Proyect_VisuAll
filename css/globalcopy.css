@@ -1075,3 +1075,8 @@ main {
 button{
     cursor: pointer;
 }
+
+.pagina-activa{
+    font-weight: bolder;
+    text-decoration: underline;
+}
