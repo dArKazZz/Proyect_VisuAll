@@ -322,6 +322,7 @@ hr {
 
 
 .realizar_pedido {
+    /* background-color: #F5A623; */
     background-color: #F5A623;
     border: none;
     padding: 10px;
@@ -466,7 +467,8 @@ carrito
 }
 
 .boton-modal-aceptar {
-    background-color: #007bff; /* Color azul para el botón */
+    background-color: #2C2D2F; /* Color azul para el botón */
+    background-color: #F5A623; /* Color azul para el botón */  /*------------------------------------------------------------------------------*/
     color: #ffffff;
     border: none;
     padding: 12px 30px;
@@ -477,12 +479,14 @@ carrito
 }
 
 .boton-modal-aceptar:hover {
-    background-color: #0056b3;
+    /* background-color: #2C2D2F; */
+    background-color: #d18a1e;
     transform: translateY(-1px);
 }
 
 .boton-modal-aceptar:active {
-    background-color: #004085;
+    /* background-color: #2C2D2F; */
+    background-color: #F5A623;
     transform: translateY(0);
 }
 
