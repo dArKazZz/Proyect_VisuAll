@@ -41,10 +41,29 @@
                         <span class="texto-boton">Carrito</span>
                         <span id="cantidad-carrito">0</span>
                     </button>
-                    <button id="boton-cuenta" class="boton-accion">
-                        <img src="../img/ico-perfil.png" alt="Cuenta" class="icono">
-                        <span class="texto-boton">Cuenta</span>
-                    </button>
+                    <!--Submenú de Cuenta-->
+                    <div class="abrir_submenu">
+                        <button id="boton-cuenta" class="boton-accion">
+                            <img src="../img/ico-perfil.png" alt="Cuenta" class="icono">
+                            <span class="texto-boton">Cuenta</span>
+                        </button>
+                        <div class="submenu">
+                            <ul>
+                                <li><a href="perfil.html">
+                                    <img src="../img/ico-perfil-cuenta.png" alt="Icono de editar cuenta">
+                                    <p>Cuenta</p>
+                                </a></li>
+                                <li><a href="mis_pedidos.html">
+                                    <img src="../img/ico-pedidos.png" alt="Icono de pedidos">
+                                    <p>Mis pedidos</p>
+                                </a></li>
+                                <li><a href="home.html">
+                                    <img src="../img/ico-cerrar-sesion.png" alt="Icono de cerrar sesión">
+                                    <p>Cerrar Sesión</p>
+                                </a></li>
+                            </ul>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -292,9 +311,8 @@
     <script src="../js/jquery-3.7.1.min.js"></script>
     <script src="../js/navegacion_comun.js"></script>
     <script src="../js/menu_hamburguesa.js"></script>
-
     <script src="../js/cargar_cantidad_carrito.js"></script>
-
+    <script src="../js/submenu_cuenta.js"></script>
 
 </body>
 
