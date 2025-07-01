@@ -439,6 +439,10 @@ Call to action
     justify-content: end;
     align-items: center;
     font-size: 1.1em;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 100%;
 }
 
 .footer_cta p {
@@ -693,12 +697,16 @@ CARRITO
         align-items: center;
     }
 
+    
     .discount_section,
     .text_section {
         width: 100%;
         /* Ocupa todo el ancho */
         padding-right: 0;
         /* Elimina el padding extra */
+    }
+    .text_section{
+        display: none;
     }
 
     .discount_circle {
@@ -712,6 +720,7 @@ CARRITO
         /* Apila el texto y el botón en el footer */
         gap: 10px;
         text-align: center;
+        align-items: end;
     }
 
     .ico-inicio {
