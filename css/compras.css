@@ -469,7 +469,7 @@ carrito
 .boton-modal-aceptar {
     background-color: #2C2D2F; /* Color azul para el botón */
     background-color: #F5A623; /* Color azul para el botón */  /*------------------------------------------------------------------------------*/
-    color: #ffffff;
+    color: #000000;
     border: none;
     padding: 12px 30px;
     border-radius: 6px;

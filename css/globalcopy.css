@@ -66,6 +66,7 @@ main {
     max-height: 0;
     transition: max-height 1.3s ease;
     overflow: hidden;
+    z-index: 1000;
 }
 
 .submenu-idio.show,

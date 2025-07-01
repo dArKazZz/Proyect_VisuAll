@@ -145,8 +145,8 @@ body {
 }
 
 .reset-button {
-    background-color: #007bff; /* Un color azul para el botón de restablecer */
-    color: white;
+    background-color: #F5A623; /* Un color azul para el botón de restablecer */
+    color: rgb(255, 255, 255);
     border: none;
     padding: 8px 12px;
     border-radius: 4px;
@@ -157,8 +157,13 @@ body {
     transition: background-color 0.2s ease;
 }
 
+.reset-button img{
+    filter: brightness(0) saturate(100%) !important;
+}
+
+
 .reset-button:hover {
-    background-color: #0056b3;
+    background-color: #e49c27;
 }
 
 .reset-button i {
@@ -176,3 +181,11 @@ body.highlight-links a {
     border-radius: 3px;
     text-decoration: none;
 }
+
+
+/* 
+input#cursor-size-range{
+    background: #F5A623 !important;
+    background-color: #F5A623 !important;
+    color: #F5A623 !important;
+} */
