@@ -33,19 +33,48 @@
                     <button id="boton-buscar" class="boton-accion">
                         <img src="../img/ico-lupa.png" alt="Buscar" class="icono">
                     </button>
-                    <button id="boton-idioma" class="boton-accion">
-                        <img src="../img/ico-idioma.png" alt="Idioma" class="icono">
-                        <span class="texto-boton">Idioma</span>
-                    </button>
+                    <div class="abrir_submenu-idio">
+                        <button id="boton-idioma" class="boton-accion">
+                            <img src="../img/ico-idioma.png" alt="Idioma" class="icono">
+                            <span class="texto-boton">Idioma</span>
+                        </button>
+                        <div class="submenu-idio">
+                            <ul>
+                                <li><a href="#">
+                                        <p>Español</p>
+                                    </a></li>
+                            </ul>
+                        </div>
+                    </div>
+
                     <button id="boton-carrito" class="boton-accion">
                         <img src="../img/ico-carrito.png" alt="Carrito" class="icono">
                         <span class="texto-boton">Carrito</span>
                         <span id="cantidad-carrito">0</span>
                     </button>
-                    <button id="boton-cuenta" class="boton-accion">
-                        <img src="../img/ico-perfil.png" alt="Cuenta" class="icono">
-                        <span class="texto-boton">Cuenta</span>
-                    </button>
+                    <!--Submenú de Cuenta-->
+                    <div class="abrir_submenu">
+                        <button id="boton-cuenta" class="boton-accion">
+                            <img src="../img/ico-perfil.png" alt="Cuenta" class="icono">
+                            <span class="texto-boton">Cuenta</span>
+                        </button>
+                        <div class="submenu">
+                            <ul>
+                                <li><a href="perfil.html">
+                                        <img src="../img/ico-perfil-cuenta.png" alt="Icono de editar cuenta">
+                                        <p>Cuenta</p>
+                                    </a></li>
+                                <li><a href="mis_pedidos.html">
+                                        <img src="../img/ico-pedidos.png" alt="Icono de pedidos">
+                                        <p>Mis pedidos</p>
+                                    </a></li>
+                                <li><a href="home2.html">
+                                        <img src="../img/ico-cerrar-sesion.png" alt="Icono de cerrar sesión">
+                                        <p>Cerrar Sesión</p>
+                                    </a></li>
+                            </ul>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -307,6 +336,9 @@
     <script src="../js/carrito_dinamico_jquery.js"></script>
     <script src="../js/navegacion_comun.js"></script>
     <script src="../js/menu_hamburguesa.js"></script>
+
+    <script src="../js/submenu_cuenta.js"></script>
+
 </body>
 
 </html>

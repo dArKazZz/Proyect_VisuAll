@@ -57,6 +57,7 @@ main {
 }
 
 /*Submenu Cuenta*/
+.submenu-idio,
 .submenu {
     position: absolute;
     background-color: white;
@@ -67,10 +68,12 @@ main {
     overflow: hidden;
 }
 
+.submenu-idio.show,
 .submenu.show {
     max-height: 300px;
 }
 
+.submenu-idio ul,
 .submenu ul {
     display: flex;
     flex-direction: column;
@@ -78,6 +81,7 @@ main {
     padding: 10px;
 }
 
+.submenu-idio li,
 .submenu li {
     position: relative;
     display: inline-block;
@@ -86,10 +90,12 @@ main {
     transition: all 0.3s ease;
 }
 
+.submenu-idio li:hover,
 .submenu li:hover {
     background: linear-gradient(135deg, rgba(245, 166, 35, 0.15), rgba(245, 166, 35, 0.25));
 }
 
+.submenu-idio ul li a,
 .submenu ul li a {
     width: 100%;
     display: flex;
@@ -100,6 +106,7 @@ main {
     color: inherit;
 }
 
+.submenu-idio ul li a p,
 .submenu ul li a p {
     width: max-content;
 }
@@ -221,6 +228,7 @@ main {
         display: none;
     }
 
+    .submenu-idio,
     .submenu{
         transform: translateX(-85%);
     }
@@ -465,6 +473,7 @@ main {
         font-family: Arial, Helvetica, sans-serif;
     }
 
+    .submenu-idio,
     .submenu{
         transform: translate(-78%);
     }
@@ -968,6 +977,7 @@ main {
 }
 
 @media (min-width: 1141px) {
+    .submenu-idio,
     .submenu{
         transform: translateX(-50%);
     }
@@ -1138,4 +1148,8 @@ button {
 .pagina-activa {
     font-weight: bolder;
     /* text-decoration: underline; */
+}
+
+.red-social-footer{
+    cursor: pointer;
 }
