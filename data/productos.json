@@ -32,14 +32,14 @@
     "comentarios": [
       {
         "usuario": "Eme",
-        "foto": "https://placehold.co/280x174",
+        "foto": "../img/ico-perfil.png",
         "calificacion": "★★★★☆",
         "fecha": "12/10/2023",
         "contenido": "Excelente producto, me ha ayudado mucho en mi día a día. Muy recomendable."
       },
       {
         "usuario": "Javier Prieto",
-        "foto": "https://placehold.co/280x174",
+        "foto": "../img/ico-perfil.png",
         "calificacion": "★★★★☆",
         "fecha": "28/02/2025",
         "contenido": "Como padre de un niño con baja visión, agradezco muchísimo este producto."
