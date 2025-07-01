@@ -112,6 +112,13 @@ main {
 }
 
 @media (max-width: 768px) {
+  #todas-categorias {
+    display: none;
+  }
+
+  .submenu-cat {
+    display: none !important;
+  }
 
     body {
         font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
@@ -1152,4 +1159,56 @@ button {
 
 .red-social-footer{
     cursor: pointer;
+}
+
+
+/* Ocultar submenús inicialmente */
+.submenu-cat,
+.submenu-nivel2 {
+  display: none;
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  background-color: white;
+  position: absolute;
+  top: 100%; /* aparece debajo de su padre */
+  left: 0;
+  z-index: 1000;
+  min-width: 150px; /* opcional, para ancho mínimo consistente */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1); /* opcional, efecto flotante */
+}
+
+/* Mostrar submenu-cat al hacer hover en Todas las categorías */
+.elemento-navegacion {
+  position: relative;
+}
+
+.elemento-navegacion:hover > .submenu-cat {
+  display: block;
+}
+
+/* Mostrar submenu-nivel2 al hacer hover en Productos o Servicios */
+.elemento-submenu {
+  position: relative;
+}
+
+.elemento-submenu:hover > .submenu-nivel2 {
+  display: block;
+  top: 0;
+  left: 100%; /* aparece a la derecha de su padre */
+}
+
+/* Estilos de los enlaces */
+.submenu-cat li a,
+.submenu-nivel2 li a {
+  display: block;
+  padding: 8px 12px;
+  text-decoration: none;
+  color: black;
+}
+
+/* Hover suave */
+.submenu-cat li a:hover,
+.submenu-nivel2 li a:hover {
+  background-color: #f0f0f0;
 }
