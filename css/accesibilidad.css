@@ -1,0 +1,178 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    /* Define valores por defecto para resetear más fácilmente */
+    --default-font-size: 16px;
+    --default-saturation: 100%;
+    --default-cursor-circle-size: 0px; /* Nuevo: Tamaño por defecto del círculo es 0 */
+    transition: font-size 0.2s ease, filter 0.2s ease; /* Transiciones suaves */
+    cursor: default; /* Asegúrate de que el cursor del body sea el predeterminado */
+}
+
+/* Nuevo estilo para el círculo alrededor del cursor */
+.custom-cursor-circle {
+    position: fixed; /* Para que siga al scroll */
+    pointer-events: none; /* Para que no interfiera con los clics */
+    width: var(--default-cursor-circle-size); /* Tamaño inicial (0px por defecto) */
+    height: var(--default-cursor-circle-size); /* Tamaño inicial (0px por defecto) */
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.3); /* Negro semi-opaco */
+    transform: translate(-50%, -50%); /* Centra el círculo en la posición del cursor */
+    z-index: 9999; /* Asegura que esté por encima de todo */
+    display: none; /* Oculto por defecto, se activa con JS si el tamaño > 0 */
+    transition: width 0.1s ease-out, height 0.1s ease-out; /* Transición suave para el tamaño */
+}
+
+.custom-cursor-circle.active {
+    display: block; /* Muestra el círculo cuando está activo (tamaño > 0) */
+}
+
+.accessibility-container {
+    position: fixed;
+    top: 157px; /* 300px de la parte superior del body */
+    right: 0;
+    z-index: 1000;
+    font-size: 16px;
+}
+
+.accessibility-button {
+    background-color: #ff9900; /* Color naranja de la imagen */
+    color: white;
+    border: none;
+    padding: 10px; /* Padding inicial para el ícono */
+    font-size: 18px;
+    cursor: pointer;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Centrar el ícono cuando solo está él */
+    gap: 0; /* Sin espacio entre elementos por defecto */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    width: 44px; /* Ancho fijo para el ícono (ej. 24px ícono + 10px padding a cada lado) */
+    transition: width 0.3s ease-in-out, padding 0.3s ease-in-out, gap 0.3s ease-in-out; /* Transición para la expansión */
+}
+
+.accessibility-button i {
+    font-size: 24px;
+}
+
+.accessibility-button .button-text {
+    display: none; /* Oculta el texto por defecto */
+    white-space: nowrap; /* Evita que el texto se rompa en varias líneas */
+    overflow: hidden; /* Oculta el texto desbordado durante la transición */
+    opacity: 0; /* Hace que el texto sea invisible al inicio */
+    transition: opacity 0.3s ease-in-out; /* Transición para la aparición del texto */
+}
+
+/* Estado del botón cuando está "expandido" */
+.accessibility-button.expanded {
+    width: auto; /* Ancho automático para que el texto sea visible */
+    padding: 10px 20px; /* Padding para el botón completo */
+    gap: 10px; /* Espacio entre el ícono y el texto */
+    justify-content: flex-start; /* Alinea los elementos al inicio */
+}
+
+.accessibility-button.expanded .button-text {
+    display: block; /* Muestra el texto */
+    opacity: 1; /* Hace el texto visible */
+}
+
+.accessibility-menu {
+    display: none; /* Oculto por defecto */
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: absolute;
+    top: 100%; /* Se posiciona debajo del botón (100% de la altura del botón) */
+    right: 0;  /* Alineado a la derecha con el botón */
+    min-width: 250px;
+    padding: 10px 0;
+    transform-origin: top right; /* Punto de origen para la transformación */
+    opacity: 0;
+    transform: scaleY(0); /* Escalado inicial para efecto de despliegue */
+    transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.accessibility-menu.active {
+    display: block; /* Mostrar el menú */
+    opacity: 1;
+    transform: scaleY(1); /* Desplegar el menú */
+}
+
+.menu-item {
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.menu-item:last-child {
+    border-bottom: none;
+}
+
+.menu-item i {
+    font-size: 20px;
+    color: #555;
+    margin-right: 5px;
+}
+
+.menu-item input[type="range"] {
+    flex-grow: 1;
+    margin-left: 10px;
+}
+
+.menu-item input[type="checkbox"] {
+    width: auto;
+    margin-left: auto; /* Alinea a la derecha */
+}
+
+.menu-item select {
+    flex-grow: 1;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    margin-left: 10px;
+}
+
+/* Nuevo estilo para el botón de restablecer */
+.reset-item {
+    justify-content: space-between; /* Asegura espacio entre texto y botón */
+    padding-top: 15px; /* Un poco más de espacio arriba si lo deseas */
+}
+
+.reset-button {
+    background-color: #007bff; /* Un color azul para el botón de restablecer */
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: background-color 0.2s ease;
+}
+
+.reset-button:hover {
+    background-color: #0056b3;
+}
+
+.reset-button i {
+    font-size: 16px; /* Tamaño del ícono de la flecha */
+    color: white; /* Color del ícono */
+    margin-right: 0; /* Elimina el margen derecho si lo tenía por la regla general de .menu-item i */
+}
+
+
+/* Estilos para el resaltado de enlaces */
+body.highlight-links a {
+    background-color: yellow;
+    color: black;
+    padding: 2px 5px;
+    border-radius: 3px;
+    text-decoration: none;
+}
