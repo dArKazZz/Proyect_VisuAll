@@ -6,11 +6,61 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../css/globalcopy.css">
     <link rel="stylesheet" href="../css/productos.css">
+    <link rel="stylesheet" href="../css/accesibilidad.css">
+
     <link rel="icon" href="../img/Icono_VisuAll.png" type="image/png">
     <title>Productos | VisuAll</title>
 </head>
 
 <body>
+
+    <div class="visuall_accesibilidad">
+        <div class="accessibility-container">
+            <button id="accessibility-button" class="accessibility-button icon-only">
+                <img src="../img/ico_acc6.png" alt="">
+                <span class="button-text">Accesibilidad</span>
+            </button>
+            <div id="accessibility-menu" class="accessibility-menu">
+                <div class="menu-item">
+                    <img src="../img/ico_acc1.png" alt="cursor"> Tamaño cursor
+                    <input type="range" id="cursor-size-range" min="0" max="100" value="0">
+                </div>
+
+                <div class="menu-item" style="display: none;">
+                    <i class="fa-solid fa-text-height"></i> Tamaño de texto
+                    <input type="range" id="text-size-range" min="10" max="32" value="16">
+                </div>
+
+                <div class="menu-item">
+                    <img src="../img/ico_acc2.png" alt="saturacion"></i> Saturación
+                    <input type="range" id="saturation-range" min="0" max="200" value="100">
+                </div>
+                <div class="menu-item">
+                    <img src="../img/ico_acc3.png" alt="resaltador"> Resaltar enlaces
+                    <input type="checkbox" id="highlight-links-checkbox">
+                </div>
+                <div class="menu-item">
+                    <img src="../img/ico_acc4.png" alt="..."> Tipo de fuentes
+                    <select id="font-type-select">
+                        <option value="Arial, sans-serif">Arial</option>
+                        <option value="Verdana, sans-serif">Verdana</option>
+                        <option value="Georgia, serif">Georgia</option>
+                        <option value="Times New Roman, serif">Times New Roman</option>
+                        <option value="Open Sans, sans-serif">Open Sans</option>
+                    </select>
+                </div>
+                <div class="menu-item reset-item">
+                    Reestablecer Cambios
+                    <button id="reset-button" class="reset-button">
+                        <img src="../img/ico_acc5.png" alt="..." style="filter: invert(1);">
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="custom-cursor-circle" class="custom-cursor-circle"></div>
+    </div>
+
     <header id="encabezado-sitio">
         <div class="encabezado-principal">
             <button id="abrir" class="abrir-menu">
@@ -342,6 +392,7 @@
         </div>
     </footer>
 
+    <script src="../js/accesibilidad.js"></script>
     <script src="../js/jquery-3.7.1.min.js"></script>
     <script src="../js/navegacion_comun.js"></script>
     <script src="../js/menu_hamburguesa.js"></script>
