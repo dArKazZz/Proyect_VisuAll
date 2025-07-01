@@ -66,6 +66,7 @@ main {
     max-height: 0;
     transition: max-height 1.3s ease;
     overflow: hidden;
+    z-index: 1000;
 }
 
 .submenu-idio.show,
@@ -112,13 +113,13 @@ main {
 }
 
 @media (max-width: 768px) {
-  #todas-categorias {
-    display: none;
-  }
+    #todas-categorias {
+        display: none;
+    }
 
-  .submenu-cat {
-    display: none !important;
-  }
+    .submenu-cat {
+        display: none !important;
+    }
 
     body {
         font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
@@ -236,7 +237,7 @@ main {
     }
 
     .submenu-idio,
-    .submenu{
+    .submenu {
         transform: translateX(-85%);
     }
 
@@ -409,6 +410,15 @@ main {
         text-align: center;
     }
 
+    .texto-webmaster-footer {
+        text-align: center;
+    }
+
+    .texto-webmaster-footer a {
+        text-decoration: none;
+        color: white;
+    }
+
     .seccion-certificaciones-footer-desktop {
         display: none;
     }
@@ -431,6 +441,15 @@ main {
 
     .texto-social-footer {
         display: none;
+    }
+
+    .texto-webmaster-footer {
+        text-align: center;
+    }
+
+    .texto-webmaster-footer a {
+        text-decoration: none;
+        color: white;
     }
 }
 
@@ -473,6 +492,15 @@ main {
         width: 100%;
     }
 
+    .texto-webmaster-footer {
+        text-align: center;
+    }
+
+    .texto-webmaster-footer a {
+        text-decoration: none;
+        color: white;
+    }
+
 }
 
 @media (min-width: 769px) {
@@ -481,7 +509,7 @@ main {
     }
 
     .submenu-idio,
-    .submenu{
+    .submenu {
         transform: translate(-78%);
     }
 
@@ -594,6 +622,15 @@ main {
         position: relative;
     }
 
+    .texto-webmaster-footer {
+        text-align: center;
+    }
+
+    .texto-webmaster-footer a {
+        text-decoration: none;
+        color: white;
+    }
+
     /* Efecto hover elegante para el botón carrito solo en desktop */
     @media (min-width: 769px) {
         #boton-carrito:hover {
@@ -608,6 +645,15 @@ main {
 
         #boton-carrito:active {
             transform: translateY(0);
+        }
+
+        .texto-webmaster-footer {
+            text-align: center;
+        }
+
+        .texto-webmaster-footer a {
+            text-decoration: none;
+            color: white;
         }
     }
 
@@ -984,8 +1030,9 @@ main {
 }
 
 @media (min-width: 1141px) {
+
     .submenu-idio,
-    .submenu{
+    .submenu {
         transform: translateX(-50%);
     }
 
@@ -993,6 +1040,15 @@ main {
     .seccion-redes-footer {
         display: flex !important;
         flex-direction: column;
+    }
+
+    .texto-webmaster-footer {
+        text-align: center;
+    }
+
+    .texto-webmaster-footer a {
+        text-decoration: none;
+        color: white;
     }
 }
 
@@ -1022,6 +1078,15 @@ main {
         min-width: 100px;
         max-width: 120px;
         flex: 1;
+    }
+
+    .texto-webmaster-footer {
+        text-align: center;
+    }
+
+    .texto-webmaster-footer a {
+        text-decoration: none;
+        color: white;
     }
 }
 
@@ -1069,6 +1134,15 @@ main {
     .descripcion-suscripcion-footer {
         font-size: 13px;
     }
+
+    .texto-webmaster-footer {
+        text-align: center;
+    }
+
+    .texto-webmaster-footer a {
+        text-decoration: none;
+        color: white;
+    }
 }
 
 @media (max-width: 1100px) {
@@ -1090,6 +1164,15 @@ main {
 
     .seccion-suscripcion-footer {
         max-width: 220px;
+    }
+
+    .texto-webmaster-footer {
+        text-align: center;
+    }
+
+    .texto-webmaster-footer a {
+        text-decoration: none;
+        color: white;
     }
 }
 
@@ -1130,6 +1213,15 @@ main {
         max-width: 110px;
         height: 44px;
     }
+
+    .texto-webmaster-footer {
+        text-align: center;
+    }
+
+    .texto-webmaster-footer a {
+        text-decoration: none;
+        color: white;
+    }
 }
 
 @media (max-width: 769px) {
@@ -1138,6 +1230,15 @@ main {
         display: flex;
         flex-direction: row;
         gap: 10px;
+    }
+
+    .texto-webmaster-footer {
+        text-align: center;
+    }
+
+    .texto-webmaster-footer a {
+        text-decoration: none;
+        color: white;
     }
 }
 
@@ -1157,7 +1258,7 @@ button {
     /* text-decoration: underline; */
 }
 
-.red-social-footer{
+.red-social-footer {
     cursor: pointer;
 }
 
@@ -1165,50 +1266,54 @@ button {
 /* Ocultar submenús inicialmente */
 .submenu-cat,
 .submenu-nivel2 {
-  display: none;
-  list-style: none;
-  padding-left: 0;
-  margin: 0;
-  background-color: white;
-  position: absolute;
-  top: 100%; /* aparece debajo de su padre */
-  left: 0;
-  z-index: 1000;
-  min-width: 150px; /* opcional, para ancho mínimo consistente */
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1); /* opcional, efecto flotante */
+    display: none;
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+    background-color: white;
+    position: absolute;
+    top: 100%;
+    /* aparece debajo de su padre */
+    left: 0;
+    z-index: 1000;
+    min-width: 150px;
+    /* opcional, para ancho mínimo consistente */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    /* opcional, efecto flotante */
 }
 
 /* Mostrar submenu-cat al hacer hover en Todas las categorías */
 .elemento-navegacion {
-  position: relative;
+    position: relative;
 }
 
-.elemento-navegacion:hover > .submenu-cat {
-  display: block;
+.elemento-navegacion:hover>.submenu-cat {
+    display: block;
 }
 
 /* Mostrar submenu-nivel2 al hacer hover en Productos o Servicios */
 .elemento-submenu {
-  position: relative;
+    position: relative;
 }
 
-.elemento-submenu:hover > .submenu-nivel2 {
-  display: block;
-  top: 0;
-  left: 100%; /* aparece a la derecha de su padre */
+.elemento-submenu:hover>.submenu-nivel2 {
+    display: block;
+    top: 0;
+    left: 100%;
+    /* aparece a la derecha de su padre */
 }
 
 /* Estilos de los enlaces */
 .submenu-cat li a,
 .submenu-nivel2 li a {
-  display: block;
-  padding: 8px 12px;
-  text-decoration: none;
-  color: black;
+    display: block;
+    padding: 8px 12px;
+    text-decoration: none;
+    color: black;
 }
 
 /* Hover suave */
 .submenu-cat li a:hover,
 .submenu-nivel2 li a:hover {
-  background-color: #f0f0f0;
+    background-color: #f0f0f0;
 }
