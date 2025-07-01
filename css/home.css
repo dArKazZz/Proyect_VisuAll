@@ -404,7 +404,7 @@ Call to action
 
 .text_section {
     flex: 1;
-    
+
     background-color: #f5f5f5;
     /* Fondo gris claro */
     display: flex;
@@ -413,7 +413,7 @@ Call to action
     text-align: center;
     color: #777;
     font-size: 1.1em;
-    
+
     border-radius: 8px;
     /* Bordes ligeramente redondeados */
 }
@@ -470,34 +470,53 @@ img
 */
 /* Estilos para la imagen que va por encima */
 .top_overlay_image {
-    position: absolute; /* Saca la imagen del flujo normal del documento */
-    bottom: 0; /* Pégala al borde superior del .call_to_action */
-    left: 0; /* Pégala al borde izquierdo del .call_to_action */
-    width: 400px; /* Ocupa el 100% del ancho del .call_to_action */
-    height: 450px; /* Define una altura para la imagen superior. Ajusta según sea necesario */
-    object-fit: cover; /* Asegura que la imagen cubra el espacio sin distorsión */
-    z-index: 10; /* ¡CLAVE! Asegura que esté por encima de otros elementos */
-    border-top-left-radius: 8px; /* Coincide con el border-radius del padre */
-    border-top-right-radius: 8px; /* Coincide con el border-radius del padre */
-    
+    position: absolute;
+    /* Saca la imagen del flujo normal del documento */
+    bottom: 0;
+    /* Pégala al borde superior del .call_to_action */
+    left: 0;
+    /* Pégala al borde izquierdo del .call_to_action */
+    width: 400px;
+    /* Ocupa el 100% del ancho del .call_to_action */
+    height: 450px;
+    /* Define una altura para la imagen superior. Ajusta según sea necesario */
+    object-fit: cover;
+    /* Asegura que la imagen cubra el espacio sin distorsión */
+    z-index: 10;
+    /* ¡CLAVE! Asegura que esté por encima de otros elementos */
+    border-top-left-radius: 8px;
+    /* Coincide con el border-radius del padre */
+    border-top-right-radius: 8px;
+    /* Coincide con el border-radius del padre */
+
 }
+
 /*
     INICIO - CALL TO ACTION AL INICIAR PANTALLA
 */
 .modal-overlay {
-    position: fixed; /* Fija el overlay a la ventana del navegador */
+    position: fixed;
+    /* Fija el overlay a la ventana del navegador */
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: rgba(0, 0, 0, 0.7); /* Fondo negro con 70% de opacidad */
-    display: flex; /* Usamos flexbox para centrar el modal */
-    justify-content: center; /* Centra horizontalmente */
-    align-items: center; /* Centra verticalmente */
-    z-index: 9999; /* Asegura que esté por encima de todo lo demás */
-    opacity: 1; /* Inicialmente visible */
-    visibility: visible; /* Inicialmente visible */
-    transition: opacity 0.3s ease, visibility 0.3s ease; /* Transición para fade-out */
+    background-color: rgba(0, 0, 0, 0.7);
+    /* Fondo negro con 70% de opacidad */
+    display: flex;
+    /* Usamos flexbox para centrar el modal */
+    justify-content: center;
+    /* Centra horizontalmente */
+    align-items: center;
+    /* Centra verticalmente */
+    z-index: 9999;
+    /* Asegura que esté por encima de todo lo demás */
+    opacity: 1;
+    /* Inicialmente visible */
+    visibility: visible;
+    /* Inicialmente visible */
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    /* Transición para fade-out */
 }
 
 /* Estilos para cuando el modal está oculto */
@@ -505,6 +524,7 @@ img
     opacity: 0;
     visibility: hidden;
 }
+
 /*
     FINAL - CALL TO ACTION AL INICIAR PANTALLA
 */
@@ -515,94 +535,155 @@ CARRITO
 */
 /* Estilos para el contenedor principal del resumen de compra */
 .resumen_compra {
-    background-color: #ffffff; /* Fondo blanco */
-    border: 1px solid #e0e0e0; /* Borde simple */
-    border-radius: 8px; /* Esquinas ligeramente redondeadas */
-    padding: 25px; /* Espaciado interno */
-    margin-top: 25px; /* Margen superior */
-    font-family: Arial, sans-serif; /* Fuente simple y común */
-    color: #333333; /* Color de texto oscuro */
-    max-width: 380px; /* Ancho máximo */
+    background-color: #ffffff;
+    /* Fondo blanco */
+    border: 1px solid #e0e0e0;
+    /* Borde simple */
+    border-radius: 8px;
+    /* Esquinas ligeramente redondeadas */
+    padding: 25px;
+    /* Espaciado interno */
+    margin-top: 25px;
+    /* Margen superior */
+    font-family: Arial, sans-serif;
+    /* Fuente simple y común */
+    color: #333333;
+    /* Color de texto oscuro */
+    max-width: 380px;
+    /* Ancho máximo */
     margin-left: auto;
     margin-right: auto;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05); /* Sombra muy sutil */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    /* Sombra muy sutil */
 }
 
 /* Título del resumen de compra */
 .titulo-resumen {
-    font-size: 22px; /* Tamaño de fuente del título */
+    font-size: 22px;
+    /* Tamaño de fuente del título */
     color: #333333;
-    margin-bottom: 20px; /* Espacio debajo del título */
-    text-align: center; /* Centrar el título */
-    padding-bottom: 15px; /* Espaciado interno inferior */
-    border-bottom: 1px solid #eeeeee; /* Línea separadora muy clara */
+    margin-bottom: 20px;
+    /* Espacio debajo del título */
+    text-align: center;
+    /* Centrar el título */
+    padding-bottom: 15px;
+    /* Espaciado interno inferior */
+    border-bottom: 1px solid #eeeeee;
+    /* Línea separadora muy clara */
 }
 
 /* Contenedor de los detalles (subtotal, envío, etc.) */
 .detalles-resumen {
-    margin-bottom: 20px; /* Espacio debajo de los detalles */
+    margin-bottom: 20px;
+    /* Espacio debajo de los detalles */
 }
 
 /* Cada línea de detalle */
 .linea-resumen {
-    display: flex; /* Para alinear etiqueta y valor */
-    justify-content: space-between; /* Espaciar etiqueta y valor */
-    align-items: center; /* Alinear verticalmente */
-    padding: 8px 0; /* Espaciado vertical para cada línea */
-    border-bottom: 1px solid #f5f5f5; /* Línea muy tenue entre ítems */
+    display: flex;
+    /* Para alinear etiqueta y valor */
+    justify-content: space-between;
+    /* Espaciar etiqueta y valor */
+    align-items: center;
+    /* Alinear verticalmente */
+    padding: 8px 0;
+    /* Espaciado vertical para cada línea */
+    border-bottom: 1px solid #f5f5f5;
+    /* Línea muy tenue entre ítems */
 }
 
 .linea-resumen:last-of-type {
-    border-bottom: none; /* Quitar borde de la última línea */
+    border-bottom: none;
+    /* Quitar borde de la última línea */
 }
 
 /* Estilo para las etiquetas (Subtotal, Envío, IGV) */
 .etiqueta-resumen {
-    font-size: 15px; /* Tamaño de fuente */
-    color: #555555; /* Color de texto suave */
+    font-size: 15px;
+    /* Tamaño de fuente */
+    color: #555555;
+    /* Color de texto suave */
 }
 
 /* Estilo para los valores (S/. 0.00) */
 .valor-resumen {
-    font-size: 15px; /* Tamaño de fuente */
-    font-weight: 500; /* Peso de fuente */
+    font-size: 15px;
+    /* Tamaño de fuente */
+    font-weight: 500;
+    /* Peso de fuente */
     color: #333333;
 }
 
 /* Estilos específicos para la línea del Total */
 .linea-resumen.total {
-    margin-top: 15px; /* Más espacio encima del total */
-    padding-top: 15px; /* Más espacio interno superior */
-    border-top: 2px solid #cccccc; /* Línea más marcada para el total */
-    font-size: 18px; /* Tamaño de fuente más grande para el total */
-    font-weight: bold; /* Negrita para el total */
-    color: #000000; /* Color negro para el total */
+    margin-top: 15px;
+    /* Más espacio encima del total */
+    padding-top: 15px;
+    /* Más espacio interno superior */
+    border-top: 2px solid #cccccc;
+    /* Línea más marcada para el total */
+    font-size: 18px;
+    /* Tamaño de fuente más grande para el total */
+    font-weight: bold;
+    /* Negrita para el total */
+    color: #000000;
+    /* Color negro para el total */
 }
 
 /* Estilo para el botón "Realizar compra" */
 .realizar_pedido {
-    width: 100%; /* El botón ocupa todo el ancho */
-    padding: 14px 18px; /* Espaciado interno */
-    background-color: #007bff; /* Color azul */
-    color: #ffffff; /* Texto blanco */
-    border: none; /* Sin borde */
-    border-radius: 6px; /* Esquinas redondeadas */
-    font-size: 16px; /* Tamaño de fuente */
-    font-weight: 600; /* Negrita media */
-    cursor: pointer; /* Cursor de mano */
-    transition: background-color 0.2s ease; /* Transición suave */
-    margin-top: 20px; /* Margen superior */
+    width: 100%;
+    /* El botón ocupa todo el ancho */
+    padding: 14px 18px;
+    /* Espaciado interno */
+    background-color: #007bff;
+    /* Color azul */
+    color: #ffffff;
+    /* Texto blanco */
+    border: none;
+    /* Sin borde */
+    border-radius: 6px;
+    /* Esquinas redondeadas */
+    font-size: 16px;
+    /* Tamaño de fuente */
+    font-weight: 600;
+    /* Negrita media */
+    cursor: pointer;
+    /* Cursor de mano */
+    transition: background-color 0.2s ease;
+    /* Transición suave */
+    margin-top: 20px;
+    /* Margen superior */
 }
 
 .realizar_pedido:hover {
-    background-color: #0056b3; /* Color azul más oscuro al pasar el ratón */
+    background-color: #0056b3;
+    /* Color azul más oscuro al pasar el ratón */
 }
 
 .realizar_pedido:active {
-    background-color: #004085; /* Color azul aún más oscuro al hacer clic */
+    background-color: #004085;
+    /* Color azul aún más oscuro al hacer clic */
 }
+
 /*
 */
+.boton-inicio {
+    background-color: #F5A623;
+    color: black;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-align: center;
+    text-decoration: none;
+}
+
+.ico-inicio {
+    display: none;
+}
 
 /* Responsividad básica para pantallas más pequeñas */
 @media (max-width: 768px) {
@@ -632,6 +713,18 @@ CARRITO
         gap: 10px;
         text-align: center;
     }
+
+    .ico-inicio {
+        display: block;
+    }
+
+    .titulo-boton-inicio {
+        display: none;
+    }
+
+    .boton-inicio {
+        background: transparent;
+    }
 }
 
 @media (max-width: 480px) {
@@ -653,6 +746,34 @@ CARRITO
     .footer_cta {
         padding: 15px;
     }
+
+    .ico-inicio {
+        display: block;
+    }
+
+    .titulo-boton-inicio {
+        display: none;
+    }
+
+    .boton-inicio {
+        background: transparent;
+    }
+
+}
+
+@media (max-width: 599px) {
+    .ico-inicio {
+        display: block;
+    }
+
+    .titulo-boton-inicio {
+        display: none;
+    }
+
+    .boton-inicio {
+        background: transparent;
+    }
+
 }
 
 
