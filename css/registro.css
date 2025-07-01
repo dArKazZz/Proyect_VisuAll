@@ -48,7 +48,7 @@ main {
     width: 100%;
 }
 
-.grupo-doble > div {
+.grupo-doble>div {
     flex: 1;
     display: flex;
     flex-direction: column;
@@ -176,6 +176,23 @@ label {
     margin-bottom: 1rem;
 }
 
+.boton-inicio {
+    background-color: #F5A623;
+    color: black;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-align: center;
+    text-decoration: none;
+}
+
+.ico-inicio {
+    display: none;
+}
+
 /* Para móviles */
 @media (max-width: 599px) {
     main {
@@ -203,7 +220,19 @@ label {
     .grupo-doble {
         flex-direction: column;
     }
-} 
+
+    .ico-inicio {
+        display: block;
+    }
+
+    .titulo-boton-inicio {
+        display: none;
+    }
+
+    .boton-inicio {
+        background: transparent;
+    }
+}
 
 /* Para tablets */
 @media (min-width: 600px) and (max-width: 1000px) {
@@ -211,7 +240,8 @@ label {
         flex-direction: row;
     }
 
-    .contenedor-formulario, .imagen-registrarse {
+    .contenedor-formulario,
+    .imagen-registrarse {
         flex: 1 1 50%;
     }
 
@@ -230,5 +260,17 @@ label {
     .imagen-inicio-sesion {
         display: flex;
         min-height: auto;
+    }
+
+    .ico-inicio {
+        display: block;
+    }
+
+    .titulo-boton-inicio {
+        display: none;
+    }
+
+    .boton-inicio {
+        background: transparent;
     }
 }
